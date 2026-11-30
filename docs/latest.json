@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T02:44:30.350605+00:00",
-  "date": "2026-11-29",
-  "total_fetched": 24,
+  "generated_at": "2026-11-30T03:01:52.625077+00:00",
+  "date": "2026-11-30",
+  "total_fetched": 27,
   "important_count": 4,
   "score_threshold": 8.0,
   "languages": [
@@ -10,77 +10,77 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/11/29/summary-zh.html",
-      "path": "docs/_posts/2026-11-29-summary-zh.md"
+      "url": "2026/11/30/summary-zh.html",
+      "path": "docs/_posts/2026-11-30-summary-zh.md"
     },
     "en": {
-      "url": "2026/11/29/summary-en.html",
-      "path": "docs/_posts/2026-11-29-summary-en.md"
+      "url": "2026/11/30/summary-en.html",
+      "path": "docs/_posts/2026-11-30-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "title_zh": "Audible 取消已购有声书的下载功能，引发用户强烈反弹",
-      "title_en": "Audible Removes Download Option for Purchased Audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "title": "Why I can't sell you a €1 email inbox",
+      "title_zh": "开发者称：欧盟合规成本让每月1欧元的邮箱服务无法出售",
+      "title_en": "Founder: EU compliance makes a €1/month email inbox unsellable",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Audible has removed the ability to download purchased audiobooks, sparking a large Hacker News backlash about digital ownership, DRM, and subscription lock-in.",
+      "summary": "A founder explains why EU compliance obligations make it impossible to profitably sell a €1/month email inbox, using it as a case study in regulatory burden on small providers.",
       "tags": [
-        "DRM",
-        "digital ownership",
-        "consumer rights",
-        "audiobooks",
-        "Amazon"
+        "EU regulation",
+        "email hosting",
+        "compliance",
+        "NIS2",
+        "indie business"
       ]
     },
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "title_zh": "初步研究追问：任务表述方式会改变 Claude Code 的行为吗？",
-      "title_en": "Preliminary Study Asks Whether Task Framing Changes Claude Code's Behavior",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A preliminary study examining whether Claude Code's behavior degrades or shifts under different task framings, sparking a large HN discussion about sandbagging, vendor Terms of Service, and AI safety.",
-      "tags": [
-        "AI safety",
-        "Claude Code",
-        "LLM alignment",
-        "sandbagging",
-        "developer tools"
-      ]
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "title_zh": "Hugging Face 上的恶意 GGUF 模型已致约 2400 名用户受害",
-      "title_en": "Malicious GGUF Models on Hugging Face Hit ~2,400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Malicious GGUF models distributed on Hugging Face infected roughly 2,400 users via hidden prompt injections in metadata/chat templates, exposing the lack of trust verification and sandboxing in the LLM model supply chain.",
-      "tags": [
-        "ai-security",
-        "supply-chain-attack",
-        "hugging-face",
-        "llm-inference",
-        "prompt-injection"
-      ]
-    },
-    {
-      "title": "澳洲法院裁定苹果须向第三方应用商店开放 iPhone  澳大利亚联邦法院裁定，苹果须从 2027 年 3 月 1 日起允许澳区 iPhone 用户通过第三方应用",
-      "title_zh": "澳大利亚联邦法院裁定苹果须在2027年前向第三方应用商店开放iPhone",
-      "title_en": "Australian Court Orders Apple to Open iPhone to Third-Party App Stores by 2027",
-      "url": "https://t.me/zaihuapd/45419",
+      "title": "Wine 11.0 正式发布，完整支持 WoW64 架构并引入 Linux 内核 NTSync  Wine 发布 11.0 稳定版，完成新的 WoW64 架构，",
+      "title_zh": "Wine 11.0 稳定版发布：完整 WoW64 架构、内核 NTSync 与 16 位应用支持",
+      "title_en": "Wine 11.0 Stable Released With Full WoW64, Kernel NTSync and 16-Bit Support",
+      "url": "https://t.me/zaihuapd/45428",
       "source": "telegram",
       "score": 8.0,
-      "summary": "An Australian federal court ruled that Apple must open Australian iPhones to third-party app stores, website app installation, and alternative payments by March 2027, following Epic's antitrust lawsuit.",
+      "summary": "Wine 11.0 stable is released with full new WoW64 architecture support, NTSync kernel integration, 16-bit app support, and graphics stack updates (EGL default, expanded Vulkan/Direct3D).",
       "tags": [
-        "Apple",
-        "antitrust",
-        "app stores",
-        "regulation",
-        "Epic v Apple"
+        "Wine",
+        "Linux",
+        "WoW64",
+        "NTSync",
+        "Gaming/Compatibility"
+      ]
+    },
+    {
+      "title": "MiniMax 内部模型复刻闭源反编译软件大部分功能，考虑限制软件克隆能力",
+      "title_zh": "MiniMax 称内部模型复刻了闭源反编译软件的大部分功能",
+      "title_en": "MiniMax says internal model cloned most of a closed-source decompiler's functionality",
+      "url": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "MiniMax reports its internal model autonomously reverse-engineered and largely reimplemented a well-known closed-source binary decompiler via thousands of agent sessions, achieving high success rates against commercial protectors and prompting internal discussion of limiting software-cloning capabilities.",
+      "tags": [
+        "AI agents",
+        "reverse engineering",
+        "LLM capabilities",
+        "software protection",
+        "binary analysis"
+      ]
+    },
+    {
+      "title": "得克萨斯大学达拉斯分校团队开发活细胞 DNA 存储技术，可加密写入人体细胞",
+      "title_zh": "得州大学达拉斯分校团队实现活体人体细胞加密DNA存储",
+      "title_en": "UT Dallas team stores encrypted data in living human cells",
+      "url": "https://news.utdallas.edu/science-technology/data-storage-in-living-cells-2026/",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "A UT Dallas team developed DNA CODEC, a method that can write encrypted digital information into the genomes of living human cells and reliably read it back over cell divisions.",
+      "tags": [
+        "DNA storage",
+        "synthetic biology",
+        "encryption",
+        "data storage",
+        "Nature Communications"
       ]
     }
   ]
