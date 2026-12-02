@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T10:18:23.305175+00:00",
-  "date": "2026-12-01",
-  "total_fetched": 41,
-  "important_count": 9,
+  "generated_at": "2026-12-02T17:07:33.481293+00:00",
+  "date": "2026-12-02",
+  "total_fetched": 38,
+  "important_count": 5,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,157 +10,93 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/01/summary-zh.html",
-      "path": "docs/_posts/2026-12-01-summary-zh.md"
+      "url": "2026/12/02/summary-zh.html",
+      "path": "docs/_posts/2026-12-02-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/01/summary-en.html",
-      "path": "docs/_posts/2026-12-01-summary-en.md"
+      "url": "2026/12/02/summary-en.html",
+      "path": "docs/_posts/2026-12-02-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "title_zh": "Anthropic 格密码研究动摇理论假设，但未攻破任何 NIST 标准",
-      "title_en": "Anthropic's Lattice Crypto Result Weakens a Theoretical Assumption, Breaks No NIST Standard",
-      "url": "https://cirg.org/statements/1/",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "title_zh": "NSA敦促立即向抗量子密码迁移",
+      "title_en": "NSA urges immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Anthropic researchers showed that quantum attacks on structured lattice cryptosystems (like ML-KEM/ML-DSA parameter families) scale better than previously assumed, undermining a theoretical hardness assumption without breaking any practical NIST security targets or affecting unstructured lattice schemes.",
+      "summary": "The NSA is urging organizations to begin transitioning to post-quantum cryptography now to protect against future quantum decryption threats, prompting active debate about urgency and interpretation.",
       "tags": [
-        "cryptography",
         "post-quantum cryptography",
-        "lattice cryptography",
-        "quantum computing",
-        "security research"
+        "NSA",
+        "cybersecurity",
+        "cryptography policy",
+        "quantum computing"
       ]
     },
     {
-      "title": "We Must Pace the Frontier, Part 2",
-      "title_zh": "Dario Amodei 撰文主张有意放缓前沿 AI 发展节奏",
-      "title_en": "Dario Amodei argues for deliberately slowing frontier AI development",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "title_zh": "亚马逊发布首个开放权重模型 Ergo",
+      "title_en": "Amazon releases Ergo, its first open-weights LLM",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Dario Amodei's 'We Must Pace the Frontier, Part 2' argues for deliberately slowing the pace of frontier AI development, sparking a large, skeptical Hacker News debate about feasibility, competitive pressure, and the credibility of existential-risk arguments.",
+      "summary": "Amazon released Ergo, its first open-weights LLM, offering fast and cheap inference with strong benchmark results, which sparked HN debate over its restrictive license, conventional architecture, and the commoditization of models versus compute-based business models.",
       "tags": [
-        "ai-safety",
-        "ai-governance",
-        "frontier-models",
-        "ai-industry",
-        "existential-risk"
+        "open-weights-models",
+        "LLM",
+        "Amazon-AWS",
+        "model-licensing",
+        "AI-business-strategy"
       ]
     },
     {
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "title_zh": "Belfort Labs 实现全同态加密下的 Llama 3.1 8B 推理，速度达每秒 1.7 个 token",
-      "title_en": "Belfort Labs runs Llama 3.1 8B inference fully under homomorphic encryption at 1.7 tokens/sec",
-      "url": "https://bel.belfortlabs.com/",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "title_zh": "Simon Willison：让 LLM 写代码生成插图比图像模型更实用",
+      "title_en": "Simon Willison: Code-Driven AI Illustrations Beat Image Models for Usefulness",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Belfort Labs demonstrates homomorphically encrypted Llama 3.1 8B inference at 1.7 tokens per second, prompting informed discussion about FHE performance and privacy tradeoffs.",
+      "summary": "Simon Willison argues that having LLMs write code (e.g., SVG/HTML) to generate illustrations produces more useful, editable, and self-documenting output than prompt-based image models, sparking a nuanced HN debate about output quality, verifiability, and agent-driven creative tooling.",
       "tags": [
-        "homomorphic encryption",
-        "privacy-preserving ML",
-        "LLM inference",
-        "FHE",
-        "confidential computing"
+        "LLM code generation",
+        "AI illustrations",
+        "design tools",
+        "agentic AI",
+        "Hacker News discussion"
       ]
     },
     {
-      "title": "Writing a paper is no longer a signal",
-      "title_zh": "写论文已不再是可靠的能力信号",
-      "title_en": "Writing a Paper Is No Longer a Reliable Signal of Competence",
-      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-      "source": "hackernews",
+      "title": "ty 1.0",
+      "title_zh": "Astral 的 ty Python 类型检查器发布 1.0，官方推荐用于生产环境",
+      "title_en": "Astral's ty Python type checker reaches 1.0, recommended for production",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "rss",
       "score": 8.0,
-      "summary": "The article argues that writing papers is no longer a reliable signal of competence due to LLM-assisted writing, with discussion extending the concern to industry design documents and peer review.",
+      "summary": "Astral's ty Python type checker reaches 1.0 and is recommended for production, with OpenAI reporting a 24x median speedup and 73% lower peak memory after migrating.",
       "tags": [
-        "LLMs",
-        "academia",
-        "peer-review",
-        "software-engineering",
-        "AI-impact"
+        "python",
+        "type-checking",
+        "astral",
+        "developer-tools",
+        "django"
       ]
     },
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "title_zh": "nvdriver：面向英伟达 GPU 的净室开源 Rust 内核驱动",
-      "title_en": "nvdriver: A Clean-Room, Open-Source Rust Kernel Driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "hackernews",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "title_zh": "AT Protocol 推出 Spaces 公测，支持私有与群组数据共享",
+      "title_en": "AT Protocol Launches Spaces Public Beta for Private, Group-Scoped Data",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "source": "rss",
       "score": 8.0,
-      "summary": "nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs, drawing strong community interest and debate about feasibility, legality, and AI-assisted reverse engineering.",
+      "summary": "AT Protocol launches the public beta of Spaces, adding private and group-scoped data sharing to its previously all-public decentralized network while keeping data on users' Personal Data Servers.",
       "tags": [
-        "rust",
-        "linux-kernel",
-        "gpu-drivers",
-        "nvidia",
-        "reverse-engineering"
-      ]
-    },
-    {
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "title_zh": "CDN77 工程师发现 Nginx 变慢源自 cgroup 隐藏的 TCP 限流",
-      "title_en": "CDN77 Engineer Traces Nginx Slowdowns to Hidden cgroup TCP Throttling",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A CDN77 engineer's deep-dive debugging story revealing that Linux kernel memory-reclaim pressure heuristics inside memory cgroups were silently throttling TCP sockets, causing unexplained Nginx performance degradation.",
-      "tags": [
-        "linux-kernel",
-        "tcp",
-        "networking",
-        "debugging",
-        "cgroups"
-      ]
-    },
-    {
-      "title": "👁️ 英伟达扩大出口管制合规计划，将要求非美新型云服务商使用设备核验工具",
-      "title_zh": "英伟达扩大出口管制合规，要求非美新型云服务商使用设备核验工具",
-      "title_en": "NVIDIA Expands Export-Control Compliance, Requiring Device Verification for Non-U.S. Neoclouds",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "NVIDIA is expanding export-control compliance by requiring non-U.S. neocloud providers to use Fleet Intelligence device verification tools, covering over 100,000 data-center GPUs and adding senior compliance roles.",
-      "tags": [
-        "NVIDIA",
-        "export controls",
-        "AI infrastructure",
-        "cloud computing",
-        "compliance"
-      ]
-    },
-    {
-      "title": "👁️ 英伟达叫停对东南亚四国 AI 服务器出货  英伟达已要求主要制造伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运 AI 服务器。",
-      "title_zh": "英伟达叫停对东南亚四国 AI 服务器出货",
-      "title_en": "Nvidia halts AI server shipments to four Southeast Asian countries",
-      "url": "https://t.me/zaihuapd/45481",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Nvidia has reportedly asked manufacturing partners to halt AI server shipments to Malaysia, Singapore, Thailand, and Indonesia amid new U.S. export restrictions targeting China's access to advanced chips.",
-      "tags": [
-        "Nvidia",
-        "export controls",
-        "AI servers",
-        "Southeast Asia",
-        "US-China tech"
-      ]
-    },
-    {
-      "title": "🐧 腾讯向甲骨文租用 10 万枚 AI 芯片  腾讯与甲骨文签订价值约 70 亿美元的租约，租用约 10 万枚在中国买不到的先进 AI 芯片，成为其史上最大海外",
-      "title_zh": "腾讯以约70亿美元向甲骨文租用10万枚先进AI芯片",
-      "title_en": "Tencent Leases 100,000 Advanced AI Chips from Oracle in $7B Overseas Deal",
-      "url": "https://t.me/zaihuapd/45482",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Tencent signed a roughly $7 billion, five-year lease with Oracle for about 100,000 advanced AI chips housed in Southeast Asian data centers, sidestepping US rules that bar Chinese firms from buying such chips directly.",
-      "tags": [
-        "AI infrastructure",
-        "export controls",
-        "Tencent",
-        "Oracle",
-        "GPU compute"
+        "AT Protocol",
+        "Bluesky",
+        "decentralized social",
+        "privacy",
+        "protocol design"
       ]
     }
   ]
