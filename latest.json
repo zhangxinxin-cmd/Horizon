@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T17:07:33.481293+00:00",
-  "date": "2026-12-02",
-  "total_fetched": 38,
-  "important_count": 5,
+  "generated_at": "2026-12-03T21:15:58.285714+00:00",
+  "date": "2026-12-03",
+  "total_fetched": 35,
+  "important_count": 9,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,93 +10,157 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/02/summary-zh.html",
-      "path": "docs/_posts/2026-12-02-summary-zh.md"
+      "url": "2026/12/03/summary-zh.html",
+      "path": "docs/_posts/2026-12-03-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/02/summary-en.html",
-      "path": "docs/_posts/2026-12-02-summary-en.md"
+      "url": "2026/12/03/summary-en.html",
+      "path": "docs/_posts/2026-12-03-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-      "title_zh": "NSA敦促立即向抗量子密码迁移",
-      "title_en": "NSA urges immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "title_zh": "开源权重模型落后多少？Raschka 的差距分析引发激烈争论",
+      "title_en": "How Far Behind Are Open-Weight Models? Raschka's Gap Analysis Sparks Heated Debate",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "The NSA is urging organizations to begin transitioning to post-quantum cryptography now to protect against future quantum decryption threats, prompting active debate about urgency and interpretation.",
+      "summary": "An analysis of the performance gap between open-weight and closed AI models, accompanied by a lively HN discussion that debates the actual lag time and the two-way flow of innovation between open and closed labs.",
+      "tags": [
+        "open-weight-models",
+        "LLM-benchmarks",
+        "AI-competition",
+        "open-source-AI",
+        "model-performance"
+      ]
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "title_zh": "Tailscale v1.106 为 WireGuard 网状网络引入混合后量子密钥交换",
+      "title_en": "Tailscale v1.106 adds hybrid post-quantum key exchange to WireGuard mesh",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Tailscale v1.106 introduces post-quantum key exchange (hybrid PQC) in its WireGuard-based mesh networking stack, prompting discussion of partial PQC coverage in Noise handshakes, MITM vs. harvest-now-decrypt-later threat models, and the slow industry-wide transition.",
       "tags": [
         "post-quantum cryptography",
-        "NSA",
-        "cybersecurity",
-        "cryptography policy",
-        "quantum computing"
+        "Tailscale",
+        "WireGuard",
+        "network security",
+        "key exchange"
       ]
     },
     {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "title_zh": "亚马逊发布首个开放权重模型 Ergo",
-      "title_en": "Amazon releases Ergo, its first open-weights LLM",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "title_zh": "MiniMax-M4 发布：2.74 万亿参数开源多模态 MoE，宣称在华为芯片上取得高性能",
+      "title_en": "MiniMax-M4: 2.74T-parameter open-weight multimodal MoE claims big wins on Huawei chips",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Amazon released Ergo, its first open-weights LLM, offering fast and cheap inference with strong benchmark results, which sparked HN debate over its restrictive license, conventional architecture, and the commoditization of models versus compute-based business models.",
+      "summary": "MiniMax-M4 is a new open-weight, natively multimodal Mixture-of-Experts model whose release sparked discussion around its technical report, benchmark validity, and claimed cost efficiency on domestic Chinese hardware.",
       "tags": [
-        "open-weights-models",
         "LLM",
-        "Amazon-AWS",
-        "model-licensing",
-        "AI-business-strategy"
+        "Mixture-of-Experts",
+        "open-weight",
+        "multimodal",
+        "Huawei"
       ]
     },
     {
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "title_zh": "Simon Willison：让 LLM 写代码生成插图比图像模型更实用",
-      "title_en": "Simon Willison: Code-Driven AI Illustrations Beat Image Models for Usefulness",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "title_zh": "Cloudflare 承诺在 2027 年实现全面抗量子加密",
+      "title_en": "Cloudflare Pledges to Be Fully Post-Quantum by 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Simon Willison argues that having LLMs write code (e.g., SVG/HTML) to generate illustrations produces more useful, editable, and self-documenting output than prompt-based image models, sparking a nuanced HN debate about output quality, verifiability, and agent-driven creative tooling.",
+      "summary": "Cloudflare announced plans to become fully post-quantum by 2027, prompting active community debate about cryptography, security incentives, and centralization.",
       "tags": [
-        "LLM code generation",
-        "AI illustrations",
-        "design tools",
-        "agentic AI",
-        "Hacker News discussion"
+        "post-quantum cryptography",
+        "Cloudflare",
+        "internet security",
+        "quantum computing",
+        "web infrastructure"
       ]
     },
     {
-      "title": "ty 1.0",
-      "title_zh": "Astral 的 ty Python 类型检查器发布 1.0，官方推荐用于生产环境",
-      "title_en": "Astral's ty Python type checker reaches 1.0, recommended for production",
-      "url": "https://simonwillison.net/2026/Dec/1/ty/",
-      "source": "rss",
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "title_zh": "《科学》博客呼吁停止“X年内治愈癌症”的承诺",
+      "title_en": "Science blog urges an end to \"we'll cure cancer in X years\" promises",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "Astral's ty Python type checker reaches 1.0 and is recommended for production, with OpenAI reporting a 24x median speedup and 73% lower peak memory after migrating.",
+      "summary": "A critical commentary on promissory cancer-cure narratives, amplified by a rich HN discussion about AI hype, funding incentives, and the real bottlenecks in medical research.",
       "tags": [
-        "python",
-        "type-checking",
-        "astral",
-        "developer-tools",
-        "django"
+        "cancer research",
+        "science funding",
+        "AI hype",
+        "healthcare",
+        "HN discussion"
       ]
     },
     {
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "title_zh": "AT Protocol 推出 Spaces 公测，支持私有与群组数据共享",
-      "title_en": "AT Protocol Launches Spaces Public Beta for Private, Group-Scoped Data",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "source": "rss",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "title_zh": "misa77 声称解压速度最高达 zstd 三倍且压缩率更优",
+      "title_en": "misa77 claims up to 3x faster decompression than zstd with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "AT Protocol launches the public beta of Spaces, adding private and group-scoped data sharing to its previously all-public decentralized network while keeping data on users' Personal Data Servers.",
+      "summary": "misa77 is a new open-source compression algorithm claiming up to 3x faster decompression than zstd with better compression ratios, discussed and benchmarked on Hacker News.",
       "tags": [
-        "AT Protocol",
-        "Bluesky",
-        "decentralized social",
-        "privacy",
-        "protocol design"
+        "compression",
+        "algorithms",
+        "zstd",
+        "performance",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "title_zh": "Adobe 停用 Acrobat Pro 2020 永久许可证，引发用户强烈不满",
+      "title_en": "Adobe Deactivates Acrobat Pro 2020 Perpetual Licenses, Sparking User Outrage",
+      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Adobe has abruptly deactivated previously valid Acrobat Pro 2020 perpetual licenses, prompting community outrage and discussion about consumer rights and software ownership.",
+      "tags": [
+        "Adobe",
+        "software licensing",
+        "consumer rights",
+        "perpetual licenses",
+        "subscription model"
+      ]
+    },
+    {
+      "title": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 联合发表后量子密码学声明：",
+      "title_zh": "八大科技巨头联合支持 NIST 后量子密码标准，呼吁加速迁移",
+      "title_en": "Eight Tech Giants Back NIST Post-Quantum Standards and Urge Rapid Migration",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Eight major technology companies jointly endorsed NIST post-quantum cryptography standards and urged rapid migration, alongside NSA guidance pushing PQC adoption in national security systems and deprecating 256-bit elliptic curves.",
+      "tags": [
+        "post-quantum-cryptography",
+        "security",
+        "NIST-standards",
+        "industry-announcement",
+        "TLS"
+      ]
+    },
+    {
+      "title": "MiniMax 发布 M3 模型：1M 上下文、原生多模态，编程能力领先  MiniMax 正式发布 M3 模型，采用全新 MSA 稀疏注意力架构，支持最高 1",
+      "title_zh": "MiniMax 开源发布 M3 模型：100 万 token 上下文、原生多模态与 MSA 稀疏注意力",
+      "title_en": "MiniMax Releases Open-Source M3: 1M-Token Context, Native Multimodality, MSA Sparse Attention",
+      "url": "https://t.me/zaihuapd/45545",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "MiniMax open-sources M3, a 1M-context, natively multimodal model built on a new MSA sparse attention architecture that reportedly leads SWE-Bench Pro coding benchmarks.",
+      "tags": [
+        "LLM",
+        "open-source models",
+        "long context",
+        "multimodal",
+        "benchmarks"
       ]
     }
   ]
