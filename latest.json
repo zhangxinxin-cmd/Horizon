@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T21:15:58.285714+00:00",
-  "date": "2026-12-03",
-  "total_fetched": 35,
-  "important_count": 9,
+  "generated_at": "2026-12-04T10:52:56.439465+00:00",
+  "date": "2026-12-04",
+  "total_fetched": 40,
+  "important_count": 8,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,157 +10,141 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/03/summary-zh.html",
-      "path": "docs/_posts/2026-12-03-summary-zh.md"
+      "url": "2026/12/04/summary-zh.html",
+      "path": "docs/_posts/2026-12-04-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/03/summary-en.html",
-      "path": "docs/_posts/2026-12-03-summary-en.md"
+      "url": "2026/12/04/summary-en.html",
+      "path": "docs/_posts/2026-12-04-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "How Far Behind Are Open-Weight Models?",
-      "title_zh": "开源权重模型落后多少？Raschka 的差距分析引发激烈争论",
-      "title_en": "How Far Behind Are Open-Weight Models? Raschka's Gap Analysis Sparks Heated Debate",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "title_zh": "Chrome 将于 2027 年 3 月停止信任 ECDSA P-256 的 CA 密钥",
+      "title_en": "Chrome to Stop Trusting ECDSA P-256 CA Keys by March 2027",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Chrome outlines its plan to keep HTTPS connections safe, notably by phasing out trust for ECDSA P-256 CA keys in favor of post-quantum-ready cryptography.",
+      "tags": [
+        "HTTPS",
+        "Chrome",
+        "cryptography",
+        "post-quantum",
+        "certificates"
+      ]
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "title_zh": "Raschka 分析开放权重模型差距，引发基准争论",
+      "title_en": "Raschka Analyzes Open-Weight Model Gap Amid Hacker News Benchmark Debate",
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "An analysis of the performance gap between open-weight and closed AI models, accompanied by a lively HN discussion that debates the actual lag time and the two-way flow of innovation between open and closed labs.",
+      "summary": "An analysis by Sebastian Raschka of how far open-weight models lag behind closed frontier models, accompanied by a lively Hacker News debate on benchmark framing, information asymmetries, and the true size of the gap.",
       "tags": [
         "open-weight-models",
-        "LLM-benchmarks",
-        "AI-competition",
-        "open-source-AI",
-        "model-performance"
+        "llm",
+        "ai-benchmarks",
+        "model-distillation",
+        "ai-industry"
       ]
     },
     {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "title_zh": "Tailscale v1.106 为 WireGuard 网状网络引入混合后量子密钥交换",
-      "title_en": "Tailscale v1.106 adds hybrid post-quantum key exchange to WireGuard mesh",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "title": "Qwen4-35B-A3B",
+      "title_zh": "Qwen 发布 Qwen4-35B-A3B：面向本地推理的稀疏 MoE 开放权重模型",
+      "title_en": "Qwen Releases Qwen4-35B-A3B, a Sparse MoE Open-Weights Model Built for Local Inference",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Tailscale v1.106 introduces post-quantum key exchange (hybrid PQC) in its WireGuard-based mesh networking stack, prompting discussion of partial PQC coverage in Noise handshakes, MITM vs. harvest-now-decrypt-later threat models, and the slow industry-wide transition.",
+      "summary": "Qwen releases Qwen4-35B-A3B, a sparse MoE open-weights model that Hacker News commenters benchmark for local inference speed, quantization quality, coding ability, and finetuning potential against frontier and other local models.",
       "tags": [
-        "post-quantum cryptography",
-        "Tailscale",
-        "WireGuard",
-        "network security",
-        "key exchange"
-      ]
-    },
-    {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-      "title_zh": "MiniMax-M4 发布：2.74 万亿参数开源多模态 MoE，宣称在华为芯片上取得高性能",
-      "title_en": "MiniMax-M4: 2.74T-parameter open-weight multimodal MoE claims big wins on Huawei chips",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "MiniMax-M4 is a new open-weight, natively multimodal Mixture-of-Experts model whose release sparked discussion around its technical report, benchmark validity, and claimed cost efficiency on domestic Chinese hardware.",
-      "tags": [
-        "LLM",
-        "Mixture-of-Experts",
-        "open-weight",
-        "multimodal",
-        "Huawei"
+        "llm",
+        "open-weights",
+        "qwen",
+        "local-inference",
+        "benchmarks"
       ]
     },
     {
       "title": "Cloudflare will be fully post-quantum in 2027",
-      "title_zh": "Cloudflare 承诺在 2027 年实现全面抗量子加密",
-      "title_en": "Cloudflare Pledges to Be Fully Post-Quantum by 2027",
+      "title_zh": "Cloudflare 宣布将于 2027 年实现全面后量子化",
+      "title_en": "Cloudflare pledges to be fully post-quantum by 2027",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Cloudflare announced plans to become fully post-quantum by 2027, prompting active community debate about cryptography, security incentives, and centralization.",
+      "summary": "Cloudflare announces plans to become fully post-quantum by 2027, prompting significant discussion about cryptography, security, and centralization.",
       "tags": [
         "post-quantum cryptography",
         "Cloudflare",
-        "internet security",
-        "quantum computing",
-        "web infrastructure"
-      ]
-    },
-    {
-      "title": "I wish we’d stop talking about how we’re going to cure cancer",
-      "title_zh": "《科学》博客呼吁停止“X年内治愈癌症”的承诺",
-      "title_en": "Science blog urges an end to \"we'll cure cancer in X years\" promises",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A critical commentary on promissory cancer-cure narratives, amplified by a rich HN discussion about AI hype, funding incentives, and the real bottlenecks in medical research.",
-      "tags": [
-        "cancer research",
-        "science funding",
-        "AI hype",
-        "healthcare",
-        "HN discussion"
-      ]
-    },
-    {
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "title_zh": "misa77 声称解压速度最高达 zstd 三倍且压缩率更优",
-      "title_en": "misa77 claims up to 3x faster decompression than zstd with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "misa77 is a new open-source compression algorithm claiming up to 3x faster decompression than zstd with better compression ratios, discussed and benchmarked on Hacker News.",
-      "tags": [
-        "compression",
-        "algorithms",
-        "zstd",
-        "performance",
-        "open-source"
-      ]
-    },
-    {
-      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-      "title_zh": "Adobe 停用 Acrobat Pro 2020 永久许可证，引发用户强烈不满",
-      "title_en": "Adobe Deactivates Acrobat Pro 2020 Perpetual Licenses, Sparking User Outrage",
-      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Adobe has abruptly deactivated previously valid Acrobat Pro 2020 perpetual licenses, prompting community outrage and discussion about consumer rights and software ownership.",
-      "tags": [
-        "Adobe",
-        "software licensing",
-        "consumer rights",
-        "perpetual licenses",
-        "subscription model"
-      ]
-    },
-    {
-      "title": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 联合发表后量子密码学声明：",
-      "title_zh": "八大科技巨头联合支持 NIST 后量子密码标准，呼吁加速迁移",
-      "title_en": "Eight Tech Giants Back NIST Post-Quantum Standards and Urge Rapid Migration",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Eight major technology companies jointly endorsed NIST post-quantum cryptography standards and urged rapid migration, alongside NSA guidance pushing PQC adoption in national security systems and deprecating 256-bit elliptic curves.",
-      "tags": [
-        "post-quantum-cryptography",
         "security",
-        "NIST-standards",
-        "industry-announcement",
-        "TLS"
+        "internet infrastructure",
+        "privacy"
       ]
     },
     {
-      "title": "MiniMax 发布 M3 模型：1M 上下文、原生多模态，编程能力领先  MiniMax 正式发布 M3 模型，采用全新 MSA 稀疏注意力架构，支持最高 1",
-      "title_zh": "MiniMax 开源发布 M3 模型：100 万 token 上下文、原生多模态与 MSA 稀疏注意力",
-      "title_en": "MiniMax Releases Open-Source M3: 1M-Token Context, Native Multimodality, MSA Sparse Attention",
-      "url": "https://t.me/zaihuapd/45545",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "title_zh": "MiniMax-M4 发布：2.74 万亿参数开源多模态 MoE，支持百万级上下文",
+      "title_en": "MiniMax-M4: 2.74T-Parameter Open-Weight Multimodal MoE With 1M Context",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model whose release highlights strong throughput on Huawei domestic chips and sparks active community debate about benchmark validity and real-world performance.",
+      "tags": [
+        "LLMs",
+        "Mixture-of-Experts",
+        "Multimodal",
+        "Open-weight models",
+        "Huawei"
+      ]
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "title_zh": "OpenEuroLLM 发布 Prelude 9B：完全开源的 Apache-2.0 欧洲大模型",
+      "title_en": "OpenEuroLLM releases Prelude 9B, a fully open Apache-2.0 European LLM",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "The OpenEuroLLM consortium released Prelude 9B, a fully open Apache-2.0 European LLM with training data, code, intermediate checkpoints, and training logs, with a 32B model's training progress publicly observable.",
+      "tags": [
+        "open-source-llm",
+        "european-ai",
+        "model-release",
+        "training-transparency",
+        "ai-sovereignty"
+      ]
+    },
+    {
+      "title": "The Everything Store Now Sells Annapurna Silicon",
+      "title_zh": "AWS在re:Invent 2026发布Trainium3SR、Trainium4与Graviton5",
+      "title_en": "AWS Unveils Trainium3SR, Trainium4 and Graviton5 at re:Invent 2026",
+      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "AWS announced new custom silicon and low-latency infrastructure at re:Invent 2026, including Trainium3SR, Trainium4, Graviton5, and Ergo.",
+      "tags": [
+        "AWS",
+        "custom silicon",
+        "Trainium",
+        "Graviton",
+        "semiconductors"
+      ]
+    },
+    {
+      "title": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 联合发表后量子密码学声明：  我们强烈支持美国政府发布的指导",
+      "title_zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 联合支持美国后量子密码迁移指导",
+      "title_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back U.S. post-quantum cryptography guidance",
+      "url": "https://t.me/zaihuapd/45560",
       "source": "telegram",
       "score": 8.0,
-      "summary": "MiniMax open-sources M3, a 1M-context, natively multimodal model built on a new MSA sparse attention architecture that reportedly leads SWE-Bench Pro coding benchmarks.",
+      "summary": "Major tech companies including Amazon, Apple, Google, Microsoft, OpenAI, and Oracle jointly endorsed U.S. government guidance urging organizations to adopt NIST post-quantum cryptography standards and accelerate migration.",
       "tags": [
-        "LLM",
-        "open-source models",
-        "long context",
-        "multimodal",
-        "benchmarks"
+        "post-quantum cryptography",
+        "cybersecurity",
+        "NIST standards",
+        "industry coalition",
+        "PQC migration"
       ]
     }
   ]
