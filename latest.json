@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T10:52:56.439465+00:00",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T03:13:23.275262+00:00",
+  "date": "2026-12-05",
   "total_fetched": 40,
-  "important_count": 8,
+  "important_count": 7,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,141 +10,125 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/04/summary-zh.html",
-      "path": "docs/_posts/2026-12-04-summary-zh.md"
+      "url": "2026/12/05/summary-zh.html",
+      "path": "docs/_posts/2026-12-05-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/04/summary-en.html",
-      "path": "docs/_posts/2026-12-04-summary-en.md"
+      "url": "2026/12/05/summary-en.html",
+      "path": "docs/_posts/2026-12-05-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "title_zh": "Chrome 将于 2027 年 3 月停止信任 ECDSA P-256 的 CA 密钥",
-      "title_en": "Chrome to Stop Trusting ECDSA P-256 CA Keys by March 2027",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "title": "sgl-project/sglang released v1.0.0",
+      "title_zh": "SGLang v1.0.0 发布：引入 Rust 服务栈与统一路由器",
+      "title_en": "SGLang v1.0.0 Ships Rust Serving Stack and Unified Router",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "source": "github",
+      "score": 9.0,
+      "summary": "SGLang v1.0.0 marks the framework's first stable major release, introducing stricter compatibility rules, a Rust-based serving frontend, a unified router, and notable performance improvements for LLM inference.",
+      "tags": [
+        "SGLang",
+        "LLM Serving",
+        "Inference",
+        "Major Release",
+        "AI Infrastructure"
+      ]
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title_zh": "AI 或重现 NSA 早知椭圆曲线攻击，引发安全标准争论",
+      "title_en": "AI May Have Rediscovered NSA-Known Elliptic Curve Attack, Sparking Debate",
+      "url": "https://an.dywa.ng/ecc.html",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Chrome outlines its plan to keep HTTPS connections safe, notably by phasing out trust for ECDSA P-256 CA keys in favor of post-quantum-ready cryptography.",
+      "summary": "An analysis piece arguing that an AI may have independently rediscovered a cryptographic attack on elliptic curves that the NSA has reportedly known about since 2015, sparking expert debate about curve security and standards.",
       "tags": [
-        "HTTPS",
-        "Chrome",
         "cryptography",
-        "post-quantum",
-        "certificates"
+        "elliptic-curves",
+        "NSA",
+        "AI-for-security",
+        "standards"
       ]
     },
     {
-      "title": "How far behind are open-weight models?",
-      "title_zh": "Raschka 分析开放权重模型差距，引发基准争论",
-      "title_en": "Raschka Analyzes Open-Weight Model Gap Amid Hacker News Benchmark Debate",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title": "Intellectual Debt After Generative AI",
+      "title_zh": "Noema 文章警告：生成式 AI 正在累积\"智识债务\"",
+      "title_en": "Noema Essay Warns Generative AI Accumulates 'Intellectual Debt'",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "An analysis by Sebastian Raschka of how far open-weight models lag behind closed frontier models, accompanied by a lively Hacker News debate on benchmark framing, information asymmetries, and the true size of the gap.",
+      "summary": "The article examines how reliance on generative AI can accumulate intellectual debt by eroding human expertise and understanding, prompting discussion about who bears the cost of future maintenance and judgment.",
       "tags": [
-        "open-weight-models",
-        "llm",
-        "ai-benchmarks",
-        "model-distillation",
-        "ai-industry"
+        "generative AI",
+        "intellectual debt",
+        "AI and cognition",
+        "software maintenance",
+        "philosophy of technology"
       ]
     },
     {
-      "title": "Qwen4-35B-A3B",
-      "title_zh": "Qwen 发布 Qwen4-35B-A3B：面向本地推理的稀疏 MoE 开放权重模型",
-      "title_en": "Qwen Releases Qwen4-35B-A3B, a Sparse MoE Open-Weights Model Built for Local Inference",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "title_zh": "Weavon：9.3 MB 的 Rust 版 Pandoc 重写，速度提升 15 到 50 倍",
+      "title_en": "Weavon: a 9.3 MB Rust rewrite of Pandoc that runs 15-50x faster",
+      "url": "https://github.com/weavon/weavon",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Qwen releases Qwen4-35B-A3B, a sparse MoE open-weights model that Hacker News commenters benchmark for local inference speed, quantization quality, coding ability, and finetuning potential against frontier and other local models.",
+      "summary": "Weavon is a Rust rewrite claiming 99.93% Pandoc 3.13 compatibility, much faster performance, a far smaller binary, and built-in PDF generation without TeX.",
       "tags": [
-        "llm",
-        "open-weights",
-        "qwen",
-        "local-inference",
-        "benchmarks"
+        "Rust",
+        "Pandoc",
+        "document-conversion",
+        "PDF",
+        "open-source"
       ]
     },
     {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "title_zh": "Cloudflare 宣布将于 2027 年实现全面后量子化",
-      "title_en": "Cloudflare pledges to be fully post-quantum by 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Cloudflare announces plans to become fully post-quantum by 2027, prompting significant discussion about cryptography, security, and centralization.",
-      "tags": [
-        "post-quantum cryptography",
-        "Cloudflare",
-        "security",
-        "internet infrastructure",
-        "privacy"
-      ]
-    },
-    {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "title_zh": "MiniMax-M4 发布：2.74 万亿参数开源多模态 MoE，支持百万级上下文",
-      "title_en": "MiniMax-M4: 2.74T-Parameter Open-Weight Multimodal MoE With 1M Context",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model whose release highlights strong throughput on Huawei domestic chips and sparks active community debate about benchmark validity and real-world performance.",
-      "tags": [
-        "LLMs",
-        "Mixture-of-Experts",
-        "Multimodal",
-        "Open-weight models",
-        "Huawei"
-      ]
-    },
-    {
-      "title": "Prelude 9B open European model",
-      "title_zh": "OpenEuroLLM 发布 Prelude 9B：完全开源的 Apache-2.0 欧洲大模型",
-      "title_en": "OpenEuroLLM releases Prelude 9B, a fully open Apache-2.0 European LLM",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "The OpenEuroLLM consortium released Prelude 9B, a fully open Apache-2.0 European LLM with training data, code, intermediate checkpoints, and training logs, with a 32B model's training progress publicly observable.",
-      "tags": [
-        "open-source-llm",
-        "european-ai",
-        "model-release",
-        "training-transparency",
-        "ai-sovereignty"
-      ]
-    },
-    {
-      "title": "The Everything Store Now Sells Annapurna Silicon",
-      "title_zh": "AWS在re:Invent 2026发布Trainium3SR、Trainium4与Graviton5",
-      "title_en": "AWS Unveils Trainium3SR, Trainium4 and Graviton5 at re:Invent 2026",
-      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+      "title_zh": "SemiAnalysis：黄仁勋重返华盛顿，GPU走私指控甚嚣尘上",
+      "title_en": "SemiAnalysis: Jensen Huang Returns to Washington Amid GPU Smuggling Claims",
+      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
       "source": "rss",
       "score": 8.0,
-      "summary": "AWS announced new custom silicon and low-latency infrastructure at re:Invent 2026, including Trainium3SR, Trainium4, Graviton5, and Ergo.",
+      "summary": "An analysis of Jensen Huang, Nvidia, GPU smuggling, US export-control legislation, China's response, and future predictions for AI hardware geopolitics.",
       "tags": [
-        "AWS",
-        "custom silicon",
-        "Trainium",
-        "Graviton",
-        "semiconductors"
+        "Nvidia",
+        "export controls",
+        "AI hardware",
+        "semiconductors",
+        "geopolitics"
       ]
     },
     {
-      "title": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 联合发表后量子密码学声明：  我们强烈支持美国政府发布的指导",
-      "title_zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与 Oracle 联合支持美国后量子密码迁移指导",
-      "title_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back U.S. post-quantum cryptography guidance",
-      "url": "https://t.me/zaihuapd/45560",
+      "title": "🤖 谷歌发布 Gemini 4 Neon 模型  谷歌推出 Gemini 4 Neon，主打复杂软件工程、知识工作与科研工作流的快速端到端执行，已向开发者、企业",
+      "title_zh": "谷歌发布 Gemini 4 Neon，主攻编程智能体与科研工作流",
+      "title_en": "Google Releases Gemini 4 Neon, Aiming at Coding Agents and Research Workflows",
+      "url": "https://t.me/zaihuapd/45559",
       "source": "telegram",
       "score": 8.0,
-      "summary": "Major tech companies including Amazon, Apple, Google, Microsoft, OpenAI, and Oracle jointly endorsed U.S. government guidance urging organizations to adopt NIST post-quantum cryptography standards and accelerate migration.",
+      "summary": "Google announced Gemini 4 Neon, a new model targeting complex software engineering, knowledge work, and research workflows with benchmark-topping coding-agent performance and 1M-token context.",
       "tags": [
-        "post-quantum cryptography",
-        "cybersecurity",
-        "NIST standards",
-        "industry coalition",
-        "PQC migration"
+        "AI",
+        "Google Gemini",
+        "LLM",
+        "software engineering",
+        "model release"
+      ]
+    },
+    {
+      "title": "工信部拟以强制性国标禁止人形机器人诱导用户产生情感依赖  工信部将就制定人形机器人强制性伦理国家标准公开征求意见，方案拟限制情感陪伴功能，禁止机器人诱导用户产生",
+      "title_zh": "工信部拟推强制性伦理国标，禁止人形机器人诱导情感依赖",
+      "title_en": "China's MIIT drafts mandatory ethics standard banning humanoid robots from inducing emotional dependence",
+      "url": "https://t.me/zaihuapd/45566",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "China's MIIT is drafting a mandatory ethics standard for humanoid robots that would ban inducing emotional dependence and impose lifecycle requirements on consent, privacy, and data deletion.",
+      "tags": [
+        "AI regulation",
+        "humanoid robots",
+        "AI ethics",
+        "China policy",
+        "data privacy"
       ]
     }
   ]
