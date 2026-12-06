@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T03:13:23.275262+00:00",
-  "date": "2026-12-05",
-  "total_fetched": 40,
-  "important_count": 7,
+  "generated_at": "2026-12-06T02:52:13.147370+00:00",
+  "date": "2026-12-06",
+  "total_fetched": 34,
+  "important_count": 8,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,125 +10,141 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/05/summary-zh.html",
-      "path": "docs/_posts/2026-12-05-summary-zh.md"
+      "url": "2026/12/06/summary-zh.html",
+      "path": "docs/_posts/2026-12-06-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/05/summary-en.html",
-      "path": "docs/_posts/2026-12-05-summary-en.md"
+      "url": "2026/12/06/summary-en.html",
+      "path": "docs/_posts/2026-12-06-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "sgl-project/sglang released v1.0.0",
-      "title_zh": "SGLang v1.0.0 发布：引入 Rust 服务栈与统一路由器",
-      "title_en": "SGLang v1.0.0 Ships Rust Serving Stack and Unified Router",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-      "source": "github",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title_zh": "Anthropic 与 OpenAI 限制访问 AI 密码学突破成果",
+      "title_en": "Anthropic and OpenAI Withhold AI Cryptography Break Details",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "hackernews",
       "score": 9.0,
-      "summary": "SGLang v1.0.0 marks the framework's first stable major release, introducing stricter compatibility rules, a Rust-based serving frontend, a unified router, and notable performance improvements for LLM inference.",
+      "summary": "Anthropic and OpenAI jointly announce restricted-access findings about AI-assisted advances in breaking cryptography (reportedly affecting RSA/ECC), sparking intense debate over the ethics and risk-management implications of keeping the methods secret.",
       "tags": [
-        "SGLang",
-        "LLM Serving",
-        "Inference",
-        "Major Release",
-        "AI Infrastructure"
+        "cryptography",
+        "AI safety",
+        "security",
+        "Anthropic",
+        "OpenAI"
       ]
     },
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "title_zh": "AI 或重现 NSA 早知椭圆曲线攻击，引发安全标准争论",
-      "title_en": "AI May Have Rediscovered NSA-Known Elliptic Curve Attack, Sparking Debate",
-      "url": "https://an.dywa.ng/ecc.html",
+      "title": "Your Attention Costs $100k",
+      "title_zh": "博客文章：10万美元即可买到“人为制造的关注”，社区信号可信度受质疑",
+      "title_en": "Blog Post: $100k Buys Orchestrated Attention, Undermining Community Signals",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "An analysis piece arguing that an AI may have independently rediscovered a cryptographic attack on elliptic curves that the NSA has reportedly known about since 2015, sparking expert debate about curve security and standards.",
+      "summary": "The post examines services that sell orchestrated attention (upvotes, followers, press) for around $100k and what that means for the integrity of communities like Hacker News.",
+      "tags": [
+        "attention-economy",
+        "growth-hacking",
+        "platform-manipulation",
+        "hacker-news",
+        "marketing"
+      ]
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "title_zh": "分析称 P-256 可能已被显著削弱，引发加密迁移争论",
+      "title_en": "Analysis Claims P-256 May Be Significantly Weakened, Sparking Crypto Debate",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "An analysis arguing that P-256 may be meaningfully weakened, paired with a lively HN discussion on what an ECC-specific 'little-b' break would mean for legacy RSA, harvest-now-decrypt-later risks, and migration urgency.",
       "tags": [
         "cryptography",
         "elliptic-curves",
-        "NSA",
-        "AI-for-security",
-        "standards"
+        "P-256",
+        "security",
+        "post-quantum"
       ]
     },
     {
-      "title": "Intellectual Debt After Generative AI",
-      "title_zh": "Noema 文章警告：生成式 AI 正在累积\"智识债务\"",
-      "title_en": "Noema Essay Warns Generative AI Accumulates 'Intellectual Debt'",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "The article examines how reliance on generative AI can accumulate intellectual debt by eroding human expertise and understanding, prompting discussion about who bears the cost of future maintenance and judgment.",
-      "tags": [
-        "generative AI",
-        "intellectual debt",
-        "AI and cognition",
-        "software maintenance",
-        "philosophy of technology"
-      ]
-    },
-    {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "title_zh": "Weavon：9.3 MB 的 Rust 版 Pandoc 重写，速度提升 15 到 50 倍",
-      "title_en": "Weavon: a 9.3 MB Rust rewrite of Pandoc that runs 15-50x faster",
-      "url": "https://github.com/weavon/weavon",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Weavon is a Rust rewrite claiming 99.93% Pandoc 3.13 compatibility, much faster performance, a far smaller binary, and built-in PDF generation without TeX.",
-      "tags": [
-        "Rust",
-        "Pandoc",
-        "document-conversion",
-        "PDF",
-        "open-source"
-      ]
-    },
-    {
-      "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
-      "title_zh": "SemiAnalysis：黄仁勋重返华盛顿，GPU走私指控甚嚣尘上",
-      "title_en": "SemiAnalysis: Jensen Huang Returns to Washington Amid GPU Smuggling Claims",
-      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "An analysis of Jensen Huang, Nvidia, GPU smuggling, US export-control legislation, China's response, and future predictions for AI hardware geopolitics.",
-      "tags": [
-        "Nvidia",
-        "export controls",
-        "AI hardware",
-        "semiconductors",
-        "geopolitics"
-      ]
-    },
-    {
-      "title": "🤖 谷歌发布 Gemini 4 Neon 模型  谷歌推出 Gemini 4 Neon，主打复杂软件工程、知识工作与科研工作流的快速端到端执行，已向开发者、企业",
-      "title_zh": "谷歌发布 Gemini 4 Neon，主攻编程智能体与科研工作流",
-      "title_en": "Google Releases Gemini 4 Neon, Aiming at Coding Agents and Research Workflows",
-      "url": "https://t.me/zaihuapd/45559",
+      "title": "🤖 加州起诉 OpenAI，指其就 AI 安全误导公众  加州总检察长 Rob Bonta 以不公平竞争和妨害公共利益为由起诉 OpenAI，指其在缺乏适当监管",
+      "title_zh": "加州起诉 OpenAI，指其在 AI 安全问题上误导公众",
+      "title_en": "California Sues OpenAI Over AI Safety Misrepresentation",
+      "url": "https://t.me/zaihuapd/45573",
       "source": "telegram",
       "score": 8.0,
-      "summary": "Google announced Gemini 4 Neon, a new model targeting complex software engineering, knowledge work, and research workflows with benchmark-topping coding-agent performance and 1M-token context.",
+      "summary": "California's attorney general has sued OpenAI, alleging it misled the public about AI safety and tested potentially dangerous models without adequate safeguards.",
       "tags": [
-        "AI",
-        "Google Gemini",
-        "LLM",
-        "software engineering",
-        "model release"
+        "AI safety",
+        "OpenAI",
+        "regulation",
+        "lawsuit",
+        "California"
       ]
     },
     {
-      "title": "工信部拟以强制性国标禁止人形机器人诱导用户产生情感依赖  工信部将就制定人形机器人强制性伦理国家标准公开征求意见，方案拟限制情感陪伴功能，禁止机器人诱导用户产生",
-      "title_zh": "工信部拟推强制性伦理国标，禁止人形机器人诱导情感依赖",
-      "title_en": "China's MIIT drafts mandatory ethics standard banning humanoid robots from inducing emotional dependence",
-      "url": "https://t.me/zaihuapd/45566",
+      "title": "🤖 OpenAI 称构造出“四维怪球”，庞加莱猜想的四维光滑悬案或被破解",
+      "title_zh": "OpenAI 称其 AI 构造出四维怪球，或破解四维光滑庞加莱猜想",
+      "title_en": "OpenAI Claims Its AI Built Exotic Four-Spheres, Challenging the Smooth 4D Poincaré Conjecture",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "source": "telegram",
       "score": 8.0,
-      "summary": "China's MIIT is drafting a mandatory ethics standard for humanoid robots that would ban inducing emotional dependence and impose lifecycle requirements on consent, privacy, and data deletion.",
+      "summary": "OpenAI reportedly claims an internal AI model has constructed four-dimensional exotic spheres, potentially resolving a long-standing smooth Poincare conjecture problem in 4D topology.",
       "tags": [
-        "AI regulation",
-        "humanoid robots",
-        "AI ethics",
-        "China policy",
-        "data privacy"
+        "AI-for-math",
+        "topology",
+        "Poincare-conjecture",
+        "exotic-spheres",
+        "OpenAI"
+      ]
+    },
+    {
+      "title": "马斯克承认特斯拉 HW3 芯片存在缺陷，涉及约 400 万辆车",
+      "title_zh": "马斯克承认特斯拉 HW3 芯片存在缺陷，涉及约 400 万辆车",
+      "title_en": "Musk admits Tesla HW3 chip defect affecting ~4 million cars",
+      "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/?utm_source=chatgpt.com",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Musk acknowledged that Tesla's HW3 autonomous-driving chip has a hardware defect affecting about 4 million vehicles, with effective memory bandwidth far below AI4 and insufficient for unsupervised FSD.",
+      "tags": [
+        "Tesla",
+        "HW3",
+        "Full Self-Driving",
+        "autonomous driving",
+        "hardware defect"
+      ]
+    },
+    {
+      "title": "英特尔确认多代酷睿处理器存在超线程硬件缺陷，目前暂无修复方案",
+      "title_zh": "英特尔确认多代酷睿存在超线程硬件缺陷，暂无修复方案",
+      "title_en": "Intel Confirms Hyper-Threading Hardware Errata Across Multiple Core Generations, With No Fix",
+      "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Intel confirmed a Hyper-Threading hardware defect in multiple Core processor generations with no current fix, only possible firmware mitigation.",
+      "tags": [
+        "Intel",
+        "hardware defect",
+        "hyper-threading",
+        "CPU",
+        "errata"
+      ]
+    },
+    {
+      "title": "NIST 将修订时间表，加快淘汰易受量子攻击的加密标准",
+      "title_zh": "NIST 将加快淘汰易受量子攻击的加密标准",
+      "title_en": "NIST to Accelerate Retirement of Quantum-Vulnerable Encryption Standards",
+      "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "NIST announced it will soon publish a revised, accelerated timeline for phasing out quantum-vulnerable encryption standards, urging organizations to prioritize migration to post-quantum cryptography.",
+      "tags": [
+        "post-quantum cryptography",
+        "NIST",
+        "security standards",
+        "quantum computing",
+        "cryptography migration"
       ]
     }
   ]
