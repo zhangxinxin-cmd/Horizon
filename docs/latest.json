@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T02:52:13.147370+00:00",
-  "date": "2026-12-06",
-  "total_fetched": 34,
-  "important_count": 8,
+  "generated_at": "2026-12-07T02:56:43.254396+00:00",
+  "date": "2026-12-07",
+  "total_fetched": 28,
+  "important_count": 3,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,141 +10,61 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/06/summary-zh.html",
-      "path": "docs/_posts/2026-12-06-summary-zh.md"
+      "url": "2026/12/07/summary-zh.html",
+      "path": "docs/_posts/2026-12-07-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/06/summary-en.html",
-      "path": "docs/_posts/2026-12-06-summary-en.md"
+      "url": "2026/12/07/summary-en.html",
+      "path": "docs/_posts/2026-12-07-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "title_zh": "Anthropic 与 OpenAI 限制访问 AI 密码学突破成果",
-      "title_en": "Anthropic and OpenAI Withhold AI Cryptography Break Details",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "hackernews",
-      "score": 9.0,
-      "summary": "Anthropic and OpenAI jointly announce restricted-access findings about AI-assisted advances in breaking cryptography (reportedly affecting RSA/ECC), sparking intense debate over the ethics and risk-management implications of keeping the methods secret.",
-      "tags": [
-        "cryptography",
-        "AI safety",
-        "security",
-        "Anthropic",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "Your Attention Costs $100k",
-      "title_zh": "博客文章：10万美元即可买到“人为制造的关注”，社区信号可信度受质疑",
-      "title_en": "Blog Post: $100k Buys Orchestrated Attention, Undermining Community Signals",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "title_zh": "腾讯 Hy4 与 HyProver 攻克 140 道开放数学难题中的 65 道",
+      "title_en": "Tencent Hy4 and HyProver Solve 65 of 140 Open Math Problems",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "The post examines services that sell orchestrated attention (upvotes, followers, press) for around $100k and what that means for the integrity of communities like Hacker News.",
+      "summary": "Tencent claims Hy4 plus its multi-agent HyProver system solved 65 of 140 open mathematical benchmark problems, sparking HN discussion on Lean formalization benchmarks and the role of tooling versus raw model capability.",
       "tags": [
-        "attention-economy",
-        "growth-hacking",
-        "platform-manipulation",
-        "hacker-news",
-        "marketing"
+        "LLM",
+        "mathematics",
+        "Lean theorem proving",
+        "open-source models",
+        "benchmarking"
       ]
     },
     {
-      "title": "Yes, P-256 is probably cooked",
-      "title_zh": "分析称 P-256 可能已被显著削弱，引发加密迁移争论",
-      "title_en": "Analysis Claims P-256 May Be Significantly Weakened, Sparking Crypto Debate",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "An analysis arguing that P-256 may be meaningfully weakened, paired with a lively HN discussion on what an ECC-specific 'little-b' break would mean for legacy RSA, harvest-now-decrypt-later risks, and migration urgency.",
-      "tags": [
-        "cryptography",
-        "elliptic-curves",
-        "P-256",
-        "security",
-        "post-quantum"
-      ]
-    },
-    {
-      "title": "🤖 加州起诉 OpenAI，指其就 AI 安全误导公众  加州总检察长 Rob Bonta 以不公平竞争和妨害公共利益为由起诉 OpenAI，指其在缺乏适当监管",
-      "title_zh": "加州起诉 OpenAI，指其在 AI 安全问题上误导公众",
-      "title_en": "California Sues OpenAI Over AI Safety Misrepresentation",
-      "url": "https://t.me/zaihuapd/45573",
+      "title": "MiniMax M4 登顶国模第一：总参数 2.74 万亿，上下文 100 万 token  MiniMax 12 月 3 日发布技术报告，推出原生多模态 Mo",
+      "title_zh": "MiniMax M4 发布：2.74 万亿参数原生多模态 MoE，上下文 100 万 token",
+      "title_en": "MiniMax M4: 2.74T-Parameter Native Multimodal MoE With 1M-Token Context",
+      "url": "https://t.me/zaihuapd/45601",
       "source": "telegram",
       "score": 8.0,
-      "summary": "California's attorney general has sued OpenAI, alleging it misled the public about AI safety and tested potentially dangerous models without adequate safeguards.",
+      "summary": "MiniMax released a technical report for M4, a 2.74-trillion-parameter native multimodal MoE model with a 1M-token context window that it claims leads open-source models on long-horizon coding and agentic tasks, with weights not yet published.",
       "tags": [
-        "AI safety",
-        "OpenAI",
-        "regulation",
-        "lawsuit",
-        "California"
+        "LLM",
+        "Mixture-of-Experts",
+        "Multimodal",
+        "Long Context",
+        "Model Release"
       ]
     },
     {
-      "title": "🤖 OpenAI 称构造出“四维怪球”，庞加莱猜想的四维光滑悬案或被破解",
-      "title_zh": "OpenAI 称其 AI 构造出四维怪球，或破解四维光滑庞加莱猜想",
-      "title_en": "OpenAI Claims Its AI Built Exotic Four-Spheres, Challenging the Smooth 4D Poincaré Conjecture",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "🤖 谷歌 DeepMind 开源 Formal Papers，给论文进行大规模形式化验证",
+      "title_zh": "谷歌 DeepMind 开源 Formal Papers：近 2.8 万篇论文的 Lean 4 形式化版本",
+      "title_en": "Google DeepMind Open-Sources Formal Papers: Lean 4 Formalizations of ~28,000 Papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
       "source": "telegram",
       "score": 8.0,
-      "summary": "OpenAI reportedly claims an internal AI model has constructed four-dimensional exotic spheres, potentially resolving a long-standing smooth Poincare conjecture problem in 4D topology.",
+      "summary": "谷歌 DeepMind 开源 Formal Papers，用 Lean 4 对近 2.8 万篇论文进行大规模形式化验证并标注部分关键结论被证伪。",
       "tags": [
-        "AI-for-math",
-        "topology",
-        "Poincare-conjecture",
-        "exotic-spheres",
-        "OpenAI"
-      ]
-    },
-    {
-      "title": "马斯克承认特斯拉 HW3 芯片存在缺陷，涉及约 400 万辆车",
-      "title_zh": "马斯克承认特斯拉 HW3 芯片存在缺陷，涉及约 400 万辆车",
-      "title_en": "Musk admits Tesla HW3 chip defect affecting ~4 million cars",
-      "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/?utm_source=chatgpt.com",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Musk acknowledged that Tesla's HW3 autonomous-driving chip has a hardware defect affecting about 4 million vehicles, with effective memory bandwidth far below AI4 and insufficient for unsupervised FSD.",
-      "tags": [
-        "Tesla",
-        "HW3",
-        "Full Self-Driving",
-        "autonomous driving",
-        "hardware defect"
-      ]
-    },
-    {
-      "title": "英特尔确认多代酷睿处理器存在超线程硬件缺陷，目前暂无修复方案",
-      "title_zh": "英特尔确认多代酷睿存在超线程硬件缺陷，暂无修复方案",
-      "title_en": "Intel Confirms Hyper-Threading Hardware Errata Across Multiple Core Generations, With No Fix",
-      "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Intel confirmed a Hyper-Threading hardware defect in multiple Core processor generations with no current fix, only possible firmware mitigation.",
-      "tags": [
-        "Intel",
-        "hardware defect",
-        "hyper-threading",
-        "CPU",
-        "errata"
-      ]
-    },
-    {
-      "title": "NIST 将修订时间表，加快淘汰易受量子攻击的加密标准",
-      "title_zh": "NIST 将加快淘汰易受量子攻击的加密标准",
-      "title_en": "NIST to Accelerate Retirement of Quantum-Vulnerable Encryption Standards",
-      "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "NIST announced it will soon publish a revised, accelerated timeline for phasing out quantum-vulnerable encryption standards, urging organizations to prioritize migration to post-quantum cryptography.",
-      "tags": [
-        "post-quantum cryptography",
-        "NIST",
-        "security standards",
-        "quantum computing",
-        "cryptography migration"
+        "Formal Verification",
+        "Lean 4",
+        "AI for Math",
+        "DeepMind",
+        "Open Source"
       ]
     }
   ]
