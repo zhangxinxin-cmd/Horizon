@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T02:56:43.254396+00:00",
-  "date": "2026-12-07",
-  "total_fetched": 28,
-  "important_count": 3,
+  "generated_at": "2026-12-08T07:20:42.325538+00:00",
+  "date": "2026-12-08",
+  "total_fetched": 36,
+  "important_count": 4,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,61 +10,77 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/07/summary-zh.html",
-      "path": "docs/_posts/2026-12-07-summary-zh.md"
+      "url": "2026/12/08/summary-zh.html",
+      "path": "docs/_posts/2026-12-08-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/07/summary-en.html",
-      "path": "docs/_posts/2026-12-07-summary-en.md"
+      "url": "2026/12/08/summary-en.html",
+      "path": "docs/_posts/2026-12-08-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "title_zh": "腾讯 Hy4 与 HyProver 攻克 140 道开放数学难题中的 65 道",
-      "title_en": "Tencent Hy4 and HyProver Solve 65 of 140 Open Math Problems",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "title_zh": "Linux 内核自 4.11 起的漏洞允许非特权用户劫持 TCP 端口",
+      "title_en": "Linux kernel bug since 4.11 lets unprivileged users hijack TCP ports",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Tencent claims Hy4 plus its multi-agent HyProver system solved 65 of 140 open mathematical benchmark problems, sparking HN discussion on Lean formalization benchmarks and the role of tooling versus raw model capability.",
+      "summary": "A Linux kernel bug since 4.11 enables unprivileged users to hijack TCP ports, with community discussion on real-world exploitability and defenses.",
       "tags": [
-        "LLM",
-        "mathematics",
-        "Lean theorem proving",
-        "open-source models",
-        "benchmarking"
+        "Linux",
+        "security",
+        "TCP",
+        "vulnerability",
+        "kernel"
       ]
     },
     {
-      "title": "MiniMax M4 登顶国模第一：总参数 2.74 万亿，上下文 100 万 token  MiniMax 12 月 3 日发布技术报告，推出原生多模态 Mo",
-      "title_zh": "MiniMax M4 发布：2.74 万亿参数原生多模态 MoE，上下文 100 万 token",
-      "title_en": "MiniMax M4: 2.74T-Parameter Native Multimodal MoE With 1M-Token Context",
-      "url": "https://t.me/zaihuapd/45601",
-      "source": "telegram",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "title_zh": "TeamViewer 修复 CVSS 10.0 客户端远程代码执行漏洞链",
+      "title_en": "TeamViewer fixes CVSS 10.0 client RCE vulnerability chain",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "MiniMax released a technical report for M4, a 2.74-trillion-parameter native multimodal MoE model with a 1M-token context window that it claims leads open-source models on long-horizon coding and agentic tasks, with weights not yet published.",
+      "summary": "A critical CVSS 10.0 vulnerability chain in TeamViewer clients could enable network-based code execution, prompting urgent updates and server-side mitigations.",
       "tags": [
-        "LLM",
-        "Mixture-of-Experts",
-        "Multimodal",
-        "Long Context",
-        "Model Release"
+        "security vulnerability",
+        "TeamViewer",
+        "remote code execution",
+        "CVSS",
+        "patch management"
       ]
     },
     {
-      "title": "🤖 谷歌 DeepMind 开源 Formal Papers，给论文进行大规模形式化验证",
-      "title_zh": "谷歌 DeepMind 开源 Formal Papers：近 2.8 万篇论文的 Lean 4 形式化版本",
-      "title_en": "Google DeepMind Open-Sources Formal Papers: Lean 4 Formalizations of ~28,000 Papers",
-      "url": "https://github.com/google-deepmind/formal-papers",
+      "title": "✈️ 研究员称 Telegram 存在远程代码执行漏洞，播放语音消息即可控制设备  12 月 7 日，安全公司 FearsOff 联合创始人兼 CTO Kiri",
+      "title_zh": "研究人员称 Telegram 存在 RCE 漏洞，一条语音消息即可控制设备",
+      "title_en": "Researchers Claim Telegram RCE Flaw Lets a Voice Message Hijack Devices",
+      "url": "https://t.me/zaihuapd/45623",
       "source": "telegram",
       "score": 8.0,
-      "summary": "谷歌 DeepMind 开源 Formal Papers，用 Lean 4 对近 2.8 万篇论文进行大规模形式化验证并标注部分关键结论被证伪。",
+      "summary": "研究人员披露 Telegram 存在高危 RCE 漏洞，攻击者可通过特制语音消息在用户播放后执行恶意代码，影响 iOS、Android 及桌面端。",
       "tags": [
-        "Formal Verification",
-        "Lean 4",
-        "AI for Math",
-        "DeepMind",
-        "Open Source"
+        "安全漏洞",
+        "远程代码执行",
+        "Telegram",
+        "移动安全",
+        "桌面安全"
+      ]
+    },
+    {
+      "title": "英伟达、微软、OpenAI 与 Notion 组建“智能体联盟”联盟",
+      "title_zh": "英伟达、微软、OpenAI 与 Notion 组建“智能体联盟”，推动 AI 智能体互操作",
+      "title_en": "Nvidia, Microsoft, OpenAI and Notion Form \"Agent Alliance\" for Interoperable AI Agents",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Nvidia, Microsoft, OpenAI and Notion announced an industry alliance, initiated by Notion, to make AI agents interoperable across platforms by extending existing specs like MCP, AGENTS.md, Agent Skills and Agent Plugins, while leaving users' memory and preferences on each original platform.",
+      "tags": [
+        "AI agents",
+        "interoperability standards",
+        "MCP",
+        "industry alliance",
+        "agent tooling"
       ]
     }
   ]
