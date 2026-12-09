@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T07:20:42.325538+00:00",
-  "date": "2026-12-08",
-  "total_fetched": 36,
-  "important_count": 4,
+  "generated_at": "2026-12-09T06:17:03.380270+00:00",
+  "date": "2026-12-09",
+  "total_fetched": 39,
+  "important_count": 9,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,77 +10,157 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/08/summary-zh.html",
-      "path": "docs/_posts/2026-12-08-summary-zh.md"
+      "url": "2026/12/09/summary-zh.html",
+      "path": "docs/_posts/2026-12-09-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/08/summary-en.html",
-      "path": "docs/_posts/2026-12-08-summary-en.md"
+      "url": "2026/12/09/summary-en.html",
+      "path": "docs/_posts/2026-12-09-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "title_zh": "Linux 内核自 4.11 起的漏洞允许非特权用户劫持 TCP 端口",
-      "title_en": "Linux kernel bug since 4.11 lets unprivileged users hijack TCP ports",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title": "vllm-project/vllm released v0.35.0",
+      "title_zh": "vLLM v0.35.0 发布：1709 个提交，新增大量模型支持",
+      "title_en": "vLLM v0.35.0 ships 1,709 commits with broad new model support",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "source": "github",
+      "score": 8.0,
+      "summary": "vLLM v0.35.0 ships 1709 commits adding support for a wide range of new models (Kimi K3.1 Pro, Tencent HY4, Thinking Machines Inkling 2, Nemotron, DeepSeek-V4.1, and more) across NVIDIA and AMD hardware with speculative decoding, multimodal, and disaggregated serving features.",
+      "tags": [
+        "vllm",
+        "llm-inference",
+        "model-serving",
+        "gpu-optimization",
+        "release-notes"
+      ]
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "title_zh": "Google 发布 Anneal：面向 Rust 的 Lean 4 形式化验证器",
+      "title_en": "Google releases Anneal, a Lean 4 formal verifier for Rust",
+      "url": "https://github.com/google/anneal",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A Linux kernel bug since 4.11 enables unprivileged users to hijack TCP ports, with community discussion on real-world exploitability and defenses.",
+      "summary": "Google's Anneal project enables formal verification of Rust programs using Lean 4, sparking expert discussion on verification approaches and tool comparisons.",
       "tags": [
-        "Linux",
+        "Rust",
+        "formal-verification",
+        "Lean 4",
+        "programming-languages",
+        "Google"
+      ]
+    },
+    {
+      "title": "Nano Banana 3",
+      "title_zh": "Google 发布 Nano Banana 3，号称迄今最精准的 Gemini 图像模型",
+      "title_en": "Google launches Nano Banana 3, its most precise Gemini image model yet",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Google announces Nano Banana 3, a new Gemini image-generation model, prompting high-interest Hacker News discussion with hands-on comparisons and examples.",
+      "tags": [
+        "AI",
+        "image-generation",
+        "Google",
+        "Gemini",
+        "model-release"
+      ]
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "title_zh": "高德纳讲座《Claude与计算机程序设计艺术》引发热议",
+      "title_en": "Donald Knuth Lectures on Claude and The Art of Computer Programming",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A LessWrong write-up of Donald Knuth's lecture 'Claude and The Art of Computer Programming,' covering his reflections on AI and programming, with lively HN commentary from attendees and readers.",
+      "tags": [
+        "Donald Knuth",
+        "AI/LLM",
+        "computer science history",
+        "programming",
+        "community discussion"
+      ]
+    },
+    {
+      "title": "Vega",
+      "title_zh": "Niantic Spatial 发布 Vega：面向物理世界的 4D 空间基础模型",
+      "title_en": "Niantic Spatial Unveils Vega, a Real-World Foundation Model for 4D Mapping",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Niantic Spatial introduces Vega, a geospatial AI system for large-scale 3D reconstruction, prompting discussion about city-scale mapping, robotics applications, and data-use concerns.",
+      "tags": [
+        "geospatial AI",
+        "3D reconstruction",
+        "spatial computing",
+        "Niantic",
+        "robotics"
+      ]
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "title_zh": "HashiCorp 披露 CI 系统安全更新，供应链攻击担忧升温",
+      "title_en": "HashiCorp Discloses CI System Security Update as Supply-Chain Fears Grow",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "HashiCorp disclosed a security update about its CI systems, prompting broad discussion of a possible supply-chain compromise and sharing of related indicators of compromise by other affected companies.",
+      "tags": [
         "security",
-        "TCP",
-        "vulnerability",
-        "kernel"
+        "supply-chain",
+        "ci-cd",
+        "hashicorp",
+        "incident-response"
       ]
     },
     {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "title_zh": "TeamViewer 修复 CVSS 10.0 客户端远程代码执行漏洞链",
-      "title_en": "TeamViewer fixes CVSS 10.0 client RCE vulnerability chain",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "title_zh": "欧盟借闭门三方谈判暗推“聊天监控”",
+      "title_en": "EU's Chat Control pushed through backdoor trilogue negotiations",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A critical CVSS 10.0 vulnerability chain in TeamViewer clients could enable network-based code execution, prompting urgent updates and server-side mitigations.",
+      "summary": "Analysis of the EU's renewed effort to pass Chat Control (client-side message scanning) through trilogue negotiations, with community discussion highlighting that the latest trilogue ended without agreement and that the Council's own lawyers deem blanket detection orders indiscriminate surveillance.",
       "tags": [
-        "security vulnerability",
-        "TeamViewer",
-        "remote code execution",
-        "CVSS",
-        "patch management"
+        "privacy",
+        "EU policy",
+        "surveillance",
+        "encryption",
+        "digital rights"
       ]
     },
     {
-      "title": "✈️ 研究员称 Telegram 存在远程代码执行漏洞，播放语音消息即可控制设备  12 月 7 日，安全公司 FearsOff 联合创始人兼 CTO Kiri",
-      "title_zh": "研究人员称 Telegram 存在 RCE 漏洞，一条语音消息即可控制设备",
-      "title_en": "Researchers Claim Telegram RCE Flaw Lets a Voice Message Hijack Devices",
-      "url": "https://t.me/zaihuapd/45623",
+      "title": "美国安全局考虑限制 AI 密码学研究，谷歌、OpenAI 和 Anthropic 已暂停相关工作  两名知情人士对路透社称，美国国家安全局（NSA）正考虑限制 ",
+      "title_zh": "美国国家安全局考虑限制 AI 密码学研究，谷歌、OpenAI 与 Anthropic 已暂停相关工作",
+      "title_en": "NSA Weighs Restrictions on AI Cryptography Research; Google, OpenAI, Anthropic Pause Work",
+      "url": "https://t.me/zaihuapd/45649",
       "source": "telegram",
       "score": 8.0,
-      "summary": "研究人员披露 Telegram 存在高危 RCE 漏洞，攻击者可通过特制语音消息在用户播放后执行恶意代码，影响 iOS、Android 及桌面端。",
+      "summary": "The NSA is reportedly considering restricting AI cryptography research, prompting Google, OpenAI, and Anthropic to pause related work.",
       "tags": [
-        "安全漏洞",
-        "远程代码执行",
-        "Telegram",
-        "移动安全",
-        "桌面安全"
+        "AI policy",
+        "cryptography",
+        "NSA",
+        "security research",
+        "regulation"
       ]
     },
     {
-      "title": "英伟达、微软、OpenAI 与 Notion 组建“智能体联盟”联盟",
-      "title_zh": "英伟达、微软、OpenAI 与 Notion 组建“智能体联盟”，推动 AI 智能体互操作",
-      "title_en": "Nvidia, Microsoft, OpenAI and Notion Form \"Agent Alliance\" for Interoperable AI Agents",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "title": "欧盟将 AWS 与 Azure 列为“守门人”，限六个月合规",
+      "title_zh": "欧盟将 AWS 与 Azure 列为 DMA“守门人”，限六个月合规",
+      "title_en": "EU Designates AWS and Azure as DMA Gatekeepers, Giving Six Months to Comply",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
       "source": "telegram",
       "score": 8.0,
-      "summary": "Nvidia, Microsoft, OpenAI and Notion announced an industry alliance, initiated by Notion, to make AI agents interoperable across platforms by extending existing specs like MCP, AGENTS.md, Agent Skills and Agent Plugins, while leaving users' memory and preferences on each original platform.",
+      "summary": "The European Commission designated Amazon AWS and Microsoft Azure as DMA gatekeepers requiring compliance within six months, prompting both companies to push back, amid a broader list of seven regulated tech giants.",
       "tags": [
-        "AI agents",
-        "interoperability standards",
-        "MCP",
-        "industry alliance",
-        "agent tooling"
+        "EU DMA",
+        "cloud computing",
+        "AWS",
+        "Azure",
+        "tech regulation"
       ]
     }
   ]
