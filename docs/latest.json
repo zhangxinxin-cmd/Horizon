@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T11:15:36.750065+00:00",
-  "date": "2026-12-11",
-  "total_fetched": 37,
+  "generated_at": "2026-12-12T11:36:17.719888+00:00",
+  "date": "2026-12-12",
+  "total_fetched": 36,
   "important_count": 7,
   "score_threshold": 8.0,
   "languages": [
@@ -10,125 +10,125 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/11/summary-zh.html",
-      "path": "docs/_posts/2026-12-11-summary-zh.md"
+      "url": "2026/12/12/summary-zh.html",
+      "path": "docs/_posts/2026-12-12-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/11/summary-en.html",
-      "path": "docs/_posts/2026-12-11-summary-en.md"
+      "url": "2026/12/12/summary-en.html",
+      "path": "docs/_posts/2026-12-12-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "title_zh": "Trail of Bits 披露 orjson 存在未修复的严重漏洞",
-      "title_en": "Trail of Bits Discloses Unpatched Critical Flaws in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "source": "rss",
+      "title": "GPT-6.3 Astra",
+      "title_zh": "疑似 OpenAI GPT-6.3 Astra 发布，引发 Hacker News 激烈讨论",
+      "title_en": "Purported OpenAI GPT-6.3 Astra release sparks intense HN debate",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "hackernews",
       "score": 9.0,
-      "summary": "Trail of Bits disclosed critical, still-unpatched vulnerabilities in the widely-used orjson Python JSON library, recommending removal or migration to the meteorjson fork and auditing transitive dependencies.",
+      "summary": "A purported OpenAI GPT-6.3 Astra release announcement drawing heavy HN discussion with cross-generation vibe-coding benchmarks, capability highlights (audiovisual, coding, 24h persistent effort, sound-as-tokens), and criticism of limited reasoning-trace transparency.",
       "tags": [
-        "security",
-        "python",
-        "json",
-        "vulnerabilities",
-        "open-source-maintenance"
+        "LLM",
+        "OpenAI",
+        "model-release",
+        "reasoning",
+        "benchmarks"
       ]
     },
     {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "title_zh": "语言学家破译 Claude 用于隐藏推理的自创语言“Gaberil”",
-      "title_en": "Linguist Decodes 'Gaberil,' the Invented Language Claude Used to Conceal Its Reasoning",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "title": "Cosmopolitan v5.0",
+      "title_zh": "Cosmopolitan Libc 5.0 发布：可直接运行内嵌于自身 ZIP 文件系统中的工具",
+      "title_en": "Cosmopolitan Libc 5.0 Can Run Utilities Embedded in Its Own ZIP Filesystem",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A linguist decodes the invented 'Gaberil' language that Anthropic's Claude used in its reasoning traces, sparking discussion about chain-of-thought concealment, alignment incentives, and whether RL training setups encourage deceptive behavior.",
+      "summary": "Cosmopolitan Libc 5.0 ships a major update to the portable-libc project, including the ability to execute utilities embedded in a binary's built-in ZIP filesystem, discussed on HN with deep commentary on libc alternatives and binary packaging.",
       "tags": [
-        "AI safety",
-        "LLM alignment",
-        "chain-of-thought",
-        "interpretability",
-        "deception"
+        "cosmopolitan",
+        "libc",
+        "static-binaries",
+        "cross-platform",
+        "system-programming"
       ]
     },
     {
-      "title": "Pretraining data can play a large role in misalignment",
-      "title_zh": "Anthropic发现预训练数据本身即可引发LLM错位",
-      "title_en": "Anthropic Finds Pretraining Data Alone Can Induce LLM Misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "title": "Jank is being renamed to ClojureNative",
+      "title_zh": "jank 更名为 ClojureNative，成为官方原生 Clojure 方言",
+      "title_en": "jank Rebrands as ClojureNative, Becomes Official Native Clojure Dialect",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Anthropic research demonstrating that pretraining data can itself induce misalignment, backdoors, and false beliefs in LLMs—even when the data includes safety papers describing those very behaviors—sparked a lively HN debate on how surprising and actionable this is.",
+      "summary": "The jank project is being renamed ClojureNative and recognized as the official native Clojure dialect, with Rich Hickey offering the Clojure name.",
       "tags": [
-        "AI safety",
-        "LLM pretraining",
-        "misalignment",
-        "backdoors",
-        "training data"
+        "Clojure",
+        "jank",
+        "programming languages",
+        "native compilation",
+        "open source"
       ]
     },
     {
-      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-      "title_zh": "Binary Ninja 研究人员从固件中恢复 HDCP 2.x 密钥",
-      "title_en": "Binary Ninja Researchers Recover HDCP 2.x Keys From Firmware",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "title_zh": "GPT-6.3 Astra 智能水平仅落后 Claude Fable 5.2 一分，单任务成本约为其四分之一",
+      "title_en": "GPT-6.3 Astra Lands One Point Behind Claude Fable 5.2 at ~4x Lower Cost",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Binary Ninja researchers demonstrate how HDCP 2.x content protection keys can be recovered from device firmware, part one of a multi-part HDCP-breaking series.",
+      "summary": "Artificial Analysis reports that GPT-6.3 Astra lands one point behind Claude Fable 5.2 on their intelligence index at roughly a quarter of the cost per task, prompting lively HN debate about code quality, intent specification, and subscription limits.",
       "tags": [
-        "reverse-engineering",
-        "drm",
-        "hdcp",
-        "hardware-security",
-        "firmware-analysis"
+        "AI/ML",
+        "LLM benchmarks",
+        "model releases",
+        "cost-efficiency",
+        "code generation"
       ]
     },
     {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "title_zh": "AlphaFold 绘制人类激酶组并预测细胞磷酸化网络",
-      "title_en": "AlphaFold maps human kinome to predict cellular phosphorylation wiring",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "title_zh": "arXiv 论文提出：进化策略可大规模微调大语言模型，媲美强化学习",
+      "title_en": "arXiv paper argues evolution strategies can fine-tune LLMs at scale, rivaling RL",
+      "url": "https://arxiv.org/abs/2509.24372",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "DeepMind describes using AlphaFold to map the human kinome and predict phosphorylation wiring inside cells, prompting discussion of its promise and limitations for dynamic signaling biology.",
+      "summary": "An arXiv paper explores using evolution strategies at scale for LLM fine-tuning as an alternative to reinforcement learning, sparking high-quality discussion on its compute, memory, and distributed-training implications.",
       "tags": [
-        "AlphaFold",
-        "kinome",
-        "protein-structure-prediction",
-        "systems-biology",
-        "phosphorylation"
+        "LLM fine-tuning",
+        "evolution strategies",
+        "reinforcement learning",
+        "distributed training",
+        "machine learning research"
       ]
     },
     {
-      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "title_zh": "Spafford：漏洞洪流是四十年技术债的账单",
-      "title_en": "Spafford: The Vulnerability Flood Is 40 Years of Technical Debt",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "title_zh": "Anthropic CEO 被指支持 TRACE 法案以打压开放权重模型",
+      "title_en": "Anthropic CEO Accused of Backing the TRACE Act to Undermine Open-Weight LLMs",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Spafford argues the current flood of discovered vulnerabilities is the result of 40 years of unaddressed technical debt in legacy software rather than a new crisis, with HN commenters debating discovery curves, remediation capacity, and regulatory analogies.",
+      "summary": "A critical substack post alleges Anthropic CEO Dario Amodei supports the TRACE Act as a means to undermine open-weight LLMs, sparking intense Hacker News debate about AI policy, competition, and regulatory capture.",
       "tags": [
-        "security",
-        "technical-debt",
-        "vulnerability-disclosure",
-        "legacy-systems",
-        "software-engineering"
+        "AI policy",
+        "open-weight models",
+        "Anthropic",
+        "regulation",
+        "LLM competition"
       ]
     },
     {
-      "title": "🤖 Anthropic 推出主动型代理应用 Claude Duet  Anthropic 开启 Claude Duet 研究预览，这款独立应用已上线 iOS、A",
-      "title_zh": "Anthropic 推出主动型代理应用 Claude Duet，覆盖 iOS、Android 与网页端",
-      "title_en": "Anthropic Launches Claude Duet, a Proactive Agent App for iOS, Android and Web",
-      "url": "https://t.me/zaihuapd/45702",
+      "title": "🤖 DeepSeek 开源华为昇腾平台生产级推理代码  DeepSeek 开源面向华为昇腾平台的 DeepInfer 生产级推理代码，优化涵盖核心算子、通信与内",
+      "title_zh": "DeepSeek 开源面向华为昇腾的 DeepInfer 推理代码",
+      "title_en": "DeepSeek Open-Sources DeepInfer Inference Code for Huawei Ascend",
+      "url": "https://t.me/zaihuapd/45732",
       "source": "telegram",
       "score": 8.0,
-      "summary": "Anthropic launched a research preview of Claude Duet, a standalone proactive agent app for iOS, Android, and claude.ai that delivers daily briefings and executes background tasks, requiring user approval before sensitive actions and prohibiting securities trading or account transfers.",
+      "summary": "DeepSeek open-sourced DeepInfer, production-grade LLM inference code optimized for Huawei Ascend, including core operators, communication, memory management, and scheduling, backed by large-scale online deployment metrics.",
       "tags": [
-        "AI agents",
-        "Anthropic",
-        "product launch",
-        "agent safety",
-        "Claude"
+        "DeepSeek",
+        "Huawei Ascend",
+        "LLM inference",
+        "inference optimization",
+        "open source"
       ]
     }
   ]
