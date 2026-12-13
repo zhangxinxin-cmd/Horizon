@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T11:36:17.719888+00:00",
-  "date": "2026-12-12",
-  "total_fetched": 36,
+  "generated_at": "2026-12-13T09:21:29.402204+00:00",
+  "date": "2026-12-13",
+  "total_fetched": 23,
   "important_count": 7,
   "score_threshold": 8.0,
   "languages": [
@@ -10,125 +10,125 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/12/summary-zh.html",
-      "path": "docs/_posts/2026-12-12-summary-zh.md"
+      "url": "2026/12/13/summary-zh.html",
+      "path": "docs/_posts/2026-12-13-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/12/summary-en.html",
-      "path": "docs/_posts/2026-12-12-summary-en.md"
+      "url": "2026/12/13/summary-en.html",
+      "path": "docs/_posts/2026-12-13-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "GPT-6.3 Astra",
-      "title_zh": "疑似 OpenAI GPT-6.3 Astra 发布，引发 Hacker News 激烈讨论",
-      "title_en": "Purported OpenAI GPT-6.3 Astra release sparks intense HN debate",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "The abc conjecture [pdf]",
+      "title_zh": "OpenAI 发布预印本，声称证明 abc 猜想并给出约十万行 Lean 形式化",
+      "title_en": "OpenAI Preprint Claims abc Conjecture Proof With ~100k-Line Lean Formalization",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "hackernews",
-      "score": 9.0,
-      "summary": "A purported OpenAI GPT-6.3 Astra release announcement drawing heavy HN discussion with cross-generation vibe-coding benchmarks, capability highlights (audiovisual, coding, 24h persistent effort, sound-as-tokens), and criticism of limited reasoning-trace transparency.",
+      "score": 10.0,
+      "summary": "OpenAI releases a preprint (with Lean formalization) claiming a proof of the abc conjecture and related results, including the Riemann Hypothesis, sparking intense discussion about AI-driven mathematical discovery and competing labs.",
       "tags": [
-        "LLM",
-        "OpenAI",
-        "model-release",
-        "reasoning",
-        "benchmarks"
+        "abc-conjecture",
+        "automated-theorem-proving",
+        "Lean",
+        "number-theory",
+        "AI-for-math"
       ]
     },
     {
-      "title": "Cosmopolitan v5.0",
-      "title_zh": "Cosmopolitan Libc 5.0 发布：可直接运行内嵌于自身 ZIP 文件系统中的工具",
-      "title_en": "Cosmopolitan Libc 5.0 Can Run Utilities Embedded in Its Own ZIP Filesystem",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Cosmopolitan Libc 5.0 ships a major update to the portable-libc project, including the ability to execute utilities embedded in a binary's built-in ZIP filesystem, discussed on HN with deep commentary on libc alternatives and binary packaging.",
-      "tags": [
-        "cosmopolitan",
-        "libc",
-        "static-binaries",
-        "cross-platform",
-        "system-programming"
-      ]
-    },
-    {
-      "title": "Jank is being renamed to ClojureNative",
-      "title_zh": "jank 更名为 ClojureNative，成为官方原生 Clojure 方言",
-      "title_en": "jank Rebrands as ClojureNative, Becomes Official Native Clojure Dialect",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "title": "I found re-used images in Alzheimer's papers",
+      "title_zh": "Casey Handmer 用不到 100 美元的 GPU 流程在阿尔茨海默病论文中发现重复使用图像",
+      "title_en": "Casey Handmer's $100 GPU Pipeline Finds Reused Images in Alzheimer's Papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "The jank project is being renamed ClojureNative and recognized as the official native Clojure dialect, with Rich Hickey offering the Clojure name.",
+      "summary": "Casey Handmer built a cheap GPU-based image-matching pipeline and used it to uncover re-used image regions across Alzheimer's research papers by the same authors, sparking discussion about journal screening practices and research-integrity enforcement.",
       "tags": [
-        "Clojure",
-        "jank",
-        "programming languages",
-        "native compilation",
-        "open source"
+        "research-integrity",
+        "image-forensics",
+        "Alzheimers-research",
+        "scientific-publishing",
+        "GPU-tooling"
       ]
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "title_zh": "GPT-6.3 Astra 智能水平仅落后 Claude Fable 5.2 一分，单任务成本约为其四分之一",
-      "title_en": "GPT-6.3 Astra Lands One Point Behind Claude Fable 5.2 at ~4x Lower Cost",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "title": "The extended Riemann hypothesis",
+      "title_zh": "MIT 广义黎曼猜想页面引发 Hacker News 关于 AI 数学证明的激辩",
+      "title_en": "Hacker News Debates AI Math Proofs After MIT Extended Riemann Hypothesis Page",
+      "url": "https://math.mit.edu/~drew/erh/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Artificial Analysis reports that GPT-6.3 Astra lands one point behind Claude Fable 5.2 on their intelligence index at roughly a quarter of the cost per task, prompting lively HN debate about code quality, intent specification, and subscription limits.",
+      "summary": "A Hacker News discussion around an MIT page on the extended Riemann hypothesis, with commenters debating AI-generated math proofs, formal verification, and the value of mathematical understanding.",
       "tags": [
-        "AI/ML",
-        "LLM benchmarks",
-        "model releases",
-        "cost-efficiency",
-        "code generation"
+        "mathematics",
+        "number theory",
+        "AI-assisted proofs",
+        "formal verification",
+        "community discussion"
       ]
     },
     {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "title_zh": "arXiv 论文提出：进化策略可大规模微调大语言模型，媲美强化学习",
-      "title_en": "arXiv paper argues evolution strategies can fine-tune LLMs at scale, rivaling RL",
-      "url": "https://arxiv.org/abs/2509.24372",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "title_zh": "联发科 Wi-Fi AP 驱动漏洞可绕过 WPA2/WPA3 认证并触发预认证 DoS",
+      "title_en": "MediaTek Wi-Fi AP driver flaws allow WPA2/WPA3 bypass and pre-auth DoS",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "An arXiv paper explores using evolution strategies at scale for LLM fine-tuning as an alternative to reinforcement learning, sparking high-quality discussion on its compute, memory, and distributed-training implications.",
+      "summary": "MediaTek Wi-Fi AP driver vulnerabilities enable WPA2/WPA3 authentication bypass, SAE key recovery, and pre-auth denial of service across a very widely deployed chipset family.",
       "tags": [
-        "LLM fine-tuning",
-        "evolution strategies",
-        "reinforcement learning",
-        "distributed training",
-        "machine learning research"
+        "security",
+        "wifi",
+        "vulnerability-disclosure",
+        "mediatek",
+        "routers"
       ]
     },
     {
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "title_zh": "Anthropic CEO 被指支持 TRACE 法案以打压开放权重模型",
-      "title_en": "Anthropic CEO Accused of Backing the TRACE Act to Undermine Open-Weight LLMs",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "title_zh": "Home Assistant 2026.12.2 发布关键安全更新，修复 orjson 漏洞",
+      "title_en": "Home Assistant 2026.12.2 Ships Critical Security Fix for orjson Flaws",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A critical substack post alleges Anthropic CEO Dario Amodei supports the TRACE Act as a means to undermine open-weight LLMs, sparking intense Hacker News debate about AI policy, competition, and regulatory capture.",
+      "summary": "Home Assistant released a critical security update, with community discussion covering the underlying orjson vulnerability, upgrade issues, and mitigation practices.",
       "tags": [
-        "AI policy",
-        "open-weight models",
-        "Anthropic",
-        "regulation",
-        "LLM competition"
+        "Home Assistant",
+        "security vulnerability",
+        "orjson",
+        "open source",
+        "software updates"
       ]
     },
     {
-      "title": "🤖 DeepSeek 开源华为昇腾平台生产级推理代码  DeepSeek 开源面向华为昇腾平台的 DeepInfer 生产级推理代码，优化涵盖核心算子、通信与内",
-      "title_zh": "DeepSeek 开源面向华为昇腾的 DeepInfer 推理代码",
-      "title_en": "DeepSeek Open-Sources DeepInfer Inference Code for Huawei Ascend",
-      "url": "https://t.me/zaihuapd/45732",
+      "title": "日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响",
+      "title_zh": "日本 CA 机构 SECOM 签发 101 万张序列号可预测的缺陷证书",
+      "title_en": "Japanese CA SECOM issued 1.01 million certificates with predictable serial numbers",
+      "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2096366",
       "source": "telegram",
       "score": 8.0,
-      "summary": "DeepSeek open-sourced DeepInfer, production-grade LLM inference code optimized for Huawei Ascend, including core operators, communication, memory management, and scheduling, backed by large-scale online deployment metrics.",
+      "summary": "Japanese CA SECOM Trust Systems issued roughly 1.01 million certificates with weakly seeded, reproducible serial numbers, prompting Mozilla disclosure and remediation.",
       "tags": [
-        "DeepSeek",
-        "Huawei Ascend",
-        "LLM inference",
-        "inference optimization",
-        "open source"
+        "PKI",
+        "CA security",
+        "certificate issuance",
+        "random number generation",
+        "Mozilla"
+      ]
+    },
+    {
+      "title": "🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变  OpenAI 发布旗舰模型 GPT-6.3 Astra，当天",
+      "title_zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频",
+      "title_en": "OpenAI Releases Flagship Model GPT-6.3 Astra With Native Audio/Video Understanding",
+      "url": "https://t.me/zaihuapd/45738",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "OpenAI reportedly released GPT-6.3 Astra with native audio/video understanding, higher usage limits, faster API, and unchanged API pricing.",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "multimodal AI",
+        "model release",
+        "API pricing"
       ]
     }
   ]
