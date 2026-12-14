@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T09:21:29.402204+00:00",
-  "date": "2026-12-13",
-  "total_fetched": 23,
-  "important_count": 7,
+  "generated_at": "2026-12-14T09:45:15.882795+00:00",
+  "date": "2026-12-14",
+  "total_fetched": 32,
+  "important_count": 2,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,125 +10,45 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/13/summary-zh.html",
-      "path": "docs/_posts/2026-12-13-summary-zh.md"
+      "url": "2026/12/14/summary-zh.html",
+      "path": "docs/_posts/2026-12-14-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/13/summary-en.html",
-      "path": "docs/_posts/2026-12-13-summary-en.md"
+      "url": "2026/12/14/summary-en.html",
+      "path": "docs/_posts/2026-12-14-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "The abc conjecture [pdf]",
-      "title_zh": "OpenAI 发布预印本，声称证明 abc 猜想并给出约十万行 Lean 形式化",
-      "title_en": "OpenAI Preprint Claims abc Conjecture Proof With ~100k-Line Lean Formalization",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "title_zh": "一加平板 2 Pro 成功原生启动 macOS，AI 智能体辅助移植",
+      "title_en": "Native macOS Boots on OnePlus Pad 2 Pro, Ported With AI Agent Help",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
       "source": "hackernews",
-      "score": 10.0,
-      "summary": "OpenAI releases a preprint (with Lean formalization) claiming a proof of the abc conjecture and related results, including the Riemann Hypothesis, sparking intense discussion about AI-driven mathematical discovery and competing labs.",
+      "score": 8.0,
+      "summary": "A GitHub project documents getting native macOS booting on a OnePlus Pad 2 Pro tablet, apparently via AI-assisted porting, with HN discussion focusing on the feasibility of agent-driven OS bring-up and the shift toward agent prompts as install instructions.",
       "tags": [
-        "abc-conjecture",
-        "automated-theorem-proving",
-        "Lean",
-        "number-theory",
-        "AI-for-math"
+        "macOS",
+        "OS bring-up",
+        "ARM/tablet porting",
+        "AI agents",
+        "hacking/hardware modding"
       ]
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "title_zh": "Casey Handmer 用不到 100 美元的 GPU 流程在阿尔茨海默病论文中发现重复使用图像",
-      "title_en": "Casey Handmer's $100 GPU Pipeline Finds Reused Images in Alzheimer's Papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "title_zh": "Dropbear SSH 时序侧信道漏洞可泄露 ECDSA 私钥",
+      "title_en": "Dropbear SSH Timing Leak Lets Attackers Extract ECDSA Private Keys",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Casey Handmer built a cheap GPU-based image-matching pipeline and used it to uncover re-used image regions across Alzheimer's research papers by the same authors, sparking discussion about journal screening practices and research-integrity enforcement.",
-      "tags": [
-        "research-integrity",
-        "image-forensics",
-        "Alzheimers-research",
-        "scientific-publishing",
-        "GPU-tooling"
-      ]
-    },
-    {
-      "title": "The extended Riemann hypothesis",
-      "title_zh": "MIT 广义黎曼猜想页面引发 Hacker News 关于 AI 数学证明的激辩",
-      "title_en": "Hacker News Debates AI Math Proofs After MIT Extended Riemann Hypothesis Page",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A Hacker News discussion around an MIT page on the extended Riemann hypothesis, with commenters debating AI-generated math proofs, formal verification, and the value of mathematical understanding.",
-      "tags": [
-        "mathematics",
-        "number theory",
-        "AI-assisted proofs",
-        "formal verification",
-        "community discussion"
-      ]
-    },
-    {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "title_zh": "联发科 Wi-Fi AP 驱动漏洞可绕过 WPA2/WPA3 认证并触发预认证 DoS",
-      "title_en": "MediaTek Wi-Fi AP driver flaws allow WPA2/WPA3 bypass and pre-auth DoS",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "MediaTek Wi-Fi AP driver vulnerabilities enable WPA2/WPA3 authentication bypass, SAE key recovery, and pre-auth denial of service across a very widely deployed chipset family.",
+      "summary": "A timing side-channel vulnerability in Dropbear SSH can leak ECDSA host private keys, particularly concerning given the widespread use of Dropbear in unpatched embedded devices and routers.",
       "tags": [
         "security",
-        "wifi",
-        "vulnerability-disclosure",
-        "mediatek",
-        "routers"
-      ]
-    },
-    {
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "title_zh": "Home Assistant 2026.12.2 发布关键安全更新，修复 orjson 漏洞",
-      "title_en": "Home Assistant 2026.12.2 Ships Critical Security Fix for orjson Flaws",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Home Assistant released a critical security update, with community discussion covering the underlying orjson vulnerability, upgrade issues, and mitigation practices.",
-      "tags": [
-        "Home Assistant",
-        "security vulnerability",
-        "orjson",
-        "open source",
-        "software updates"
-      ]
-    },
-    {
-      "title": "日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响",
-      "title_zh": "日本 CA 机构 SECOM 签发 101 万张序列号可预测的缺陷证书",
-      "title_en": "Japanese CA SECOM issued 1.01 million certificates with predictable serial numbers",
-      "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2096366",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Japanese CA SECOM Trust Systems issued roughly 1.01 million certificates with weakly seeded, reproducible serial numbers, prompting Mozilla disclosure and remediation.",
-      "tags": [
-        "PKI",
-        "CA security",
-        "certificate issuance",
-        "random number generation",
-        "Mozilla"
-      ]
-    },
-    {
-      "title": "🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变  OpenAI 发布旗舰模型 GPT-6.3 Astra，当天",
-      "title_zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频",
-      "title_en": "OpenAI Releases Flagship Model GPT-6.3 Astra With Native Audio/Video Understanding",
-      "url": "https://t.me/zaihuapd/45738",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "OpenAI reportedly released GPT-6.3 Astra with native audio/video understanding, higher usage limits, faster API, and unchanged API pricing.",
-      "tags": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "multimodal AI",
-        "model release",
-        "API pricing"
+        "vulnerability",
+        "ssh",
+        "cryptography",
+        "embedded-systems"
       ]
     }
   ]
