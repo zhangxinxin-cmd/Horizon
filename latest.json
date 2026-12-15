@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T09:45:15.882795+00:00",
-  "date": "2026-12-14",
-  "total_fetched": 32,
-  "important_count": 2,
+  "generated_at": "2026-12-15T15:51:22.522406+00:00",
+  "date": "2026-12-15",
+  "total_fetched": 38,
+  "important_count": 7,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,45 +10,125 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/14/summary-zh.html",
-      "path": "docs/_posts/2026-12-14-summary-zh.md"
+      "url": "2026/12/15/summary-zh.html",
+      "path": "docs/_posts/2026-12-15-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/14/summary-en.html",
-      "path": "docs/_posts/2026-12-14-summary-en.md"
+      "url": "2026/12/15/summary-en.html",
+      "path": "docs/_posts/2026-12-15-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "title_zh": "一加平板 2 Pro 成功原生启动 macOS，AI 智能体辅助移植",
-      "title_en": "Native macOS Boots on OnePlus Pad 2 Pro, Ported With AI Agent Help",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "title_zh": "GPT-6.3 Astra 在视频生成与3D建模上赢得Hacker News热议好评",
+      "title_en": "GPT-6.3 Astra Wins Over Hacker News on Video and 3D Tasks",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A GitHub project documents getting native macOS booting on a OnePlus Pad 2 Pro tablet, apparently via AI-assisted porting, with HN discussion focusing on the feasibility of agent-driven OS bring-up and the shift toward agent prompts as install instructions.",
+      "summary": "Hacker News discussion of GPT-6.3 Astra's standout performance in video generation and 3D modeling, with commenters reporting it decisively beats prior models (Fable 5.2, Claude Opus 5.5) on custom benchmarks while using far fewer tokens.",
       "tags": [
-        "macOS",
-        "OS bring-up",
-        "ARM/tablet porting",
-        "AI agents",
-        "hacking/hardware modding"
+        "AI/ML",
+        "LLM",
+        "3D modeling",
+        "video generation",
+        "model release"
       ]
     },
     {
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "title_zh": "Dropbear SSH 时序侧信道漏洞可泄露 ECDSA 私钥",
-      "title_en": "Dropbear SSH Timing Leak Lets Attackers Extract ECDSA Private Keys",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "title": "Skydive",
+      "title_zh": "OpenAI 发布 Skydive：用语音让 ChatGPT 实时查看并操控你的 Mac",
+      "title_en": "OpenAI's Skydive Lets ChatGPT See and Run Your Mac by Voice",
+      "url": "https://openai.com/index/meet-skydive/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A timing side-channel vulnerability in Dropbear SSH can leak ECDSA host private keys, particularly concerning given the widespread use of Dropbear in unpatched embedded devices and routers.",
+      "summary": "OpenAI unveils 'Skydive,' a demo of fully hands-free, voice-driven computer use, prompting HN debate about the practicality, cognitive effects, and realism of conversational interfaces.",
       "tags": [
-        "security",
-        "vulnerability",
-        "ssh",
-        "cryptography",
-        "embedded-systems"
+        "OpenAI",
+        "voice interfaces",
+        "human-computer interaction",
+        "AI assistants",
+        "product announcement"
+      ]
+    },
+    {
+      "title": "Technical Review at Oxide",
+      "title_zh": "Oxide 的 RFD 801 正式确立技术评审流程，禁止由 LLM 撰写代码注释",
+      "title_en": "Oxide's RFD 801 Formalizes Technical Review, Bans LLM-Written Code Comments",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Oxide's RFD 0801 formalizes its technical review process, arguing that LLM-written code comments deprive authors of self-review and that writing prose is itself a core review mechanism, while also defining the role of AI-assisted review.",
+      "tags": [
+        "code-review",
+        "engineering-process",
+        "LLM",
+        "AI-assisted-development",
+        "software-quality"
+      ]
+    },
+    {
+      "title": "Gemini Agent",
+      "title_zh": "谷歌推出主动式消费级“Gemini Agent”",
+      "title_en": "Google Launches Proactive Consumer \"Gemini Agent\"",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Google launches a proactive consumer 'Gemini Agent' that initiates chats with users about relevant topics, debuting free in select countries with personal accounts and drawing HN debate over geo-restrictions and missing MCP/third-party support.",
+      "tags": [
+        "ai-agents",
+        "google-gemini",
+        "product-launch",
+        "llm-assistants",
+        "hacker-news"
+      ]
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "title_zh": "调查报道：美国安全公司Kryptos Logic为Predator间谍软件提供攻击代码",
+      "title_en": "Lighthouse Reports: US firm Kryptos Logic supplied code behind Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Lighthouse Reports investigation reveals that US cybersecurity firm Kryptos Logic supplied exploit code used in Intellexa's Predator spyware, raising questions about oversight of the zero-day trade.",
+      "tags": [
+        "cybersecurity",
+        "spyware",
+        "zero-day-exploits",
+        "surveillance",
+        "investigative-journalism"
+      ]
+    },
+    {
+      "title": "🤖 文件披露：Anthropic 砍书扫描数百万册训练 Claude，曾涉 LibGen 下载被罚 15 亿美元  《华盛顿邮报》披露，Anthropic 内部",
+      "title_zh": "文件披露：Anthropic 为训练 Claude 破坏性扫描数百万册图书",
+      "title_en": "Files Reveal Anthropic Destructively Scanned Millions of Books to Train Claude",
+      "url": "https://t.me/zaihuapd/45773",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "A Washington Post report reveals that Anthropic ran 'Project Panama' to destructively scan millions of physical books for training Claude, and that it had earlier downloaded shadow-library data such as LibGen; these issues were central to a copyright suit that ended in a roughly $1.5 billion settlement.",
+      "tags": [
+        "AI copyright",
+        "LLM training data",
+        "Anthropic",
+        "litigation",
+        "AI policy"
+      ]
+    },
+    {
+      "title": "英伟达暂停向中国供应四款符合美国出口管制规定的 AI 芯片",
+      "title_zh": "英伟达暂停向中国出货四款符合美国出口管制的 AI 芯片",
+      "title_en": "Nvidia Halts China Shipments of Four AI Chips That Meet U.S. Export Rules",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Nvidia has reportedly notified Chinese customers that it is halting shipments of four AI chip models (including L20, RTX Pro 5000, and RTX Pro 6000D) that comply with US export rules, and has cancelled a planned December small-batch RTX Pro 5500 delivery.",
+      "tags": [
+        "Nvidia",
+        "export controls",
+        "AI chips",
+        "US-China trade",
+        "supply chain"
       ]
     }
   ]
