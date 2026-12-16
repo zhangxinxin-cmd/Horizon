@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T15:51:22.522406+00:00",
-  "date": "2026-12-15",
-  "total_fetched": 38,
-  "important_count": 7,
+  "generated_at": "2026-12-16T09:40:19.289607+00:00",
+  "date": "2026-12-16",
+  "total_fetched": 39,
+  "important_count": 8,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,125 +10,142 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/15/summary-zh.html",
-      "path": "docs/_posts/2026-12-15-summary-zh.md"
+      "url": "2026/12/16/summary-zh.html",
+      "path": "docs/_posts/2026-12-16-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/15/summary-en.html",
-      "path": "docs/_posts/2026-12-15-summary-en.md"
+      "url": "2026/12/16/summary-en.html",
+      "path": "docs/_posts/2026-12-16-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "title_zh": "GPT-6.3 Astra 在视频生成与3D建模上赢得Hacker News热议好评",
-      "title_en": "GPT-6.3 Astra Wins Over Hacker News on Video and 3D Tasks",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "title_zh": "研究员因苹果无回应而公开 iOS 零日漏洞",
+      "title_en": "Researcher Publishes iOS Zero-Day After Apple Silence",
+      "url": "https://github.com/lostfnm/hotd0g",
       "source": "hackernews",
-      "score": 8.0,
-      "summary": "Hacker News discussion of GPT-6.3 Astra's standout performance in video generation and 3D modeling, with commenters reporting it decisively beats prior models (Fable 5.2, Claude Opus 5.5) on custom benchmarks while using far fewer tokens.",
+      "score": 9.0,
+      "summary": "A security researcher published an iOS zero-day exploit on GitHub after getting no response from Apple, claiming a malicious app can steal data from other apps and system apps without special permissions, sparking intense debate over Apple's bug bounty handling and disclosure ethics.",
       "tags": [
-        "AI/ML",
-        "LLM",
-        "3D modeling",
-        "video generation",
-        "model release"
+        "security",
+        "iOS",
+        "zero-day",
+        "vulnerability-disclosure",
+        "Apple"
       ]
     },
     {
-      "title": "Skydive",
-      "title_zh": "OpenAI 发布 Skydive：用语音让 ChatGPT 实时查看并操控你的 Mac",
-      "title_en": "OpenAI's Skydive Lets ChatGPT See and Run Your Mac by Voice",
-      "url": "https://openai.com/index/meet-skydive/",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "title_zh": "RTINGS 发现 LG 电视固件点名并针对其测试画面作弊",
+      "title_en": "RTINGS Finds LG TV Firmware Named and Targeted Its Test Patterns",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "OpenAI unveils 'Skydive,' a demo of fully hands-free, voice-driven computer use, prompting HN debate about the practicality, cognitive effects, and realism of conversational interfaces.",
+      "summary": "RTINGS discovered that television firmware (notably LG's) contained code referencing their name to detect and alter behavior on benchmark content, with LG issuing a partial firmware fix.",
       "tags": [
-        "OpenAI",
-        "voice interfaces",
-        "human-computer interaction",
-        "AI assistants",
-        "product announcement"
+        "benchmark-gaming",
+        "consumer-electronics",
+        "testing",
+        "firmware",
+        "ethics"
       ]
     },
     {
-      "title": "Technical Review at Oxide",
-      "title_zh": "Oxide 的 RFD 801 正式确立技术评审流程，禁止由 LLM 撰写代码注释",
-      "title_en": "Oxide's RFD 801 Formalizes Technical Review, Bans LLM-Written Code Comments",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "title_zh": "Krebs 警告：AI 攻击工具正在对技术债“强制平仓”",
+      "title_en": "Krebs: AI Attack Tools Are Calling In the Debt on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Oxide's RFD 0801 formalizes its technical review process, arguing that LLM-written code comments deprive authors of self-review and that writing prose is itself a core review mechanism, while also defining the role of AI-assisted review.",
+      "summary": "Krebs on Security argues AI-driven attack tools are rapidly exploiting accumulated technical debt, making security debt newly urgent as automated offense outpaces manual defense.",
       "tags": [
-        "code-review",
-        "engineering-process",
-        "LLM",
-        "AI-assisted-development",
-        "software-quality"
-      ]
-    },
-    {
-      "title": "Gemini Agent",
-      "title_zh": "谷歌推出主动式消费级“Gemini Agent”",
-      "title_en": "Google Launches Proactive Consumer \"Gemini Agent\"",
-      "url": "https://gemini.google/overview/agent/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Google launches a proactive consumer 'Gemini Agent' that initiates chats with users about relevant topics, debuting free in select countries with personal accounts and drawing HN debate over geo-restrictions and missing MCP/third-party support.",
-      "tags": [
-        "ai-agents",
-        "google-gemini",
-        "product-launch",
-        "llm-assistants",
-        "hacker-news"
-      ]
-    },
-    {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "title_zh": "调查报道：美国安全公司Kryptos Logic为Predator间谍软件提供攻击代码",
-      "title_en": "Lighthouse Reports: US firm Kryptos Logic supplied code behind Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Lighthouse Reports investigation reveals that US cybersecurity firm Kryptos Logic supplied exploit code used in Intellexa's Predator spyware, raising questions about oversight of the zero-day trade.",
-      "tags": [
+        "AI security",
         "cybersecurity",
-        "spyware",
-        "zero-day-exploits",
-        "surveillance",
-        "investigative-journalism"
+        "tech debt",
+        "automated attacks",
+        "vulnerability management"
       ]
     },
     {
-      "title": "🤖 文件披露：Anthropic 砍书扫描数百万册训练 Claude，曾涉 LibGen 下载被罚 15 亿美元  《华盛顿邮报》披露，Anthropic 内部",
-      "title_zh": "文件披露：Anthropic 为训练 Claude 破坏性扫描数百万册图书",
-      "title_en": "Files Reveal Anthropic Destructively Scanned Millions of Books to Train Claude",
-      "url": "https://t.me/zaihuapd/45773",
-      "source": "telegram",
+      "title": "OpenPilot 1.0",
+      "title_zh": "comma.ai 发布开源驾驶辅助系统 OpenPilot 1.0",
+      "title_en": "comma.ai Ships OpenPilot 1.0, Its Open-Source Driver Assistance System",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "A Washington Post report reveals that Anthropic ran 'Project Panama' to destructively scan millions of physical books for training Claude, and that it had earlier downloaded shadow-library data such as LibGen; these issues were central to a copyright suit that ended in a roughly $1.5 billion settlement.",
+      "summary": "comma.ai releases OpenPilot 1.0, a milestone version of its open-source driver assistance system, sparking an active Hacker News debate over safety record, training data scale, and real-world utility.",
       "tags": [
-        "AI copyright",
-        "LLM training data",
-        "Anthropic",
-        "litigation",
-        "AI policy"
+        "openpilot",
+        "comma.ai",
+        "autonomous-driving",
+        "adas",
+        "open-source"
       ]
     },
     {
-      "title": "英伟达暂停向中国供应四款符合美国出口管制规定的 AI 芯片",
-      "title_zh": "英伟达暂停向中国出货四款符合美国出口管制的 AI 芯片",
-      "title_en": "Nvidia Halts China Shipments of Four AI Chips That Meet U.S. Export Rules",
-      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "title": "Go Contributions in the LLM Era",
+      "title_zh": "Go 项目为 LLM 辅助贡献设定自我审查规则",
+      "title_en": "Go Project Sets Self-Review Rules for LLM-Assisted Contributions",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "The Go project announced it will expect contributors to self-review and fully understand their submissions before requesting maintainer review, establishing a middle-ground policy for LLM-assisted contributions that sparked broad community discussion about the future of code review and engineering practice.",
+      "tags": [
+        "Go",
+        "AI-assisted coding",
+        "open source governance",
+        "code review",
+        "developer tooling"
+      ]
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "title_zh": "Anthropic 与 OpenAI 的 Go SDK 令二进制膨胀 75 MB，OpenAI 迅速削减 20%",
+      "title_en": "Anthropic and OpenAI Go SDKs add 75 MB to binaries; OpenAI cuts 20%",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A Go developer shows how the Anthropic and OpenAI SDKs inflate a binary by 75 MB, prompting an OpenAI engineer to respond in the comments and ship a 20% size reduction.",
+      "tags": [
+        "go",
+        "sdk",
+        "binary-size",
+        "openai",
+        "anthropic",
+        "dead-code-elimination"
+      ]
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "title_zh": "ZRuby：Aaron Patterson 用 Zig 编写的 Ruby 实现",
+      "title_en": "ZRuby: Aaron Patterson's Ruby Implementation Written in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "ZRuby is a new Ruby implementation written in Zig by Ruby core contributor Aaron Patterson, mixing a C parser and Rust GC, drawing significant community interest.",
+      "tags": [
+        "ruby",
+        "zig",
+        "programming-languages",
+        "interpreters",
+        "open-source"
+      ]
+    },
+    {
+      "title": "🍏 苹果「iCloud专用代理」被曝特定情况无法隐藏用户 IP  安全研究员 Tommy Mysk 与 Talal Haj Bakry 发现，苹果 iCloud",
+      "title_zh": "苹果 iCloud 专用代理被曝经 WebKit Passkey 路径泄露真实 IP",
+      "title_en": "Apple iCloud Private Relay Leaks Real IP via WebKit Passkey Path",
+      "url": "https://t.me/zaihuapd/45789",
       "source": "telegram",
       "score": 8.0,
-      "summary": "Nvidia has reportedly notified Chinese customers that it is halting shipments of four AI chip models (including L20, RTX Pro 5000, and RTX Pro 6000D) that comply with US export rules, and has cancelled a planned December small-batch RTX Pro 5500 delivery.",
+      "summary": "安全研究员发现苹果 iCloud+「专用代理」在支持 passkey 的网站等特定情况下无法隐藏用户真实 IP，问题源于 iOS 上所有浏览器必须使用的 WebKit 引擎。",
       "tags": [
-        "Nvidia",
-        "export controls",
-        "AI chips",
-        "US-China trade",
-        "supply chain"
+        "Apple",
+        "iCloud Private Relay",
+        "隐私安全",
+        "WebKit",
+        "安全漏洞"
       ]
     }
   ]
