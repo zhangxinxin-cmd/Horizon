@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T09:40:19.289607+00:00",
-  "date": "2026-12-16",
-  "total_fetched": 39,
-  "important_count": 8,
+  "generated_at": "2026-12-17T01:58:52.037902+00:00",
+  "date": "2026-12-17",
+  "total_fetched": 37,
+  "important_count": 5,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,142 +10,94 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/16/summary-zh.html",
-      "path": "docs/_posts/2026-12-16-summary-zh.md"
+      "url": "2026/12/17/summary-zh.html",
+      "path": "docs/_posts/2026-12-17-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/16/summary-en.html",
-      "path": "docs/_posts/2026-12-16-summary-en.md"
+      "url": "2026/12/17/summary-en.html",
+      "path": "docs/_posts/2026-12-17-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "title_zh": "研究员因苹果无回应而公开 iOS 零日漏洞",
-      "title_en": "Researcher Publishes iOS Zero-Day After Apple Silence",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "source": "hackernews",
+      "title": "Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令",
+      "title_zh": "Oracle 修复潜伏 24 年的 Oracle24Shell 预认证远程代码执行漏洞（CVSS 9.8）",
+      "title_en": "Oracle Patches Oracle24Shell, a 24-Year-Old Pre-Auth RCE (CVSS 9.8)",
+      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "source": "telegram",
       "score": 9.0,
-      "summary": "A security researcher published an iOS zero-day exploit on GitHub after getting no response from Apple, claiming a malicious app can steal data from other apps and system apps without special permissions, sparking intense debate over Apple's bug bounty handling and disclosure ethics.",
+      "summary": "Oracle patched CVE-2026-127507 ('Oracle24Shell'), a 24-year-old pre-authentication RCE in Oracle XML DB with CVSS 9.8, and administrators are urged to upgrade to 19.33/23.26.4+ and restrict access to port 1521 as exploit code emerges.",
       "tags": [
         "security",
-        "iOS",
-        "zero-day",
-        "vulnerability-disclosure",
-        "Apple"
+        "vulnerability",
+        "Oracle",
+        "CVE",
+        "database",
+        "RCE"
       ]
     },
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "title_zh": "RTINGS 发现 LG 电视固件点名并针对其测试画面作弊",
-      "title_en": "RTINGS Finds LG TV Firmware Named and Targeted Its Test Patterns",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "title": "The end of Anna's Archive",
+      "title_zh": "大型影子图书馆搜索引擎 Anna's Archive 疑似已关闭",
+      "title_en": "Anna's Archive, Major Shadow Library Search Engine, Appears to Have Shut Down",
+      "url": "https://annas-archive.gl/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "RTINGS discovered that television firmware (notably LG's) contained code referencing their name to detect and alter behavior on benchmark content, with LG issuing a partial firmware fix.",
+      "summary": "Anna's Archive, one of the largest shadow libraries and search engines for pirated books and academic papers, has apparently shut down, prompting discussion about digital preservation, informal information infrastructure, and the ethics and costs of community archiving.",
       "tags": [
-        "benchmark-gaming",
-        "consumer-electronics",
-        "testing",
-        "firmware",
-        "ethics"
+        "digital-preservation",
+        "shadow-libraries",
+        "open-access",
+        "information-policy",
+        "copyright-piracy"
       ]
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "title_zh": "Krebs 警告：AI 攻击工具正在对技术债“强制平仓”",
-      "title_en": "Krebs: AI Attack Tools Are Calling In the Debt on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Gemini Titanium",
+      "title_zh": "谷歌发布 Gemini Titanium：面向网络防御的门控前沿模型",
+      "title_en": "Google launches Gemini Titanium, a gated frontier model for cyber defense",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Krebs on Security argues AI-driven attack tools are rapidly exploiting accumulated technical debt, making security debt newly urgent as automated offense outpaces manual defense.",
+      "summary": "Google announces Gemini Titanium, a gated frontier model purpose-built for cyber defense, sparking HN discussion about access restrictions and how offensive-capable security AI gets distributed.",
       "tags": [
         "AI security",
+        "Google Gemini",
+        "LLM",
         "cybersecurity",
-        "tech debt",
-        "automated attacks",
-        "vulnerability management"
+        "model access policy"
       ]
     },
     {
-      "title": "OpenPilot 1.0",
-      "title_zh": "comma.ai 发布开源驾驶辅助系统 OpenPilot 1.0",
-      "title_en": "comma.ai Ships OpenPilot 1.0, Its Open-Source Driver Assistance System",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "comma.ai releases OpenPilot 1.0, a milestone version of its open-source driver assistance system, sparking an active Hacker News debate over safety record, training data scale, and real-world utility.",
-      "tags": [
-        "openpilot",
-        "comma.ai",
-        "autonomous-driving",
-        "adas",
-        "open-source"
-      ]
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "title_zh": "Go 项目为 LLM 辅助贡献设定自我审查规则",
-      "title_en": "Go Project Sets Self-Review Rules for LLM-Assisted Contributions",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "The Go project announced it will expect contributors to self-review and fully understand their submissions before requesting maintainer review, establishing a middle-ground policy for LLM-assisted contributions that sparked broad community discussion about the future of code review and engineering practice.",
-      "tags": [
-        "Go",
-        "AI-assisted coding",
-        "open source governance",
-        "code review",
-        "developer tooling"
-      ]
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "title_zh": "Anthropic 与 OpenAI 的 Go SDK 令二进制膨胀 75 MB，OpenAI 迅速削减 20%",
-      "title_en": "Anthropic and OpenAI Go SDKs add 75 MB to binaries; OpenAI cuts 20%",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A Go developer shows how the Anthropic and OpenAI SDKs inflate a binary by 75 MB, prompting an OpenAI engineer to respond in the comments and ship a 20% size reduction.",
-      "tags": [
-        "go",
-        "sdk",
-        "binary-size",
-        "openai",
-        "anthropic",
-        "dead-code-elimination"
-      ]
-    },
-    {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "title_zh": "ZRuby：Aaron Patterson 用 Zig 编写的 Ruby 实现",
-      "title_en": "ZRuby: Aaron Patterson's Ruby Implementation Written in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "ZRuby is a new Ruby implementation written in Zig by Ruby core contributor Aaron Patterson, mixing a C parser and Rust GC, drawing significant community interest.",
-      "tags": [
-        "ruby",
-        "zig",
-        "programming-languages",
-        "interpreters",
-        "open-source"
-      ]
-    },
-    {
-      "title": "🍏 苹果「iCloud专用代理」被曝特定情况无法隐藏用户 IP  安全研究员 Tommy Mysk 与 Talal Haj Bakry 发现，苹果 iCloud",
-      "title_zh": "苹果 iCloud 专用代理被曝经 WebKit Passkey 路径泄露真实 IP",
-      "title_en": "Apple iCloud Private Relay Leaks Real IP via WebKit Passkey Path",
-      "url": "https://t.me/zaihuapd/45789",
+      "title": "🤖 Gemini 在 Mac 上开始代用户操作，后台运行还能随时暂停  Google Gemini 新增“电脑操作”功能，可在 Mac 上点击、输入、浏览菜单和",
+      "title_zh": "Google Gemini 在 Mac 上推出“电脑操作”功能，可代用户点击输入",
+      "title_en": "Google Gemini Starts Operating Your Mac for You",
+      "url": "https://t.me/zaihuapd/45803",
       "source": "telegram",
       "score": 8.0,
-      "summary": "安全研究员发现苹果 iCloud+「专用代理」在支持 passkey 的网站等特定情况下无法隐藏用户真实 IP，问题源于 iOS 上所有浏览器必须使用的 WebKit 引擎。",
+      "summary": "Google Gemini launched a 'computer operation' feature on Mac that lets the AI click, type, navigate menus, and fill forms for users, running in a background window with pause, app restrictions, and approval prompts, available to US subscribers of Google AI Plus, Pro, or Ultra.",
       "tags": [
-        "Apple",
-        "iCloud Private Relay",
-        "隐私安全",
-        "WebKit",
-        "安全漏洞"
+        "AI agents",
+        "computer use",
+        "Google Gemini",
+        "macOS",
+        "AI safety controls"
+      ]
+    },
+    {
+      "title": "中国科研团队刷新超导转变温度纪录，两项成果同期登《自然》",
+      "title_zh": "吉林大学团队在笼型镧钪氢化物中实现270K以上超导，刷新纪录",
+      "title_en": "Jilin University teams set 270 K superconductivity record in La-Sc-H hydrides",
+      "url": "https://www.xinhuanet.com/20261217/2eee38d54bd64f7abce21375099ad03b/c.html?hl=zh-CN",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Jilin University researchers independently observed superconducting transitions above 270K in high-pressure cage-like La-Sc-H hydrides, setting a new record and publishing two papers simultaneously in Nature.",
+      "tags": [
+        "superconductivity",
+        "materials science",
+        "condensed matter physics",
+        "hydrogen-rich hydrides",
+        "research breakthrough"
       ]
     }
   ]
