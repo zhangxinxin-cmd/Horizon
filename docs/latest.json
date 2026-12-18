@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T01:58:52.037902+00:00",
-  "date": "2026-12-17",
-  "total_fetched": 37,
-  "important_count": 5,
+  "generated_at": "2026-12-18T01:05:42.962204+00:00",
+  "date": "2026-12-18",
+  "total_fetched": 39,
+  "important_count": 8,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,94 +10,142 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/17/summary-zh.html",
-      "path": "docs/_posts/2026-12-17-summary-zh.md"
+      "url": "2026/12/18/summary-zh.html",
+      "path": "docs/_posts/2026-12-18-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/17/summary-en.html",
-      "path": "docs/_posts/2026-12-17-summary-en.md"
+      "url": "2026/12/18/summary-en.html",
+      "path": "docs/_posts/2026-12-18-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令",
-      "title_zh": "Oracle 修复潜伏 24 年的 Oracle24Shell 预认证远程代码执行漏洞（CVSS 9.8）",
-      "title_en": "Oracle Patches Oracle24Shell, a 24-Year-Old Pre-Auth RCE (CVSS 9.8)",
-      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "source": "telegram",
-      "score": 9.0,
-      "summary": "Oracle patched CVE-2026-127507 ('Oracle24Shell'), a 24-year-old pre-authentication RCE in Oracle XML DB with CVSS 9.8, and administrators are urged to upgrade to 19.33/23.26.4+ and restrict access to port 1521 as exploit code emerges.",
+      "title": "Mistral 5 Nano and Flash",
+      "title_zh": "Mistral 发布 Mistral 5 Nano 与 Flash 混合专家模型",
+      "title_en": "Mistral Releases Mistral 5 Nano and Flash MoE Models",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Mistral announces the Mistral 5 Nano and Flash models, drawing strong community interest for their benchmark competitiveness, parameter efficiency, cheap local deployability, and substantial improvement over previous Mistral generations.",
+      "tags": [
+        "llm",
+        "mistral",
+        "model-release",
+        "benchmarks",
+        "ai"
+      ]
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "title_zh": "加拿大 Bill C-22 合法访问法案成法，被指世代性错误并引发科技公司外迁",
+      "title_en": "Canada's Bill C-22 Lawful Access Act Becomes Law, Prompting Tech Exodus",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Canada's passage of Bill C-22, a controversial lawful-access/privacy bill, is being called a generational policy mistake and is driving tech companies to relocate and sparking digital-rights organizing.",
+      "tags": [
+        "privacy",
+        "surveillance",
+        "encryption",
+        "tech-policy",
+        "canada"
+      ]
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "title_zh": "Keycloak 严重漏洞：可绕过认证接管任意账户",
+      "title_en": "Critical Keycloak flaw allows account takeover via brokered login",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227) affecting passkey and federated login flows is discussed on Hacker News, with commenters weighing Keycloak's complexity-driven attack surface and sharing operational upgrade cautions.",
       "tags": [
         "security",
+        "keycloak",
+        "authentication",
         "vulnerability",
-        "Oracle",
-        "CVE",
-        "database",
-        "RCE"
+        "open-source"
       ]
     },
     {
-      "title": "The end of Anna's Archive",
-      "title_zh": "大型影子图书馆搜索引擎 Anna's Archive 疑似已关闭",
-      "title_en": "Anna's Archive, Major Shadow Library Search Engine, Appears to Have Shut Down",
-      "url": "https://annas-archive.gl/",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "title_zh": "1Password 自动填充被曝向网页泄露姓名、邮箱与部分卡号",
+      "title_en": "1Password autofill reportedly leaked names, emails and partial card numbers to web pages",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Anna's Archive, one of the largest shadow libraries and search engines for pirated books and academic papers, has apparently shut down, prompting discussion about digital preservation, informal information infrastructure, and the ethics and costs of community archiving.",
+      "summary": "1Password's browser autofill was found leaking user names, emails, and partial card numbers to web pages, prompting discussion of whether browser extensions are an inherently unsafe place to run a password manager after Manifest V2's removal.",
       "tags": [
-        "digital-preservation",
-        "shadow-libraries",
-        "open-access",
-        "information-policy",
-        "copyright-piracy"
+        "security",
+        "password-managers",
+        "browser-extensions",
+        "vulnerability-disclosure",
+        "privacy"
       ]
     },
     {
-      "title": "Gemini Titanium",
-      "title_zh": "谷歌发布 Gemini Titanium：面向网络防御的门控前沿模型",
-      "title_en": "Google launches Gemini Titanium, a gated frontier model for cyber defense",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Claude Conjectures",
+      "title_zh": "Anthropic 推出 Claude Conjectures：AI 生成生物学猜想并设 1 亿美元资助",
+      "title_en": "Anthropic's Claude Conjectures: AI-Generated Biology Ideas With $100M in Grants",
+      "url": "https://www.anthropic.com/conjectures",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Google announces Gemini Titanium, a gated frontier model purpose-built for cyber defense, sparking HN discussion about access restrictions and how offensive-capable security AI gets distributed.",
+      "summary": "Anthropic presents 'Claude Conjectures,' a project where Claude generates novel scientific conjectures—apparently in biology/genome mining—that researchers deem worth experimentally testing.",
       "tags": [
-        "AI security",
-        "Google Gemini",
-        "LLM",
-        "cybersecurity",
-        "model access policy"
+        "AI for science",
+        "Anthropic",
+        "Claude",
+        "scientific discovery",
+        "LLM capabilities",
+        "biology"
       ]
     },
     {
-      "title": "🤖 Gemini 在 Mac 上开始代用户操作，后台运行还能随时暂停  Google Gemini 新增“电脑操作”功能，可在 Mac 上点击、输入、浏览菜单和",
-      "title_zh": "Google Gemini 在 Mac 上推出“电脑操作”功能，可代用户点击输入",
-      "title_en": "Google Gemini Starts Operating Your Mac for You",
-      "url": "https://t.me/zaihuapd/45803",
-      "source": "telegram",
+      "title": "Unshredding the Epstein Files",
+      "title_zh": "开发者用文档复原技术重组109页碎纸 Epstein 联邦调查局文件",
+      "title_en": "Developer Reassembles 109 Pages of Shredded Epstein FBI Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "Google Gemini launched a 'computer operation' feature on Mac that lets the AI click, type, navigate menus, and fill forms for users, running in a background window with pause, app restrictions, and approval prompts, available to US subscribers of Google AI Plus, Pro, or Ultra.",
+      "summary": "A developer describes using document-reconstruction technology to reassemble 109 pages of shredded FBI files from Jeffrey Epstein's island, releasing the recovered material through a web viewer.",
       "tags": [
-        "AI agents",
-        "computer use",
-        "Google Gemini",
-        "macOS",
-        "AI safety controls"
+        "computer vision",
+        "document reconstruction",
+        "forensics",
+        "AI applications",
+        "investigative journalism"
       ]
     },
     {
-      "title": "中国科研团队刷新超导转变温度纪录，两项成果同期登《自然》",
-      "title_zh": "吉林大学团队在笼型镧钪氢化物中实现270K以上超导，刷新纪录",
-      "title_en": "Jilin University teams set 270 K superconductivity record in La-Sc-H hydrides",
-      "url": "https://www.xinhuanet.com/20261217/2eee38d54bd64f7abce21375099ad03b/c.html?hl=zh-CN",
+      "title": "Go 1.28 Release Candidate is released",
+      "title_zh": "Go 1.28 候选版本发布，新增 vetfiles 与宽松复合字面量语法",
+      "title_en": "Go 1.28 Release Candidate ships vetfiles and relaxed composite literals",
+      "url": "https://go.dev/doc/go1.28",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Go 1.28 Release Candidate ships with notable language and tooling additions, including vetfiles for shareable library checks and relaxed composite literal syntax, drawing positive discussion on HN.",
+      "tags": [
+        "Go",
+        "programming languages",
+        "release",
+        "developer tooling",
+        "static analysis"
+      ]
+    },
+    {
+      "title": "Linux 内核爆出“Dirty Wrap”漏洞，本地用户可提权至 root",
+      "title_zh": "Linux 内核“Dirty Wrap”kTLS 漏洞可让本地用户提权至 root",
+      "title_en": "Linux kernel \"Dirty Wrap\" kTLS flaw lets local users gain root",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html?hl=zh-CN&amp;m=1",
       "source": "telegram",
       "score": 8.0,
-      "summary": "Jilin University researchers independently observed superconducting transitions above 270K in high-pressure cage-like La-Sc-H hydrides, setting a new record and publishing two papers simultaneously in Nature.",
+      "summary": "Security researcher Juan Agustin Niccolini has released exploit code for the Linux kTLS 'Dirty Wrap' vulnerability (CVE-2026-145930). The flaw lets local users modify read-only files in the page cache and escalate privileges to root across major distributions, with a possible Docker container escape if the tls module is loaded on the host.",
       "tags": [
-        "superconductivity",
-        "materials science",
-        "condensed matter physics",
-        "hydrogen-rich hydrides",
-        "research breakthrough"
+        "Linux kernel",
+        "Security vulnerability",
+        "Privilege escalation",
+        "kTLS",
+        "CVE-2026-145930"
       ]
     }
   ]
