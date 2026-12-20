@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T00:58:03.614617+00:00",
-  "date": "2026-12-19",
-  "total_fetched": 45,
-  "important_count": 6,
+  "generated_at": "2026-12-20T00:16:26.551825+00:00",
+  "date": "2026-12-20",
+  "total_fetched": 31,
+  "important_count": 2,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,109 +10,45 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/19/summary-zh.html",
-      "path": "docs/_posts/2026-12-19-summary-zh.md"
+      "url": "2026/12/20/summary-zh.html",
+      "path": "docs/_posts/2026-12-20-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/19/summary-en.html",
-      "path": "docs/_posts/2026-12-19-summary-en.md"
+      "url": "2026/12/20/summary-en.html",
+      "path": "docs/_posts/2026-12-20-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "title_zh": "Redis 确认 GitHub 入侵事件：被劫持账户触及软件包签名密钥",
-      "title_en": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Package Signing Key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "title_zh": "生物医学博士后称 Opus 5.5 无差别拒绝“生物学相关”代码",
+      "title_en": "Opus 5.5 blanket-refuses 'biology-adjacent' research code, postdoc reports",
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Redis has confirmed a GitHub breach in which hijacked accounts accessed its package signing key, prompting community discussion about CI/CD secret security and account hardening.",
+      "summary": "A biomedical postdoc reports that Opus 5.5 now blanket-refuses any 'biology-adjacent' code with a vague '[bio]' safeguard flag, and a large HN thread debates whether this reflects over-broad safety filtering, a monetized capability-gating business model, or both.",
       "tags": [
-        "security",
-        "supply-chain",
-        "github",
-        "redis",
-        "ci-cd"
+        "AI safety guardrails",
+        "Anthropic Claude",
+        "AI policy",
+        "biomedical research",
+        "developer experience"
       ]
     },
     {
-      "title": "New versions of CockroachDB are going to be closed source",
-      "title_zh": "Cockroach Labs 宣布新版 CockroachDB 将不再开源",
-      "title_en": "Cockroach Labs turns new CockroachDB versions closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "source": "hackernews",
+      "title": "🤖 OpenAI 模型 28 小时从零写出内核，达峰值 97%",
+      "title_zh": "OpenAI 模型 28 小时从零写出 Etched 内核，达 roofline 峰值 97%",
+      "title_en": "OpenAI Model Writes Etched Inference Kernels From Scratch, Hits 97% of Roofline in 28 Hours",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "source": "telegram",
       "score": 8.0,
-      "summary": "Cockroach Labs announced that new versions of CockroachDB will be closed source, prompting community discussion about existing forks, relicensing history, and the weakening value of source obscurity against AI-assisted reverse engineering.",
+      "summary": "OpenAI reports that one of its models autonomously wrote and optimized inference kernels from scratch for Etched's unfamiliar chip architecture, reaching 97% of roofline performance in 28 hours and improving throughput by 14-116% across Kimi and DeepSeek workloads.",
       "tags": [
-        "cockroachdb",
-        "open-source",
-        "licensing",
-        "databases",
-        "business-model"
-      ]
-    },
-    {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "title_zh": "chonk.cpp：单张 RTX 3090 上跑 95B Mistral 5 Nano 达 107.9 tok/s",
-      "title_en": "chonk.cpp: 95B Mistral 5 Nano Runs at 107.9 tok/s on One RTX 3090",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Show HN launch of chonk.cpp, a C++ inference engine running a 95B Mistral 5 Nano model at 107.9 tok/s on a single RTX 3090, with the community independently reproducing near-100 tok/s performance on similar consumer GPUs.",
-      "tags": [
-        "LLM inference",
-        "consumer GPU",
-        "quantization",
-        "MoE offloading",
-        "Show HN"
-      ]
-    },
-    {
-      "title": "Gemini Helium",
-      "title_zh": "谷歌发布 Gemini Helium，主打高吞吐量与多步骤任务",
-      "title_en": "Google Launches Gemini Helium for High-Volume, Multi-Step Workloads",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Google announces Gemini Helium, a new Gemini model, sparking high-engagement Hacker News discussion about its performance, naming confusion, and Google's branding challenges.",
-      "tags": [
-        "Google Gemini",
-        "LLM",
-        "model release",
-        "AI/ML",
-        "Hacker News discussion"
-      ]
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "title_zh": "Anthropic 发布早期验证导向编程语言 Rattle",
-      "title_en": "Anthropic Releases Rattle, an Early Verification-Focused Programming Language",
-      "url": "https://github.com/anthropics/rattle",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Anthropic published Rattle, an early research-artifact programming language built around refinement/verification ideas, sparking substantive HN discussion on verification assumptions, fairness models, and comparison to other new languages.",
-      "tags": [
-        "programming-languages",
-        "formal-verification",
-        "anthropic",
-        "type-systems",
-        "research-artifact"
-      ]
-    },
-    {
-      "title": "The Future of Libjpeg-Turbo",
-      "title_zh": "libjpeg-turbo 维护者质问：17 年的工作是否值得企业出资",
-      "title_en": "libjpeg-turbo Maintainer Questions Whether 17 Years of Work Is Worth Corporate Funding",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "The libjpeg-turbo maintainer raises the question of whether 17 years of work on the widely-used JPEG library is worth funding to the companies that depend on it, sparking a broad HN discussion on the future of open source sustainability and contribution models.",
-      "tags": [
-        "open-source",
-        "sustainability",
-        "libjpeg-turbo",
-        "maintainer-burnout",
-        "software-governance"
+        "AI-for-systems",
+        "kernel-optimization",
+        "LLM-inference",
+        "hardware-co-design",
+        "OpenAI"
       ]
     }
   ]
