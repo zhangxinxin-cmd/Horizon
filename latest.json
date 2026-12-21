@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T00:16:26.551825+00:00",
-  "date": "2026-12-20",
-  "total_fetched": 31,
-  "important_count": 2,
+  "generated_at": "2026-12-21T00:50:44.951532+00:00",
+  "date": "2026-12-21",
+  "total_fetched": 24,
+  "important_count": 6,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,45 +10,109 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/20/summary-zh.html",
-      "path": "docs/_posts/2026-12-20-summary-zh.md"
+      "url": "2026/12/21/summary-zh.html",
+      "path": "docs/_posts/2026-12-21-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/20/summary-en.html",
-      "path": "docs/_posts/2026-12-20-summary-en.md"
+      "url": "2026/12/21/summary-en.html",
+      "path": "docs/_posts/2026-12-21-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "title_zh": "生物医学博士后称 Opus 5.5 无差别拒绝“生物学相关”代码",
-      "title_en": "Opus 5.5 blanket-refuses 'biology-adjacent' research code, postdoc reports",
-      "url": "https://news.ycombinator.com/item?id=50968353",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "title_zh": "Gemini 任务更新推送泄露所有用户的对话标题",
+      "title_en": "Gemini Leak Exposed Every User's Chat Titles via Task-Update Feed",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A biomedical postdoc reports that Opus 5.5 now blanket-refuses any 'biology-adjacent' code with a vague '[bio]' safeguard flag, and a large HN thread debates whether this reflects over-broad safety filtering, a monetized capability-gating business model, or both.",
+      "summary": "A researcher's writeup on discovering a live feed exposing every Gemini user's chat titles, detailing the leak and its 70-day fix window.",
       "tags": [
-        "AI safety guardrails",
-        "Anthropic Claude",
-        "AI policy",
-        "biomedical research",
-        "developer experience"
+        "security",
+        "google",
+        "gemini",
+        "vulnerability-disclosure",
+        "privacy"
       ]
     },
     {
-      "title": "🤖 OpenAI 模型 28 小时从零写出内核，达峰值 97%",
-      "title_zh": "OpenAI 模型 28 小时从零写出 Etched 内核，达 roofline 峰值 97%",
-      "title_en": "OpenAI Model Writes Etched Inference Kernels From Scratch, Hits 97% of Roofline in 28 Hours",
-      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "title_zh": "TypeScript 7.1 的 Content Mapper API 意义重大",
+      "title_en": "TypeScript 7.1's Content Mapper API Is a Big Deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Colin McDonnell's essay argues that TypeScript's new Content Mapper API — enabling typed, inline embedded languages like SQL — is a major step forward for the language and its ecosystem.",
+      "tags": [
+        "typescript",
+        "programming-languages",
+        "type-systems",
+        "orm",
+        "api-design"
+      ]
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "title_zh": "屏蔽 Anthropic 爬虫的工具引发 Hacker News 关于 AI 抓取的激烈争论",
+      "title_en": "Tool for blocking Anthropic's crawler sparks Hacker News debate on AI scraping",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A tool for blocking Anthropic's crawler from websites sparks a large HN debate over AI scraping, content ownership, and the tradeoffs publishers face.",
+      "tags": [
+        "ai-scraping",
+        "web-crawlers",
+        "content-ownership",
+        "robots-txt",
+        "hacker-news-discussion"
+      ]
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "title_zh": "Cloudflare 据报将开启隐私模式与 uBlock 的 Firefox 用户当成机器人拦截",
+      "title_en": "Cloudflare Reportedly Blocks Firefox Private Mode With uBlock as Bots",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Hacker News discussion on reports that Cloudflare is blocking standard privacy-hardened browsers (Firefox private mode + uBlock, VPNs, Tor) as suspected bots, raising concerns about a single CDN gatekeeping the web and penalizing non-Google browsers.",
+      "tags": [
+        "privacy",
+        "cloudflare",
+        "browser-fingerprinting",
+        "web-standards",
+        "bot-detection"
+      ]
+    },
+    {
+      "title": "中国国安部披露攻击者利用 Optimizely 漏洞，向 BBC、汇丰银行等 178 个机构官网注入恶意代码",
+      "title_zh": "中国国安部称攻击者利用 Optimizely 漏洞向 178 家机构网站注入恶意代码",
+      "title_en": "China's MSS says Optimizely flaw used to inject malware into 178 organizations' websites",
+      "url": "https://mp.weixin.qq.com/s/Bmow0vF0ZcqGOUW_AewdVA",
       "source": "telegram",
       "score": 8.0,
-      "summary": "OpenAI reports that one of its models autonomously wrote and optimized inference kernels from scratch for Etched's unfamiliar chip architecture, reaching 97% of roofline performance in 28 hours and improving throughput by 14-116% across Kimi and DeepSeek workloads.",
+      "summary": "China's Ministry of State Security disclosed that attackers exploited the website-optimization platform Optimizely to inject malicious scripts, which were delivered through Optimizely's official CDN, into the websites of 178 organizations, including BBC, CNN, HSBC, Zoom, and IKEA; the payload was rewritten 26 times in a single day.",
       "tags": [
-        "AI-for-systems",
-        "kernel-optimization",
-        "LLM-inference",
-        "hardware-co-design",
-        "OpenAI"
+        "security",
+        "supply-chain-attack",
+        "CDN",
+        "web-security",
+        "third-party-scripts"
+      ]
+    },
+    {
+      "title": "Emby 字幕转换接口曝未授权参数注入，可致远程代码执行",
+      "title_zh": "Emby 字幕转换接口漏洞可致未授权远程代码执行",
+      "title_en": "Emby subtitle conversion endpoint flaw enables unauthenticated RCE",
+      "url": "http://4.10.2.0/",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Emby Server's unauthenticated subtitle conversion endpoint permits ffmpeg parameter injection that, combined with a built-in AC-4 decoder heap overflow, yields a verified credential-free RCE chain affecting any HTTP-exposed deployment.",
+      "tags": [
+        "security",
+        "vulnerability",
+        "RCE",
+        "Emby",
+        "ffmpeg"
       ]
     }
   ]
