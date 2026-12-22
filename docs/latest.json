@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T00:50:44.951532+00:00",
-  "date": "2026-12-21",
-  "total_fetched": 24,
-  "important_count": 6,
+  "generated_at": "2026-12-22T02:57:14.466266+00:00",
+  "date": "2026-12-22",
+  "total_fetched": 35,
+  "important_count": 7,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,109 +10,127 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/21/summary-zh.html",
-      "path": "docs/_posts/2026-12-21-summary-zh.md"
+      "url": "2026/12/22/summary-zh.html",
+      "path": "docs/_posts/2026-12-22-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/21/summary-en.html",
-      "path": "docs/_posts/2026-12-21-summary-en.md"
+      "url": "2026/12/22/summary-en.html",
+      "path": "docs/_posts/2026-12-22-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "title_zh": "Gemini 任务更新推送泄露所有用户的对话标题",
-      "title_en": "Gemini Leak Exposed Every User's Chat Titles via Task-Update Feed",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "title_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，过度守卫误拦引发争议",
+      "title_en": "Anthropic Ships Claude Opus 5.6 and Sonnet 5.6, Guardrail False Positives Spark Backlash",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "hackernews",
-      "score": 8.0,
-      "summary": "A researcher's writeup on discovering a live feed exposing every Gemini user's chat titles, detailing the leak and its 70-day fix window.",
+      "score": 9.0,
+      "summary": "Anthropic announces Claude Opus 5.6 and Sonnet 5.6 with a detailed system card, sparking a large HN discussion centered on overly aggressive safeguards/cryptanalysis filters blocking legitimate scientific and mathematical work.",
       "tags": [
-        "security",
-        "google",
-        "gemini",
-        "vulnerability-disclosure",
-        "privacy"
+        "AI",
+        "Anthropic",
+        "Claude",
+        "LLM safety",
+        "model release"
       ]
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "title_zh": "TypeScript 7.1 的 Content Mapper API 意义重大",
-      "title_en": "TypeScript 7.1's Content Mapper API Is a Big Deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "title_zh": "Anthropic 禁止 Claude 协助大模型预训练与分词器开发",
+      "title_en": "Anthropic Blocks Claude From LLM Pretraining, Tokenizer Work",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Colin McDonnell's essay argues that TypeScript's new Content Mapper API — enabling typed, inline embedded languages like SQL — is a major step forward for the language and its ecosystem.",
+      "summary": "Anthropic's Opus models reportedly refuse to help with LLM pretraining data, tokenizers, architectures, optimizers, or scaling, sparking a large HN debate about vendor-imposed restrictions on coding assistants.",
       "tags": [
-        "typescript",
-        "programming-languages",
-        "type-systems",
-        "orm",
-        "api-design"
+        "AI policy",
+        "Anthropic",
+        "Claude",
+        "tokenization",
+        "LLM pretraining",
+        "open source"
       ]
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "title_zh": "屏蔽 Anthropic 爬虫的工具引发 Hacker News 关于 AI 抓取的激烈争论",
-      "title_en": "Tool for blocking Anthropic's crawler sparks Hacker News debate on AI scraping",
-      "url": "https://github.com/LEXUGE/robotic",
+      "title": "OpenAI Voyager",
+      "title_zh": "OpenAI Voyager：受限访问的前沿模型，EDA 能力出人意料",
+      "title_en": "OpenAI Voyager: restricted-access frontier models with surprising EDA strength",
+      "url": "https://openai.com/index/voyager/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A tool for blocking Anthropic's crawler from websites sparks a large HN debate over AI scraping, content ownership, and the tradeoffs publishers face.",
+      "summary": "An OpenAI announcement (\"Voyager\") that sparked a large HN discussion on restricted access to frontier models, impractical robotics inference costs and latency, and surprising electronic design automation capability.",
       "tags": [
-        "ai-scraping",
-        "web-crawlers",
-        "content-ownership",
-        "robots-txt",
+        "openai",
+        "ai-models",
+        "ai-access-policy",
+        "robotics",
         "hacker-news-discussion"
       ]
     },
     {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "title_zh": "Cloudflare 据报将开启隐私模式与 uBlock 的 Firefox 用户当成机器人拦截",
-      "title_en": "Cloudflare Reportedly Blocks Firefox Private Mode With uBlock as Bots",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "title_zh": "JFrog 发现 skills.sh 上约 4000 个恶意 Agent 技能传播 Windows 窃密木马",
+      "title_en": "JFrog Finds ~4,000 Malicious Agent Skills on skills.sh Distributing Windows Infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Hacker News discussion on reports that Cloudflare is blocking standard privacy-hardened browsers (Firefox private mode + uBlock, VPNs, Tor) as suspected bots, raising concerns about a single CDN gatekeeping the web and penalizing non-Google browsers.",
+      "summary": "JFrog researchers found ~4,000 malicious agent skills on skills.sh that install a Windows infostealer, and the maintainer confirms compromised sources were removed and blocked while acknowledging scan-based defenses are not a guarantee.",
       "tags": [
-        "privacy",
-        "cloudflare",
-        "browser-fingerprinting",
-        "web-standards",
-        "bot-detection"
+        "security",
+        "AI agents",
+        "supply chain attack",
+        "malware",
+        "LLM tooling"
       ]
     },
     {
-      "title": "中国国安部披露攻击者利用 Optimizely 漏洞，向 BBC、汇丰银行等 178 个机构官网注入恶意代码",
-      "title_zh": "中国国安部称攻击者利用 Optimizely 漏洞向 178 家机构网站注入恶意代码",
-      "title_en": "China's MSS says Optimizely flaw used to inject malware into 178 organizations' websites",
-      "url": "https://mp.weixin.qq.com/s/Bmow0vF0ZcqGOUW_AewdVA",
-      "source": "telegram",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "title_zh": "OpenAI 的 GPT-Ada 助力物理学家攻克数十年前的难题",
+      "title_en": "OpenAI's GPT-Ada aids physicists on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "China's Ministry of State Security disclosed that attackers exploited the website-optimization platform Optimizely to inject malicious scripts, which were delivered through Optimizely's official CDN, into the websites of 178 organizations, including BBC, CNN, HSBC, Zoom, and IKEA; the payload was rewritten 26 times in a single day.",
+      "summary": "OpenAI announces that GPT-Ada has helped physicists make progress on decades-old problems, sparking substantial Hacker News discussion about the real significance of the results and criticism over restricted access to the technology.",
       "tags": [
-        "security",
-        "supply-chain-attack",
-        "CDN",
-        "web-security",
-        "third-party-scripts"
+        "AI for science",
+        "physics",
+        "large language models",
+        "OpenAI",
+        "research",
+        "AI access/democratization"
       ]
     },
     {
-      "title": "Emby 字幕转换接口曝未授权参数注入，可致远程代码执行",
-      "title_zh": "Emby 字幕转换接口漏洞可致未授权远程代码执行",
-      "title_en": "Emby subtitle conversion endpoint flaw enables unauthenticated RCE",
-      "url": "http://4.10.2.0/",
+      "title": "🤖 诉讼称 Meta 用约 2000 台 AWS 服务器为 Anna's Archive 做种，上传约 82TiB 盗版书籍数据",
+      "title_zh": "诉讼称 Meta 用约 2000 台 AWS 服务器为 Anna's Archive 做种约 82TiB 盗版书籍",
+      "title_en": "Lawsuit: Meta seeded 82TiB of pirated books via Anna's Archive on 2,000 AWS servers",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
       "source": "telegram",
       "score": 8.0,
-      "summary": "Emby Server's unauthenticated subtitle conversion endpoint permits ffmpeg parameter injection that, combined with a built-in AC-4 decoder heap overflow, yields a verified credential-free RCE chain affecting any HTTP-exposed deployment.",
+      "summary": "A lawsuit alleges that Meta used about 2,000 AWS servers to seed roughly 82TiB of pirated books from Anna's Archive over 21 months while downloading data for AI training.",
       "tags": [
-        "security",
-        "vulnerability",
-        "RCE",
-        "Emby",
-        "ffmpeg"
+        "AI copyright",
+        "Meta",
+        "data piracy",
+        "BitTorrent",
+        "litigation"
+      ]
+    },
+    {
+      "title": "🤖 Anthropic 在 GitHub 开源 Rust 风格语言 Rattle, 目标调试构建比 Rust 快 10 倍  Anthropic 在 GitHu",
+      "title_zh": "Anthropic 开源 Rust 风格依赖类型语言 Rattle",
+      "title_en": "Anthropic Open-Sources Rattle, a Rust-Style Dependently Typed Language",
+      "url": "https://t.me/zaihuapd/45920",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Anthropic 已在 GitHub 上以 Apache 2.0 许可证开源 Rattle；这是一个研究预览性质的 Rust 风格依赖类型语言，声称支持端到端验证直到可执行字节，并且调试构建比 Rust 快 10 倍，增量重新构建 <100ms。",
+      "tags": [
+        "programming-languages",
+        "dependent-types",
+        "compilers",
+        "rust",
+        "anthropic"
       ]
     }
   ]
