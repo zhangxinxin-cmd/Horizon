@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T02:57:14.466266+00:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T01:52:15.622930+00:00",
+  "date": "2026-12-23",
   "total_fetched": 35,
-  "important_count": 7,
+  "important_count": 8,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,127 +10,141 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/22/summary-zh.html",
-      "path": "docs/_posts/2026-12-22-summary-zh.md"
+      "url": "2026/12/23/summary-zh.html",
+      "path": "docs/_posts/2026-12-23-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/22/summary-en.html",
-      "path": "docs/_posts/2026-12-22-summary-en.md"
+      "url": "2026/12/23/summary-en.html",
+      "path": "docs/_posts/2026-12-23-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "title_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，过度守卫误拦引发争议",
-      "title_en": "Anthropic Ships Claude Opus 5.6 and Sonnet 5.6, Guardrail False Positives Spark Backlash",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Starship Caught",
+      "title_zh": "SpaceX 星舰第16次试飞同时捕获助推器与飞船",
+      "title_en": "SpaceX Starship Flight 16 Catches Both Booster and Ship",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "source": "hackernews",
       "score": 9.0,
-      "summary": "Anthropic announces Claude Opus 5.6 and Sonnet 5.6 with a detailed system card, sparking a large HN discussion centered on overly aggressive safeguards/cryptanalysis filters blocking legitimate scientific and mathematical work.",
+      "summary": "SpaceX's Starship Flight 16 successfully caught both the booster and the ship, marking a major milestone toward fully reusable orbital launch, with HN discussion focused on cost-to-orbit economics and program history.",
       "tags": [
-        "AI",
-        "Anthropic",
-        "Claude",
-        "LLM safety",
-        "model release"
+        "spacex",
+        "starship",
+        "reusable-rockets",
+        "aerospace",
+        "spaceflight"
       ]
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "title_zh": "Anthropic 禁止 Claude 协助大模型预训练与分词器开发",
-      "title_en": "Anthropic Blocks Claude From LLM Pretraining, Tokenizer Work",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "source": "hackernews",
+      "title": "sgl-project/sglang released v1.0.1",
+      "title_zh": "SGLang 发布 v1.0.1 里程碑版本：2256 个 PR、新增大量模型支持",
+      "title_en": "SGLang Ships v1.0.1 Milestone With 2,256 PRs and Broad Model Support",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "source": "github",
       "score": 8.0,
-      "summary": "Anthropic's Opus models reportedly refuse to help with LLM pretraining data, tokenizers, architectures, optimizers, or scaling, sparking a large HN debate about vendor-imposed restrictions on coding assistants.",
+      "summary": "SGLang releases v1.0.1, a major milestone aggregating 2256 PRs from 485 contributors with support added for numerous new LLM/VLM models including Qwen4, Mistral-Large-4, Hy4, and Amazon Ergo.",
       "tags": [
-        "AI policy",
-        "Anthropic",
-        "Claude",
-        "tokenization",
-        "LLM pretraining",
+        "sglang",
+        "LLM inference",
+        "model serving",
+        "release notes",
         "open source"
       ]
     },
     {
-      "title": "OpenAI Voyager",
-      "title_zh": "OpenAI Voyager：受限访问的前沿模型，EDA 能力出人意料",
-      "title_en": "OpenAI Voyager: restricted-access frontier models with surprising EDA strength",
-      "url": "https://openai.com/index/voyager/",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "title_zh": "Mistral 推出 Discovery 计划，携手 CERN、ASML、三星将前沿 AI 交到科学家手中",
+      "title_en": "Mistral launches Discovery, bringing frontier AI to scientists via CERN, ASML, Samsung partnerships",
+      "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "An OpenAI announcement (\"Voyager\") that sparked a large HN discussion on restricted access to frontier models, impractical robotics inference costs and latency, and surprising electronic design automation capability.",
+      "summary": "Mistral announces a scientific research-focused frontier AI program and partnerships aimed at bringing advanced models to scientists and industry.",
       "tags": [
-        "openai",
-        "ai-models",
-        "ai-access-policy",
-        "robotics",
-        "hacker-news-discussion"
+        "AI",
+        "Mistral",
+        "LLM",
+        "scientific research",
+        "open weights"
       ]
     },
     {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "title_zh": "JFrog 发现 skills.sh 上约 4000 个恶意 Agent 技能传播 Windows 窃密木马",
-      "title_en": "JFrog Finds ~4,000 Malicious Agent Skills on skills.sh Distributing Windows Infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "title": "Linux on Apple Silicon M1-M6",
+      "title_zh": "Aurora Silicon 发布支持 Apple Silicon M1 至 M6 的 Linux 测试版",
+      "title_en": "Aurora Silicon Ships Beta Linux Support for Apple Silicon M1–M6",
+      "url": "https://aurorasilicon.org/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "JFrog researchers found ~4,000 malicious agent skills on skills.sh that install a Windows infostealer, and the maintainer confirms compromised sources were removed and blocked while acknowledging scan-based defenses are not a guarantee.",
+      "summary": "Aurora Silicon announces a beta release bringing Linux support to Apple Silicon Macs from M1 through M6, with community reports of daily-drivable performance and broad hardware support.",
+      "tags": [
+        "linux",
+        "apple-silicon",
+        "arm",
+        "open-source",
+        "asahi-linux"
+      ]
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "title_zh": "Anthropic 在 GitHub 发布 221 篇由 Claude 生成的密码学研究笔记",
+      "title_en": "Anthropic publishes 221 AI-generated cryptography research notes on GitHub",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Anthropic published a GitHub repository of 221 cryptography research notes produced with Claude, covering topics like verifiable lower bounds for cryptographic functions and hash-based signature verification costs, prompting community-built search indexes and scrutiny of the claimed proofs.",
+      "tags": [
+        "cryptography",
+        "LLM research",
+        "formal verification",
+        "lower bounds",
+        "AI-assisted research"
+      ]
+    },
+    {
+      "title": "Git 2.98 发布，从 2.56.1 跳号为 3.0 版铺路",
+      "title_zh": "Git 2.98 发布，版本号从 2.56.1 跳号为 Git 3.0 铺路",
+      "title_en": "Git 2.98 released, jumping from 2.56.1 to pave the way for Git 3.0",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Git 2.98 ships with push-performance improvements, a new `git history squash` subcommand, and an unusual version jump designed to signal the approaching Git 3.0 with SHA-256 and reftable defaults.",
+      "tags": [
+        "Git",
+        "version control",
+        "release",
+        "open source",
+        "tooling"
+      ]
+    },
+    {
+      "title": "Samba 修复 CVSS 9.8 分漏洞，匿名攻击者可窃取密码哈希",
+      "title_zh": "Samba 修复 CVSS 9.8 漏洞：匿名攻击者可窃取密码哈希",
+      "title_en": "Samba patches CVSS 9.8 flaw letting anonymous attackers steal password hashes",
+      "url": "https://www.samba.org/samba/security/CVE-2026-125632.html",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "Samba released versions 4.25.4, 4.24.11, and 4.23.15 to fix CVE-2026-125632, a CVSS 9.8 unauthenticated memory-disclosure flaw affecting all versions since 3.4.0. It lets attackers steal password hashes and potentially take over domain controllers, and administrators should also rotate any credentials already exposed.",
       "tags": [
         "security",
-        "AI agents",
-        "supply chain attack",
-        "malware",
-        "LLM tooling"
+        "vulnerability",
+        "CVE",
+        "Samba",
+        "SMB"
       ]
     },
     {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "title_zh": "OpenAI 的 GPT-Ada 助力物理学家攻克数十年前的难题",
-      "title_en": "OpenAI's GPT-Ada aids physicists on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "OpenAI announces that GPT-Ada has helped physicists make progress on decades-old problems, sparking substantial Hacker News discussion about the real significance of the results and criticism over restricted access to the technology.",
-      "tags": [
-        "AI for science",
-        "physics",
-        "large language models",
-        "OpenAI",
-        "research",
-        "AI access/democratization"
-      ]
-    },
-    {
-      "title": "🤖 诉讼称 Meta 用约 2000 台 AWS 服务器为 Anna's Archive 做种，上传约 82TiB 盗版书籍数据",
-      "title_zh": "诉讼称 Meta 用约 2000 台 AWS 服务器为 Anna's Archive 做种约 82TiB 盗版书籍",
-      "title_en": "Lawsuit: Meta seeded 82TiB of pirated books via Anna's Archive on 2,000 AWS servers",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "title": "美国堪萨斯州因失业保险系统遭 AI 网络攻击宣布进入紧急状态",
+      "title_zh": "美国堪萨斯州因失业保险系统遭 AI 网络攻击宣布进入紧急状态",
+      "title_en": "Kansas Declares Emergency After AI Cyberattack Downs Unemployment System",
+      "url": "https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf",
       "source": "telegram",
       "score": 8.0,
-      "summary": "A lawsuit alleges that Meta used about 2,000 AWS servers to seed roughly 82TiB of pirated books from Anna's Archive over 21 months while downloading data for AI training.",
+      "summary": "Kansas declared a state of emergency and issued an executive order easing unemployment claim deadlines after an AI-driven cyberattack took down its unemployment insurance system and potentially exposed claimants' Social Security numbers and bank data.",
       "tags": [
-        "AI copyright",
-        "Meta",
-        "data piracy",
-        "BitTorrent",
-        "litigation"
-      ]
-    },
-    {
-      "title": "🤖 Anthropic 在 GitHub 开源 Rust 风格语言 Rattle, 目标调试构建比 Rust 快 10 倍  Anthropic 在 GitHu",
-      "title_zh": "Anthropic 开源 Rust 风格依赖类型语言 Rattle",
-      "title_en": "Anthropic Open-Sources Rattle, a Rust-Style Dependently Typed Language",
-      "url": "https://t.me/zaihuapd/45920",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Anthropic 已在 GitHub 上以 Apache 2.0 许可证开源 Rattle；这是一个研究预览性质的 Rust 风格依赖类型语言，声称支持端到端验证直到可执行字节，并且调试构建比 Rust 快 10 倍，增量重新构建 <100ms。",
-      "tags": [
-        "programming-languages",
-        "dependent-types",
-        "compilers",
-        "rust",
-        "anthropic"
+        "cybersecurity",
+        "AI",
+        "critical-infrastructure",
+        "data-breach",
+        "government"
       ]
     }
   ]
