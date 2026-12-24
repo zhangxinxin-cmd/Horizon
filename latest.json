@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T01:52:15.622930+00:00",
-  "date": "2026-12-23",
-  "total_fetched": 35,
-  "important_count": 8,
+  "generated_at": "2026-12-24T02:02:25.643957+00:00",
+  "date": "2026-12-24",
+  "total_fetched": 30,
+  "important_count": 5,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,141 +10,93 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/23/summary-zh.html",
-      "path": "docs/_posts/2026-12-23-summary-zh.md"
+      "url": "2026/12/24/summary-zh.html",
+      "path": "docs/_posts/2026-12-24-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/23/summary-en.html",
-      "path": "docs/_posts/2026-12-23-summary-en.md"
+      "url": "2026/12/24/summary-en.html",
+      "path": "docs/_posts/2026-12-24-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Starship Caught",
-      "title_zh": "SpaceX 星舰第16次试飞同时捕获助推器与飞船",
-      "title_en": "SpaceX Starship Flight 16 Catches Both Booster and Ship",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "source": "hackernews",
-      "score": 9.0,
-      "summary": "SpaceX's Starship Flight 16 successfully caught both the booster and the ship, marking a major milestone toward fully reusable orbital launch, with HN discussion focused on cost-to-orbit economics and program history.",
-      "tags": [
-        "spacex",
-        "starship",
-        "reusable-rockets",
-        "aerospace",
-        "spaceflight"
-      ]
-    },
-    {
-      "title": "sgl-project/sglang released v1.0.1",
-      "title_zh": "SGLang 发布 v1.0.1 里程碑版本：2256 个 PR、新增大量模型支持",
-      "title_en": "SGLang Ships v1.0.1 Milestone With 2,256 PRs and Broad Model Support",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-      "source": "github",
-      "score": 8.0,
-      "summary": "SGLang releases v1.0.1, a major milestone aggregating 2256 PRs from 485 contributors with support added for numerous new LLM/VLM models including Qwen4, Mistral-Large-4, Hy4, and Amazon Ergo.",
-      "tags": [
-        "sglang",
-        "LLM inference",
-        "model serving",
-        "release notes",
-        "open source"
-      ]
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "title_zh": "Mistral 推出 Discovery 计划，携手 CERN、ASML、三星将前沿 AI 交到科学家手中",
-      "title_en": "Mistral launches Discovery, bringing frontier AI to scientists via CERN, ASML, Samsung partnerships",
-      "url": "https://mistral.ai/news/mistral-discovery/",
+      "title": "Shellvetica",
+      "title_zh": "Shellvetica：可当交互式 Shell 的 TrueType 字体",
+      "title_en": "Shellvetica: A TrueType Font That Doubles as an Interactive Shell",
+      "url": "https://eieio.games/shellvetica/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Mistral announces a scientific research-focused frontier AI program and partnerships aimed at bringing advanced models to scientists and industry.",
+      "summary": "Shellvetica is a TrueType font that doubles as an interactive shell, leveraging font shaping and glyph substitution to execute commands and maintain a reactive file/state model entirely within text rendering.",
       "tags": [
-        "AI",
-        "Mistral",
-        "LLM",
-        "scientific research",
-        "open weights"
+        "fonts",
+        "truetype",
+        "shell",
+        "creative-coding",
+        "systems-hacks"
       ]
     },
     {
-      "title": "Linux on Apple Silicon M1-M6",
-      "title_zh": "Aurora Silicon 发布支持 Apple Silicon M1 至 M6 的 Linux 测试版",
-      "title_en": "Aurora Silicon Ships Beta Linux Support for Apple Silicon M1–M6",
-      "url": "https://aurorasilicon.org/",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "title_zh": "普通 Rust 借助可移植 SIMD 性能超过优化过的 CUDA",
+      "title_en": "Rust with portable SIMD beats optimized CUDA kernels",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Aurora Silicon announces a beta release bringing Linux support to Apple Silicon Macs from M1 through M6, with community reports of daily-drivable performance and broad hardware support.",
+      "summary": "A blog post demonstrating that straightforward Rust code using portable SIMD can outperform optimized CUDA on the same workload, sparking discussion about warp/vector-unit mental models and Rust vs C++ SIMD standardization.",
       "tags": [
-        "linux",
-        "apple-silicon",
-        "arm",
-        "open-source",
-        "asahi-linux"
+        "rust",
+        "simd",
+        "cuda",
+        "gpu-computing",
+        "performance-optimization"
       ]
     },
     {
-      "title": "Anthropic's Crypto-Notes",
-      "title_zh": "Anthropic 在 GitHub 发布 221 篇由 Claude 生成的密码学研究笔记",
-      "title_en": "Anthropic publishes 221 AI-generated cryptography research notes on GitHub",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "source": "hackernews",
+      "title": "Quoting Boris Cherny",
+      "title_zh": "Claude Code 创作者：Claude 现已编写 Anthropic 近 100% 的合并代码",
+      "title_en": "Claude Code Creator: Claude Now Writes Nearly 100% of Anthropic's Merged Code",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "rss",
       "score": 8.0,
-      "summary": "Anthropic published a GitHub repository of 221 cryptography research notes produced with Claude, covering topics like verifiable lower bounds for cryptographic functions and hash-based signature verification costs, prompting community-built search indexes and scrutiny of the claimed proofs.",
+      "summary": "Boris Cherny states that Claude now writes nearly 100% of the code merged at Anthropic and that accelerating iteration cycles have forced the Claude Code team to abandon long-term roadmaps.",
       "tags": [
-        "cryptography",
-        "LLM research",
-        "formal verification",
-        "lower bounds",
-        "AI-assisted research"
+        "AI coding agents",
+        "Claude Code",
+        "Anthropic",
+        "software engineering practices",
+        "AI productivity"
       ]
     },
     {
-      "title": "Git 2.98 发布，从 2.56.1 跳号为 3.0 版铺路",
-      "title_zh": "Git 2.98 发布，版本号从 2.56.1 跳号为 Git 3.0 铺路",
-      "title_en": "Git 2.98 released, jumping from 2.56.1 to pave the way for Git 3.0",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "title": "Congress Is Sleepwalking Into War With China",
+      "title_zh": "SemiAnalysis警告：国会正不知不觉滑向对华冲突",
+      "title_en": "SemiAnalysis Warns Congress Is Sleepwalking Into War With China Over Export Controls",
+      "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "SemiAnalysis analyzes a sweeping new US export-control package (MATCH, BLADE, Super RASA) targeting semiconductor and AI technology, arguing Congress is underestimating the escalation risk with China.",
+      "tags": [
+        "export-controls",
+        "semiconductors",
+        "us-china",
+        "ai-chips",
+        "tech-policy"
+      ]
+    },
+    {
+      "title": "🤖 智谱 GLM-5.4 开源：智能对标 2-3 万亿参数",
+      "title_zh": "智谱开源 GLM-5.4：首个 Loop Transformer 旗舰模型",
+      "title_en": "Zhipu open-sources GLM-5.4, its first Loop Transformer flagship",
+      "url": "http://z.ai/",
       "source": "telegram",
       "score": 8.0,
-      "summary": "Git 2.98 ships with push-performance improvements, a new `git history squash` subcommand, and an unusual version jump designed to signal the approaching Git 3.0 with SHA-256 and reftable defaults.",
+      "summary": "Zhipu (Z.ai) has published GLM-5.4 on Hugging Face, its first flagship model built on a Loop Transformer architecture that it claims matches the intelligence of 2–3 trillion parameter models, with support for SGLang, vLLM, TokenSpeed, Transformers, and Hugging Face Jobs.",
       "tags": [
-        "Git",
-        "version control",
-        "release",
-        "open source",
-        "tooling"
-      ]
-    },
-    {
-      "title": "Samba 修复 CVSS 9.8 分漏洞，匿名攻击者可窃取密码哈希",
-      "title_zh": "Samba 修复 CVSS 9.8 漏洞：匿名攻击者可窃取密码哈希",
-      "title_en": "Samba patches CVSS 9.8 flaw letting anonymous attackers steal password hashes",
-      "url": "https://www.samba.org/samba/security/CVE-2026-125632.html",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Samba released versions 4.25.4, 4.24.11, and 4.23.15 to fix CVE-2026-125632, a CVSS 9.8 unauthenticated memory-disclosure flaw affecting all versions since 3.4.0. It lets attackers steal password hashes and potentially take over domain controllers, and administrators should also rotate any credentials already exposed.",
-      "tags": [
-        "security",
-        "vulnerability",
-        "CVE",
-        "Samba",
-        "SMB"
-      ]
-    },
-    {
-      "title": "美国堪萨斯州因失业保险系统遭 AI 网络攻击宣布进入紧急状态",
-      "title_zh": "美国堪萨斯州因失业保险系统遭 AI 网络攻击宣布进入紧急状态",
-      "title_en": "Kansas Declares Emergency After AI Cyberattack Downs Unemployment System",
-      "url": "https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Kansas declared a state of emergency and issued an executive order easing unemployment claim deadlines after an AI-driven cyberattack took down its unemployment insurance system and potentially exposed claimants' Social Security numbers and bank data.",
-      "tags": [
-        "cybersecurity",
-        "AI",
-        "critical-infrastructure",
-        "data-breach",
-        "government"
+        "llm",
+        "open-source-models",
+        "model-architecture",
+        "zhipu-ai",
+        "inference"
       ]
     }
   ]
