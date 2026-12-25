@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T02:02:25.643957+00:00",
-  "date": "2026-12-24",
-  "total_fetched": 30,
-  "important_count": 5,
+  "generated_at": "2026-12-25T01:58:43.113040+00:00",
+  "date": "2026-12-25",
+  "total_fetched": 29,
+  "important_count": 4,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,93 +10,77 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/24/summary-zh.html",
-      "path": "docs/_posts/2026-12-24-summary-zh.md"
+      "url": "2026/12/25/summary-zh.html",
+      "path": "docs/_posts/2026-12-25-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/24/summary-en.html",
-      "path": "docs/_posts/2026-12-24-summary-en.md"
+      "url": "2026/12/25/summary-en.html",
+      "path": "docs/_posts/2026-12-25-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Shellvetica",
-      "title_zh": "Shellvetica：可当交互式 Shell 的 TrueType 字体",
-      "title_en": "Shellvetica: A TrueType Font That Doubles as an Interactive Shell",
-      "url": "https://eieio.games/shellvetica/",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "title_zh": "上游 anacron 2.3-46 至 2.3-53 版本被发现植入后门",
+      "title_en": "Backdoor Found in Upstream Anacron Versions 2.3-46 to 2.3-53",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Shellvetica is a TrueType font that doubles as an interactive shell, leveraging font shaping and glyph substitution to execute commands and maintain a reactive file/state model entirely within text rendering.",
+      "summary": "A backdoor was discovered in upstream anacron affecting versions 2.3-46 through 2.3-53, prompting analysis of distribution impact, attacker targeting, and detection methods.",
       "tags": [
-        "fonts",
-        "truetype",
-        "shell",
-        "creative-coding",
-        "systems-hacks"
+        "security",
+        "supply-chain",
+        "backdoor",
+        "linux",
+        "anacron"
       ]
     },
     {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "title_zh": "普通 Rust 借助可移植 SIMD 性能超过优化过的 CUDA",
-      "title_en": "Rust with portable SIMD beats optimized CUDA kernels",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "title_zh": "基于 Arm 的黑苹果在 AMD RDNA3 显卡上实现 Metal 驱动",
+      "title_en": "Arm Hackintosh Runs macOS with a Metal Driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A blog post demonstrating that straightforward Rust code using portable SIMD can outperform optimized CUDA on the same workload, sparking discussion about warp/vector-unit mental models and Rust vs C++ SIMD standardization.",
+      "summary": "Jeff Geerling documents running macOS on an Arm-based Thelio Astra with a working Metal driver for AMD RDNA3 GPUs, a rare Arm Hackintosh accomplishment.",
       "tags": [
-        "rust",
-        "simd",
-        "cuda",
-        "gpu-computing",
-        "performance-optimization"
+        "hackintosh",
+        "macOS",
+        "Metal",
+        "GPU drivers",
+        "Arm"
       ]
     },
     {
-      "title": "Quoting Boris Cherny",
-      "title_zh": "Claude Code 创作者：Claude 现已编写 Anthropic 近 100% 的合并代码",
-      "title_en": "Claude Code Creator: Claude Now Writes Nearly 100% of Anthropic's Merged Code",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "source": "rss",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "title_zh": "荷兰法院下令 Meta 停止在荷兰销售智能眼镜",
+      "title_en": "Dutch Court Orders Meta to Halt Smart Glasses Sales in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "Boris Cherny states that Claude now writes nearly 100% of the code merged at Anthropic and that accelerating iteration cycles have forced the Claude Code team to abandon long-term roadmaps.",
+      "summary": "A Dutch court ordered Meta to immediately stop selling its smart glasses in the Netherlands, reasoning that bystanders would be forced to guess whether ordinary-looking glasses are secretly filming them, sparking extensive debate about privacy, surveillance, and existing camera laws.",
       "tags": [
-        "AI coding agents",
-        "Claude Code",
-        "Anthropic",
-        "software engineering practices",
-        "AI productivity"
+        "privacy",
+        "surveillance",
+        "Meta",
+        "tech-regulation",
+        "wearables"
       ]
     },
     {
-      "title": "Congress Is Sleepwalking Into War With China",
-      "title_zh": "SemiAnalysis警告：国会正不知不觉滑向对华冲突",
-      "title_en": "SemiAnalysis Warns Congress Is Sleepwalking Into War With China Over Export Controls",
-      "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-      "source": "rss",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "title_zh": "黄仁勋称英伟达现在将成为一家前沿AI模型公司",
+      "title_en": null,
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "SemiAnalysis analyzes a sweeping new US export-control package (MATCH, BLADE, Super RASA) targeting semiconductor and AI technology, arguing Congress is underestimating the escalation risk with China.",
+      "summary": "Nvidia CEO Jensen Huang announces the company intends to become a frontier AI model company, potentially shifting its chip business toward subscription-style hardware-as-a-service while competing with key customers like OpenAI and Anthropic.",
       "tags": [
-        "export-controls",
-        "semiconductors",
-        "us-china",
-        "ai-chips",
-        "tech-policy"
-      ]
-    },
-    {
-      "title": "🤖 智谱 GLM-5.4 开源：智能对标 2-3 万亿参数",
-      "title_zh": "智谱开源 GLM-5.4：首个 Loop Transformer 旗舰模型",
-      "title_en": "Zhipu open-sources GLM-5.4, its first Loop Transformer flagship",
-      "url": "http://z.ai/",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Zhipu (Z.ai) has published GLM-5.4 on Hugging Face, its first flagship model built on a Loop Transformer architecture that it claims matches the intelligence of 2–3 trillion parameter models, with support for SGLang, vLLM, TokenSpeed, Transformers, and Hugging Face Jobs.",
-      "tags": [
-        "llm",
-        "open-source-models",
-        "model-architecture",
-        "zhipu-ai",
-        "inference"
+        "Nvidia",
+        "AI business strategy",
+        "frontier models",
+        "hardware-as-a-service",
+        "industry news"
       ]
     }
   ]
