@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T01:58:43.113040+00:00",
-  "date": "2026-12-25",
-  "total_fetched": 29,
+  "generated_at": "2026-12-26T01:55:01.406231+00:00",
+  "date": "2026-12-26",
+  "total_fetched": 30,
   "important_count": 4,
   "score_threshold": 8.0,
   "languages": [
@@ -10,77 +10,77 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/25/summary-zh.html",
-      "path": "docs/_posts/2026-12-25-summary-zh.md"
+      "url": "2026/12/26/summary-zh.html",
+      "path": "docs/_posts/2026-12-26-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/25/summary-en.html",
-      "path": "docs/_posts/2026-12-25-summary-en.md"
+      "url": "2026/12/26/summary-en.html",
+      "path": "docs/_posts/2026-12-26-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "title_zh": "上游 anacron 2.3-46 至 2.3-53 版本被发现植入后门",
-      "title_en": "Backdoor Found in Upstream Anacron Versions 2.3-46 to 2.3-53",
+      "title": "谷歌发现 Debian 的 anacron 软件包藏有后门，可用 root 权限运行代码",
+      "title_zh": "谷歌发现 Debian 的 anacron 软件包后门，可获取 root 权限执行代码",
+      "title_en": "Google Finds Backdoor in Debian's anacron Package Enabling Root Code Execution",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "telegram",
+      "score": 9.0,
+      "summary": "Google's security team found a backdoor planted in Debian's anacron package (versions 2.3-46 to 2.3-53) since December 2025, hidden in an error-handling fix, that lets attackers execute a 4 KB payload as root.",
+      "tags": [
+        "security",
+        "supply-chain-attack",
+        "debian",
+        "linux",
+        "vulnerability-disclosure"
+      ]
+    },
+    {
+      "title": "vllm-project/vllm released v0.36.0",
+      "title_zh": "vLLM v0.36.0 发布：1055 次提交，新增大量模型与多模态支持",
+      "title_en": "vLLM v0.36.0: 1,055 commits, broad new model and multimodal support",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "source": "github",
+      "score": 8.0,
+      "summary": "vLLM v0.36.0 is a large release adding numerous new models and multimodal capabilities, plus optimizations for attention, KV cache, and speculative decoding.",
+      "tags": [
+        "vllm",
+        "llm-inference",
+        "model-serving",
+        "kv-cache",
+        "multimodal"
+      ]
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "title_zh": "NixOS 用户发现伪装成 Nix 更新服务的后门",
+      "title_en": "NixOS User Finds Backdoor Disguised as a Nix Update Service",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A backdoor was discovered in upstream anacron affecting versions 2.3-46 through 2.3-53, prompting analysis of distribution impact, attacker targeting, and detection methods.",
+      "summary": "A NixOS user reports finding a backdoor on their laptop disguised as a Nix update service, sparking a large HN discussion about supply-chain security and whether the compromise is actually NixOS-specific.",
       "tags": [
         "security",
         "supply-chain",
-        "backdoor",
+        "nixos",
         "linux",
-        "anacron"
+        "malware"
       ]
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "title_zh": "基于 Arm 的黑苹果在 AMD RDNA3 显卡上实现 Metal 驱动",
-      "title_en": "Arm Hackintosh Runs macOS with a Metal Driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Jeff Geerling documents running macOS on an Arm-based Thelio Astra with a working Metal driver for AMD RDNA3 GPUs, a rare Arm Hackintosh accomplishment.",
-      "tags": [
-        "hackintosh",
-        "macOS",
-        "Metal",
-        "GPU drivers",
-        "Arm"
-      ]
-    },
-    {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "title_zh": "荷兰法院下令 Meta 停止在荷兰销售智能眼镜",
-      "title_en": "Dutch Court Orders Meta to Halt Smart Glasses Sales in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A Dutch court ordered Meta to immediately stop selling its smart glasses in the Netherlands, reasoning that bystanders would be forced to guess whether ordinary-looking glasses are secretly filming them, sparking extensive debate about privacy, surveillance, and existing camera laws.",
-      "tags": [
-        "privacy",
-        "surveillance",
-        "Meta",
-        "tech-regulation",
-        "wearables"
-      ]
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "title_zh": "黄仁勋称英伟达现在将成为一家前沿AI模型公司",
+      "title": "全球首款侵入式脑机接口医疗器械获批上市  国家药监局近日批准博睿康医疗科技（上海）有限公司“植入式脑机接口手部运动功能代偿系统”创新产品注册申请，标志着国际首个",
+      "title_zh": "全球首款侵入式脑机接口医疗器械获批上市",
       "title_en": null,
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "hackernews",
+      "url": "https://t.me/zaihuapd/45998",
+      "source": "telegram",
       "score": 8.0,
-      "summary": "Nvidia CEO Jensen Huang announces the company intends to become a frontier AI model company, potentially shifting its chip business toward subscription-style hardware-as-a-service while competing with key customers like OpenAI and Anthropic.",
+      "summary": "China's NMPA approved Boruikang Medical's implantable BCI hand-motor compensation system, marking the first globally approved invasive brain-computer interface medical device entering clinical application.",
       "tags": [
-        "Nvidia",
-        "AI business strategy",
-        "frontier models",
-        "hardware-as-a-service",
-        "industry news"
+        "brain-computer-interface",
+        "neurotechnology",
+        "medical-devices",
+        "regulatory-approval",
+        "china"
       ]
     }
   ]
