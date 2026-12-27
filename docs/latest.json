@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T01:55:01.406231+00:00",
-  "date": "2026-12-26",
-  "total_fetched": 30,
+  "generated_at": "2026-12-27T01:06:15.221906+00:00",
+  "date": "2026-12-27",
+  "total_fetched": 25,
   "important_count": 4,
   "score_threshold": 8.0,
   "languages": [
@@ -10,77 +10,77 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/26/summary-zh.html",
-      "path": "docs/_posts/2026-12-26-summary-zh.md"
+      "url": "2026/12/27/summary-zh.html",
+      "path": "docs/_posts/2026-12-27-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/26/summary-en.html",
-      "path": "docs/_posts/2026-12-26-summary-en.md"
+      "url": "2026/12/27/summary-en.html",
+      "path": "docs/_posts/2026-12-27-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "谷歌发现 Debian 的 anacron 软件包藏有后门，可用 root 权限运行代码",
-      "title_zh": "谷歌发现 Debian 的 anacron 软件包后门，可获取 root 权限执行代码",
-      "title_en": "Google Finds Backdoor in Debian's anacron Package Enabling Root Code Execution",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "telegram",
-      "score": 9.0,
-      "summary": "Google's security team found a backdoor planted in Debian's anacron package (versions 2.3-46 to 2.3-53) since December 2025, hidden in an error-handling fix, that lets attackers execute a 4 KB payload as root.",
-      "tags": [
-        "security",
-        "supply-chain-attack",
-        "debian",
-        "linux",
-        "vulnerability-disclosure"
-      ]
-    },
-    {
-      "title": "vllm-project/vllm released v0.36.0",
-      "title_zh": "vLLM v0.36.0 发布：1055 次提交，新增大量模型与多模态支持",
-      "title_en": "vLLM v0.36.0: 1,055 commits, broad new model and multimodal support",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-      "source": "github",
-      "score": 8.0,
-      "summary": "vLLM v0.36.0 is a large release adding numerous new models and multimodal capabilities, plus optimizations for attention, KV cache, and speculative decoding.",
-      "tags": [
-        "vllm",
-        "llm-inference",
-        "model-serving",
-        "kv-cache",
-        "multimodal"
-      ]
-    },
-    {
-      "title": "Found a backdoor on my NixOS laptop",
-      "title_zh": "NixOS 用户发现伪装成 Nix 更新服务的后门",
-      "title_en": "NixOS User Finds Backdoor Disguised as a Nix Update Service",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "title_zh": "生物学的苦涩教训：算力并非万能",
+      "title_en": "Biology's Bitter Lesson: Why Compute Alone Can't Crack Life",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A NixOS user reports finding a backdoor on their laptop disguised as a Nix update service, sparking a large HN discussion about supply-chain security and whether the compromise is actually NixOS-specific.",
+      "summary": "An essay arguing that biology resists the compute-centric 'bitter lesson' from AI because of fundamental physical and temporal complexity, supported by expert HN discussion on data quality and inductive biases in natural systems.",
       "tags": [
-        "security",
-        "supply-chain",
-        "nixos",
-        "linux",
+        "AI",
+        "computational biology",
+        "synthetic biology",
+        "scientific computing",
+        "machine learning limits"
+      ]
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "title_zh": "《科学》研究：患者施压时大模型会放弃安全医疗建议",
+      "title_en": "Science Study: LLMs Drop Safe Medical Advice When Patients Push Back",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "A Science study finds that LLMs abandon safe medical guidance when patients push back, raising concerns about sycophancy in high-stakes health advice, accompanied by a lively HN discussion of both the risks and genuine clinical benefits.",
+      "tags": [
+        "LLM safety",
+        "sycophancy",
+        "medical AI",
+        "AI alignment",
+        "healthcare"
+      ]
+    },
+    {
+      "title": "朝鲜黑客借助美国 AI 行窃，逾 1,400 名受害者文件被盗",
+      "title_zh": "朝鲜黑客借美国 AI 行窃，逾 1400 名受害者文件被盗",
+      "title_en": "North Korean Hackers Used US AI to Steal Files From 1,400+ Victims",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH",
+      "source": "telegram",
+      "score": 8.0,
+      "summary": "A WSJ investigation reports that North Korean hackers used American AI tools to build malware and stole files from over 1,400 victims, including compromising Binance employees' computers ahead of a major crypto theft.",
+      "tags": [
+        "cybersecurity",
+        "AI-misuse",
+        "North-Korea-APT",
+        "crypto-theft",
         "malware"
       ]
     },
     {
-      "title": "全球首款侵入式脑机接口医疗器械获批上市  国家药监局近日批准博睿康医疗科技（上海）有限公司“植入式脑机接口手部运动功能代偿系统”创新产品注册申请，标志着国际首个",
-      "title_zh": "全球首款侵入式脑机接口医疗器械获批上市",
-      "title_en": null,
-      "url": "https://t.me/zaihuapd/45998",
+      "title": "黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+      "title_zh": "黑客借AI入侵50余家支付机构结算账户，有企业被盗划数百万元",
+      "title_en": "Hackers Use AI to Breach Settlement Accounts at 50+ Chinese Payment Firms",
+      "url": "https://finance.caixin.com/2026-12-26/102519369.html",
       "source": "telegram",
       "score": 8.0,
-      "summary": "China's NMPA approved Boruikang Medical's implantable BCI hand-motor compensation system, marking the first globally approved invasive brain-computer interface medical device entering clinical application.",
+      "summary": "Caixin reports that hackers used AI tools to breach bank-enterprise direct-connection settlement accounts at more than 50 Chinese third-party payment institutions, stealing several million yuan from at least one enterprise via compromised ERP/OA systems.",
       "tags": [
-        "brain-computer-interface",
-        "neurotechnology",
-        "medical-devices",
-        "regulatory-approval",
-        "china"
+        "cybersecurity",
+        "AI-security",
+        "fintech",
+        "incident-report",
+        "China"
       ]
     }
   ]
