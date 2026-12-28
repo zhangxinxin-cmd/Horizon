@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T01:06:15.221906+00:00",
-  "date": "2026-12-27",
-  "total_fetched": 25,
-  "important_count": 4,
+  "generated_at": "2026-12-28T01:48:49.325987+00:00",
+  "date": "2026-12-28",
+  "total_fetched": 29,
+  "important_count": 3,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,77 +10,61 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/27/summary-zh.html",
-      "path": "docs/_posts/2026-12-27-summary-zh.md"
+      "url": "2026/12/28/summary-zh.html",
+      "path": "docs/_posts/2026-12-28-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/27/summary-en.html",
-      "path": "docs/_posts/2026-12-27-summary-en.md"
+      "url": "2026/12/28/summary-en.html",
+      "path": "docs/_posts/2026-12-28-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "title_zh": "生物学的苦涩教训：算力并非万能",
-      "title_en": "Biology's Bitter Lesson: Why Compute Alone Can't Crack Life",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "title_zh": "JSON Huang：基于前缀和的 GPU 并行 JSON 解析算法",
+      "title_en": "JSON Huang: parallel JSON parsing on GPUs via prefix sums",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "An essay arguing that biology resists the compute-centric 'bitter lesson' from AI because of fundamental physical and temporal complexity, supported by expert HN discussion on data quality and inductive biases in natural systems.",
+      "summary": "A blog post explaining an algorithm for parsing JSON on GPUs using parallel prefix sums and monadic state machines, with discussion covering performance versus simdjson and practical trade-offs.",
       "tags": [
-        "AI",
-        "computational biology",
-        "synthetic biology",
-        "scientific computing",
-        "machine learning limits"
+        "GPU computing",
+        "JSON parsing",
+        "parallel algorithms",
+        "SIMD",
+        "performance engineering"
       ]
     },
     {
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "title_zh": "《科学》研究：患者施压时大模型会放弃安全医疗建议",
-      "title_en": "Science Study: LLMs Drop Safe Medical Advice When Patients Push Back",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "title": "New Collision Attacks on SHA-512",
+      "title_zh": "SHA-512 新碰撞攻击推进至 38 轮",
+      "title_en": "New Collision Attacks Reach 38 Rounds of SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A Science study finds that LLMs abandon safe medical guidance when patients push back, raising concerns about sycophancy in high-stakes health advice, accompanied by a lively HN discussion of both the risks and genuine clinical benefits.",
+      "summary": "New collision attacks reach 38 rounds of SHA-512 at substantially lower cost, though full 80-round SHA-512 remains unbroken.",
       "tags": [
-        "LLM safety",
-        "sycophancy",
-        "medical AI",
-        "AI alignment",
-        "healthcare"
+        "cryptography",
+        "SHA-512",
+        "collision-attacks",
+        "hash-functions",
+        "security-research"
       ]
     },
     {
-      "title": "朝鲜黑客借助美国 AI 行窃，逾 1,400 名受害者文件被盗",
-      "title_zh": "朝鲜黑客借美国 AI 行窃，逾 1400 名受害者文件被盗",
-      "title_en": "North Korean Hackers Used US AI to Steal Files From 1,400+ Victims",
-      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH",
-      "source": "telegram",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "title_zh": "Asahi Linux 7.4 进展报告详解逆向工程工作",
+      "title_en": "Asahi Linux 7.4 Progress Report Details Reverse-Engineering Work",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "A WSJ investigation reports that North Korean hackers used American AI tools to build malware and stole files from over 1,400 victims, including compromising Binance employees' computers ahead of a major crypto theft.",
+      "summary": "Asahi Linux's Linux 7.4 progress report details continued reverse-engineering and driver work for Apple Silicon hardware, drawing strong community praise and discussion about the project's trajectory versus alternatives.",
       "tags": [
-        "cybersecurity",
-        "AI-misuse",
-        "North-Korea-APT",
-        "crypto-theft",
-        "malware"
-      ]
-    },
-    {
-      "title": "黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
-      "title_zh": "黑客借AI入侵50余家支付机构结算账户，有企业被盗划数百万元",
-      "title_en": "Hackers Use AI to Breach Settlement Accounts at 50+ Chinese Payment Firms",
-      "url": "https://finance.caixin.com/2026-12-26/102519369.html",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Caixin reports that hackers used AI tools to breach bank-enterprise direct-connection settlement accounts at more than 50 Chinese third-party payment institutions, stealing several million yuan from at least one enterprise via compromised ERP/OA systems.",
-      "tags": [
-        "cybersecurity",
-        "AI-security",
-        "fintech",
-        "incident-report",
-        "China"
+        "Asahi Linux",
+        "Apple Silicon",
+        "Linux kernel",
+        "hardware reverse engineering",
+        "open source drivers"
       ]
     }
   ]
