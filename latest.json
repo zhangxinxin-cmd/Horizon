@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T04:04:46.104851+00:00",
-  "date": "2026-12-29",
-  "total_fetched": 30,
-  "important_count": 8,
+  "generated_at": "2026-12-30T02:19:40.776857+00:00",
+  "date": "2026-12-30",
+  "total_fetched": 33,
+  "important_count": 4,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,142 +10,77 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/29/summary-zh.html",
-      "path": "docs/_posts/2026-12-29-summary-zh.md"
+      "url": "2026/12/30/summary-zh.html",
+      "path": "docs/_posts/2026-12-30-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/29/summary-en.html",
-      "path": "docs/_posts/2026-12-29-summary-en.md"
+      "url": "2026/12/30/summary-en.html",
+      "path": "docs/_posts/2026-12-30-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "Major breach of Ansible's official registry",
-      "title_zh": "Ansible Galaxy 官方仓库遭入侵，攻击者可篡改集合内容",
-      "title_en": "Ansible Galaxy Registry Breached, Attackers Can Tamper With Collections",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "title_zh": "谷歌称攻击者用被盗员工凭证窃取 Gemini 相关代码",
+      "title_en": "Google says attacker exfiltrated Gemini code via stolen employee credential",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "hackernews",
+      "score": 9.0,
+      "summary": "Google disclosed that an attacker used a compromised employee credential to exfiltrate proprietary code associated with two widely available Gemini models from a testing environment, sparking intense discussion about frontier-lab security and trade secrecy.",
+      "tags": [
+        "AI security",
+        "Google Gemini",
+        "data breach",
+        "Zero Trust",
+        "frontier AI labs"
+      ]
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "title_zh": "GitHub 仓库宣称证明 GL_n 朗兰兹互反律与大黎曼猜想",
+      "title_en": "GitHub repo claims proof of Langlands reciprocity for GL_n and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "source": "hackernews",
+      "score": 9.0,
+      "summary": "A GitHub repository claims a proof of Langlands reciprocity for GL_n over number fields and the Grand Riemann Hypothesis, prompting intense HN discussion about its credibility, likely authorship, and the many major conjectures it would settle.",
+      "tags": [
+        "mathematics",
+        "Langlands program",
+        "number theory",
+        "Riemann Hypothesis",
+        "AI for math"
+      ]
+    },
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "title_zh": "潜伏 26 年的 glibc gconv 漏洞可无密码获取 root 权限",
+      "title_en": "26-Year-Old glibc gconv Bug Grants Root Without a Password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A breach of Ansible's official Galaxy registry lets attackers tamper with collections since December 7, prompting urgent integrity verification guidance for affected users.",
+      "summary": "Security researchers detail a long-dormant glibc local privilege escalation bug in gconv charset handling that grants root without a password, plus analysis of the string-manipulation design mistakes that made it possible.",
       "tags": [
         "security",
-        "supply-chain-attack",
-        "ansible",
-        "open-source",
-        "incident-response"
+        "glibc",
+        "privilege-escalation",
+        "vulnerability-research",
+        "linux"
       ]
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "title_zh": "工具可检测 Claude Desktop 隐藏的“Umber-Finch”设备扫描是否执行",
-      "title_en": "Tool checks if Claude Desktop's hidden 'Umber-Finch' device scan ran",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "title_zh": "ConfusedTCP：默认配置下可远程触发的 Linux 内核内存破坏漏洞",
+      "title_en": "ConfusedTCP: Remote Linux Kernel Memory Corruption Under Default Config",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A community tool lets users check whether Claude Desktop's undisclosed, encrypted 'Umber-Finch' device check executed on their machine, sparking debate over privacy, telemetry norms, and disclosure obligations.",
+      "summary": "ConfusedTCP is a disclosed Linux remote kernel memory corruption vulnerability reachable under default configuration, discussed alongside mitigations (an iptables drop rule), affected-version caveats, and commentary on kernel security and disclosure practices.",
       "tags": [
-        "privacy",
-        "security",
-        "anthropic",
-        "claude-desktop",
-        "telemetry"
-      ]
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "title_zh": "Linux man-pages 项目因资金枯竭而停止维护",
-      "title_en": "Linux man-pages project goes unmaintained as funding dries up",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "The Linux man-pages project has stopped being maintained due to lack of funding, sparking discussion about the devaluation of technical writing roles and whether AI can fill the gap.",
-      "tags": [
-        "linux",
-        "documentation",
-        "open-source",
-        "funding",
-        "ai-and-jobs"
-      ]
-    },
-    {
-      "title": "OpenSSH 10.7",
-      "title_zh": "OpenSSH 10.7 发布：海量缺陷修复并启动后量子密码应对",
-      "title_en": "OpenSSH 10.7: Massive Bug-Fix Batch and Initial Post-Quantum Crypto Response",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "OpenSSH 10.7 ships an unusually large batch of bug fixes including security-impacting ones and begins the project's response to uncertainty in classical finite-field and elliptic curve cryptography.",
-      "tags": [
-        "openssh",
-        "security",
-        "cryptography",
-        "post-quantum",
-        "open-source"
-      ]
-    },
-    {
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "title_zh": "CCC 演讲详述 Starlink 终端破解，SpaceX 当日修复漏洞",
-      "title_en": "CCC Talk Details Starlink Terminal Hack and SpaceX's Same-Day Patch",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A CCC talk detailing how researchers hacked the Starlink user terminal, with community discussion highlighting SpaceX's same-day patch and unusually fast, serious response compared to typical IoT vendors.",
-      "tags": [
-        "security-research",
-        "starlink",
-        "iot-security",
-        "vulnerability-disclosure",
-        "embedded-systems"
-      ]
-    },
-    {
-      "title": "中国首部人工智能法提请人大审议",
-      "title_zh": "中国首部人工智能法草案提请全国人大常委会初次审议",
-      "title_en": "China's First Comprehensive AI Law Submitted to NPC for First Reading",
-      "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "China's first comprehensive AI law, a 6-chapter, 81-article draft, was submitted to the NPC Standing Committee for its first reading, establishing a risk-tiered, lifecycle-based governance and regulatory framework while leaving room for sectoral application.",
-      "tags": [
-        "AI regulation",
-        "China policy",
-        "AI governance",
-        "legislation",
-        "risk management"
-      ]
-    },
-    {
-      "title": "🤖 DeepSeek 深度参与 📱 华为未来 AI 芯片设计  据知情人士称，DeepSeek 正与华为紧密合作，参与未来 AI 芯片的设计。",
-      "title_zh": "DeepSeek 据报深度参与华为未来 AI 芯片设计",
-      "title_en": "DeepSeek Reportedly Joins Huawei in Co-Designing Future AI Chips",
-      "url": "https://t.me/zaihuapd/46057",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "DeepSeek is reportedly collaborating closely with Huawei — including on-site Huawei engineers — to influence the design of future AI chips (2027 and beyond), aiming to reduce reliance on Nvidia hardware while still seeking advanced Nvidia processors.",
-      "tags": [
-        "AI Chips",
-        "Huawei",
-        "DeepSeek",
-        "Hardware Co-design",
-        "China AI",
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Cacti 存在严重漏洞 特定 nginx 配置下可免登录创建管理员账户",
-      "title_zh": "Cacti 曝严重漏洞：特定 nginx 配置下可免登录创建管理员账户",
-      "title_en": "Critical Cacti flaw allows unauthenticated admin account creation under certain nginx configs",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "telegram",
-      "score": 8.0,
-      "summary": "Cacti 1.2.0–1.2.31 has a critical (9.8) unauthenticated admin-account-creation flaw exploitable under certain nginx PHP-FPM configurations, with public PoC and no fix available yet.",
-      "tags": [
+        "linux-kernel",
         "security-vulnerability",
-        "cacti",
-        "nginx",
-        "php-fpm",
-        "privilege-escalation"
+        "memory-corruption",
+        "networking",
+        "tcp-ip"
       ]
     }
   ]
