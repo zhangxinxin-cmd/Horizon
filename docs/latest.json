@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T02:01:39.392751+00:00",
-  "date": "2026-12-31",
-  "total_fetched": 29,
-  "important_count": 4,
+  "generated_at": "2027-01-01T02:19:12.554966+00:00",
+  "date": "2027-01-01",
+  "total_fetched": 32,
+  "important_count": 6,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,77 +10,109 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2026/12/31/summary-zh.html",
-      "path": "docs/_posts/2026-12-31-summary-zh.md"
+      "url": "2027/01/01/summary-zh.html",
+      "path": "docs/_posts/2027-01-01-summary-zh.md"
     },
     "en": {
-      "url": "2026/12/31/summary-en.html",
-      "path": "docs/_posts/2026-12-31-summary-en.md"
+      "url": "2027/01/01/summary-en.html",
+      "path": "docs/_posts/2027-01-01-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
-      "title_zh": "NIST 后量子密码迁移路线图引发热议",
-      "title_en": "NIST Post-Quantum Cryptographic Transition Roadmap Spurs Speculation",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "title_zh": "River AI 发布 2.66 万亿参数开放权重模型 River-1-Base",
+      "title_en": "River AI Releases River-1-Base, a 2.66T-Parameter Open-Weight Model",
+      "url": "https://river.ai/river-1-base",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "NIST's Cryptographic Algorithm Transitions project page outlines the roadmap for migrating from current algorithms to post-quantum cryptography, prompting intense HN speculation about accelerated timelines and possible compromises of existing elliptic-curve crypto.",
+      "summary": "River AI released River-1-Base, a 2.66T-parameter open-weight model that commenters believe is the largest open-weight model to date, sparking discussion on attribution, data-sharing privacy tradeoffs, and transparency in frontier-scale open releases.",
       "tags": [
-        "cryptography",
-        "post-quantum",
-        "NIST",
+        "open-weight-models",
+        "LLM",
+        "large-scale-models",
+        "AI-releases",
+        "HackerNews"
+      ]
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "title_zh": "Claude Desktop 通过伪装子域名将明文聊天标题发送给反欺诈平台 Sift",
+      "title_en": "Claude Desktop Sent Plaintext Chat Titles to Fraud Tracker Sift via Cloaked Subdomain",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hackernews",
+      "score": 8.0,
+      "summary": "Investigation shows Claude Desktop transmitted plaintext private conversation titles and detailed telemetry to third-party fraud tracker Sift through a cloaked subdomain, sparking widespread privacy concerns and heavy HN discussion.",
+      "tags": [
+        "privacy",
         "security",
-        "standards"
+        "anthropic",
+        "telemetry",
+        "ai-products"
       ]
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "title_zh": "从零自研的 Ladybird 浏览器引擎发布 Windows 平台 Alpha 版本",
-      "title_en": "Ladybird's from-scratch browser engine ships alpha Windows build",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "Grok 5",
+      "title_zh": "Grok 5 被描述为 1.8 万亿参数循环 transformer，训练数据 100 万亿 token",
+      "title_en": "Grok 5 described as 1.8T-parameter looped transformer trained on 100T tokens",
+      "url": "https://spacexsi.com/news/grok-5",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Ladybird, the from-scratch independent browser engine, has shipped an alpha Windows build, sparking substantial community discussion about its embedding potential, performance, memory footprint, and lack of user monetization.",
+      "summary": "A post covering Grok 5, described as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens, which sparked a large HN discussion on training-stack engineering, cross-lab convergence of algorithms, and safety policy.",
       "tags": [
-        "browser engines",
-        "Ladybird",
-        "open source",
-        "web standards",
-        "systems software"
+        "Grok 5",
+        "LLM architecture",
+        "RL training",
+        "frontier models",
+        "AI safety"
       ]
     },
     {
-      "title": "💬 GitHub 出现 Rust 重写的开源完整独立微信客户端，从零复刻微信原生协议  agent-wechat 完全抛弃了官方客户端、DLL Hook 和 R",
-      "title_zh": "Rust 项目从零复刻微信原生协议，打造独立微信客户端",
-      "title_en": "Rust project reimplements WeChat's native protocol as standalone client",
-      "url": "https://t.me/zaihuapd/46105",
-      "source": "telegram",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "title_zh": "ChatGPT 桌面版关闭隐私开关后仍上传本地代码",
+      "title_en": "ChatGPT Desktop Uploads Local Code Even With Privacy Toggles Off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "An open-source Rust project reimplements WeChat's native protocol stack from scratch, enabling a standalone cross-platform client with full feature support and no official client, DLL hook, or RPA dependency.",
+      "summary": "A report that ChatGPT Desktop's Codex app uploaded local source code and untracked files even with training and analytics disabled, prompting an OpenAI acknowledgment of a June bug and a large community debate over AI desktop app privacy and telemetry.",
       "tags": [
-        "Rust",
-        "WeChat",
-        "protocol-reverse-engineering",
-        "open-source",
-        "WASM"
+        "privacy",
+        "openai",
+        "security",
+        "data-leakage",
+        "ai-coding-assistants"
       ]
     },
     {
-      "title": "英国明年 5 月 26 日起禁止 16 岁以下儿童使用主要社媒  英国政府 12 月 7 日公布，自 2027 年 5 月 26 日起禁止 16 岁以下儿童使用",
-      "title_zh": "英国宣布自2027年5月26日起禁止16岁以下儿童使用主要社交媒体",
-      "title_en": "UK to Ban Under-16s from Major Social Media Platforms from May 26, 2027",
-      "url": "https://t.me/zaihuapd/46112",
-      "source": "telegram",
+      "title": "Performance Prompts",
+      "title_zh": "Brendan Gregg 发布性能提示词指南：指导 LLM 智能体做性能剖析与优化",
+      "title_en": "Brendan Gregg's Guide to Prompting LLM Agents for Performance Profiling",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "source": "hackernews",
       "score": 8.0,
-      "summary": "The UK government announced that major social media platforms will be banned from serving under-16 users starting May 26, 2027, with noncompliant platforms facing fines of up to 10% of global turnover.",
+      "summary": "Brendan Gregg's guide to effective prompts for having LLM agents profile, analyze, and optimize software performance, with HN discussion on prompting pitfalls and profiling tooling.",
       "tags": [
-        "UK regulation",
-        "social media",
-        "online safety",
-        "age verification",
-        "platform policy"
+        "performance-engineering",
+        "llm-agents",
+        "prompting",
+        "profiling",
+        "observability"
+      ]
+    },
+    {
+      "title": "unkernel",
+      "title_zh": "unkernel：将 Linux 内核直接编译为 WebAssembly",
+      "title_en": "unkernel: Linux Kernel Compiled Directly to WebAssembly",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "rss",
+      "score": 8.0,
+      "summary": "un kernel is a new project from Pooya Parsa that compiles the Linux kernel directly to WebAssembly, offering a smaller, faster alternative to full emulation like v86 and potential as a server-side sandbox.",
+      "tags": [
+        "webassembly",
+        "linux",
+        "kernel",
+        "sandboxing",
+        "open-source"
       ]
     }
   ]
