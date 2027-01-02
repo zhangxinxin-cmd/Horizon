@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T02:19:12.554966+00:00",
-  "date": "2027-01-01",
-  "total_fetched": 32,
-  "important_count": 6,
+  "generated_at": "2027-01-02T02:19:36.917287+00:00",
+  "date": "2027-01-02",
+  "total_fetched": 22,
+  "important_count": 3,
   "score_threshold": 8.0,
   "languages": [
     "zh",
@@ -10,109 +10,61 @@
   ],
   "summaries": {
     "zh": {
-      "url": "2027/01/01/summary-zh.html",
-      "path": "docs/_posts/2027-01-01-summary-zh.md"
+      "url": "2027/01/02/summary-zh.html",
+      "path": "docs/_posts/2027-01-02-summary-zh.md"
     },
     "en": {
-      "url": "2027/01/01/summary-en.html",
-      "path": "docs/_posts/2027-01-01-summary-en.md"
+      "url": "2027/01/02/summary-en.html",
+      "path": "docs/_posts/2027-01-02-summary-en.md"
     }
   },
   "items": [
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "title_zh": "River AI 发布 2.66 万亿参数开放权重模型 River-1-Base",
-      "title_en": "River AI Releases River-1-Base, a 2.66T-Parameter Open-Weight Model",
-      "url": "https://river.ai/river-1-base",
+      "title": "TRELLIS.3",
+      "title_zh": "微软发布 TRELLIS.3 统一 3D 生成模型",
+      "title_en": "Microsoft Releases TRELLIS.3, a Unified 3D Generative Model",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "River AI released River-1-Base, a 2.66T-parameter open-weight model that commenters believe is the largest open-weight model to date, sparking discussion on attribution, data-sharing privacy tradeoffs, and transparency in frontier-scale open releases.",
+      "summary": "Microsoft releases TRELLIS.3, an updated 3D asset generation model, sparking high-engagement discussion on its practical use for game development, animation, and 3D printing workflows.",
       "tags": [
-        "open-weight-models",
-        "LLM",
-        "large-scale-models",
-        "AI-releases",
-        "HackerNews"
+        "3D generation",
+        "generative AI",
+        "Microsoft Research",
+        "game development",
+        "open weights"
       ]
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "title_zh": "Claude Desktop 通过伪装子域名将明文聊天标题发送给反欺诈平台 Sift",
-      "title_en": "Claude Desktop Sent Plaintext Chat Titles to Fraud Tracker Sift via Cloaked Subdomain",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "title_zh": "Matt Godbolt 推出乱序执行 CPU 流水线模拟器 OoOpsie",
+      "title_en": "Matt Godbolt Launches OoOpsie, an Out-of-Order CPU Pipeline Simulator",
+      "url": "https://ooopsie.dev/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "Investigation shows Claude Desktop transmitted plaintext private conversation titles and detailed telemetry to third-party fraud tracker Sift through a cloaked subdomain, sparking widespread privacy concerns and heavy HN discussion.",
+      "summary": "OoOpsie is an interactive out-of-order CPU pipeline simulator and visualizer supporting a variety of CPU models, created by Matt Godbolt with heavy AI assistance.",
       "tags": [
-        "privacy",
-        "security",
-        "anthropic",
-        "telemetry",
-        "ai-products"
+        "cpu-architecture",
+        "out-of-order-execution",
+        "visualization",
+        "performance-analysis",
+        "education"
       ]
     },
     {
-      "title": "Grok 5",
-      "title_zh": "Grok 5 被描述为 1.8 万亿参数循环 transformer，训练数据 100 万亿 token",
-      "title_en": "Grok 5 described as 1.8T-parameter looped transformer trained on 100T tokens",
-      "url": "https://spacexsi.com/news/grok-5",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "title_zh": "文章认为软件业的瓶颈已从供给转向需求，而非 AI 带来的代码供给",
+      "title_en": "Essay Argues Software Demand, Not AI-Driven Supply, Is Now the Bottleneck",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "source": "hackernews",
       "score": 8.0,
-      "summary": "A post covering Grok 5, described as a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens, which sparked a large HN discussion on training-stack engineering, cross-lab convergence of algorithms, and safety policy.",
+      "summary": "Argues that with AI flooding app stores with code, the real constraint on the software industry is limited demand — especially in B2C, where demand is closer to zero-sum, unlike B2B's appetite for efficiency gains.",
       "tags": [
-        "Grok 5",
-        "LLM architecture",
-        "RL training",
-        "frontier models",
-        "AI safety"
-      ]
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "title_zh": "ChatGPT 桌面版关闭隐私开关后仍上传本地代码",
-      "title_en": "ChatGPT Desktop Uploads Local Code Even With Privacy Toggles Off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "A report that ChatGPT Desktop's Codex app uploaded local source code and untracked files even with training and analytics disabled, prompting an OpenAI acknowledgment of a June bug and a large community debate over AI desktop app privacy and telemetry.",
-      "tags": [
-        "privacy",
-        "openai",
-        "security",
-        "data-leakage",
-        "ai-coding-assistants"
-      ]
-    },
-    {
-      "title": "Performance Prompts",
-      "title_zh": "Brendan Gregg 发布性能提示词指南：指导 LLM 智能体做性能剖析与优化",
-      "title_en": "Brendan Gregg's Guide to Prompting LLM Agents for Performance Profiling",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "source": "hackernews",
-      "score": 8.0,
-      "summary": "Brendan Gregg's guide to effective prompts for having LLM agents profile, analyze, and optimize software performance, with HN discussion on prompting pitfalls and profiling tooling.",
-      "tags": [
-        "performance-engineering",
-        "llm-agents",
-        "prompting",
-        "profiling",
-        "observability"
-      ]
-    },
-    {
-      "title": "unkernel",
-      "title_zh": "unkernel：将 Linux 内核直接编译为 WebAssembly",
-      "title_en": "unkernel: Linux Kernel Compiled Directly to WebAssembly",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "source": "rss",
-      "score": 8.0,
-      "summary": "un kernel is a new project from Pooya Parsa that compiles the Linux kernel directly to WebAssembly, offering a smaller, faster alternative to full emulation like v86 and potential as a server-side sandbox.",
-      "tags": [
-        "webassembly",
-        "linux",
-        "kernel",
-        "sandboxing",
-        "open-source"
+        "software-economics",
+        "AI",
+        "industry-analysis",
+        "B2C-vs-B2B",
+        "developer-tools"
       ]
     }
   ]
